@@ -17,10 +17,41 @@
 
   ## First normal form (1NF) 
 
+```
+A table 'R' is in 1NF iff 
+
+1. All underlying domains contain only atomic values.
+```
+
   ## Second normal form (2NF)
+
+```
+A table 'R' is in 2NF iff :
+
+1. The table is in the First Normal Form.
+
+2. There is no partial functional dependency that is no non-prime attribute (non-key field or attribute depends entirely on the primary key)
+```
 
   ## Third normal form (3NF)
 
+```
+A table 'R' is in 3NF iff :
+
+1. The table is in the second Normal Form.
+
+2. Value of a non-key field or attribute is not determined by the value of another field that is also not primary key.
+```
+
   ## Boyce-Codd normal form (BCNF)
 
+```
+A table 'R' is in BCNF iff :
+
+1. The table is in the third Normal Form.
+
+2. Any dependency A → B, A is a super key.
+```
+
+# 
 # Data Definition Language
