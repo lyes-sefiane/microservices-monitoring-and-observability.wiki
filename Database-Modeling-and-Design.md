@@ -1,5 +1,5 @@
 **Table Of Contents**
-* [Entity-Relationship Modeling](#entity-relationship-e-r-modeling)
+* [Entity-Relationship Model](#entity-relationship-e-r-model)
 * [Normalization and Normal Forms](#normalization-and-normal-forms)
   * [ First normal form (1NF)](#first-normal-form-1nf)
   * [ Second normal form (2NF)](#second-normal-form-2nf)
@@ -7,7 +7,7 @@
   * [ Boyce-Codd normal form (BCNF)](#boyce-codd-normal-form-bcnf)
 * [Data Definition Language](#data-definition-language)
 
-# Entity-Relationship (E-R) Modeling
+# Entity-Relationship (E-R) Model
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/entity-relationship.PNG" width="100%"/>
@@ -53,5 +53,10 @@ A table 'R' is in BCNF iff :
 2. Any dependency A → B, A is a super key.
 ```
 
-# 
+# Relational Model
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/relational-model.PNG" width="100%"/>
+</p>
+
 # Data Definition Language
