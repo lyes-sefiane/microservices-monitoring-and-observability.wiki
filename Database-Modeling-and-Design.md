@@ -1,10 +1,22 @@
 **Table Of Contents**
 * [Entity-Relationship Modeling](#entity-relationship-modeling)
 * [Normalization and Normal Forms](#normalization-and-normal-forms)
+  * [ First normal form (1NF)](#first-normal-form-1nf)
+  * [ Second normal form (2NF)](#second-normal-form-2nf)
+  * [ Third normal form (3NF)](#third-normal-form-3nf)
+  * [ Boyce-Codd normal form (BCNF)](#boyce-codd-normal-form-bcnf)
 * [Data Definition Language](#data-definition-language)
 
 # Entity-Relationship Modeling
 
 # Normalization and Normal Forms
+
+  ## First normal form (1NF) 
+
+  ## Second normal form (2NF)
+
+  ## Third normal form (3NF)
+
+  ## Boyce-Codd normal form (BCNF)
 
 # Data Definition Language
