@@ -1,3 +1,7 @@
+**Table Of Contents**
+* [High Level Architecture](#high-level-architecture)
+
+
 # High Level Architecture
 
 <p align="center">
