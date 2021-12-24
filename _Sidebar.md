@@ -1,9 +1,9 @@
 Table Of Contents
 
   * [Home][home]
-  * [Network Device Inventory as Microservice][network-device-inventory-as-microservice]
+  * [Network Device Inventory REST API][network-device-inventory-rest-api]
   * [Database Modeling and Design][batabase-modeling-and-design]
 
 [home]: https://github.com/lyes-s/network-device-inventory/wiki
-[network-device-inventory-as-microservice]: https://github.com/lyes-s/network-device-inventory/wiki/Network-Device-Inventory-as-Microservice
+[network-device-inventory-rest-api]: https://github.com/lyes-s/network-device-inventory/wiki/Network-Device-Inventory-REST-API
 [batabase-modeling-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Database-Modeling-and-Design
