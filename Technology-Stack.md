@@ -1,6 +1,7 @@
 **Table Of Contents**
 * [Spring Boot](#spring-boot)
 * [Spring Data JPA](#spring-data-jpa)
+* [Hibernate](#hibernate)
 * [PostgreSQL](#postgresql)
 * [Oracle SQL Developer Data Modeler](#oracle-sql-developer-data-modeler)
 * [Flyway](#flyway)
@@ -31,33 +32,42 @@ _These features work together to provide you with a tool that allows you to set 
 
 _"Spring Data JPA, part of the larger Spring Data family, makes it easy to easily implement JPA based repositories. This module deals with enhanced support for JPA based data access layers. It makes it easier to build Spring-powered applications that use data access technologies."_ [[3]](https://spring.io/projects/spring-data-jpa#overview)
 
+# Hibernate
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/hibernate.png" width="20%"/>
+</p>
+
+_"Hibernate ORM enables developers to more easily write applications whose data outlives the application process. As an Object/Relational Mapping (ORM) framework, Hibernate is concerned with data persistence as it applies to relational databases"_ [[4]](https://hibernate.org/)
+
+_"In addition to its own "native" API, Hibernate is also an implementation of the Java Persistence API (JPA) specification. As such, it can be easily used in any environment supporting JPA including Java SE applications, Java EE application servers, Enterprise OSGi containers, etc."_ [[4]](https://hibernate.org/)
+
 # PostgreSQL
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/postgreSQL.png" width="50%"/>
 </p>
 
-PostgreSQL[[4]](https://hub.docker.com/r/ubuntu/postgres) [[5]](https://hub.docker.com/r/ubuntu/postgres) is a powerful, open source object-relational database system. It is fully ACID compliant, has full support for foreign keys, joins, views, triggers, and stored procedures (in multiple languages). It includes most SQL:2008 data types, including INTEGER, NUMERIC, BOOLEAN, CHAR, VARCHAR, DATE, INTERVAL, and TIMESTAMP. It also supports storage of binary large objects, including pictures, sounds, or video. It has native programming interfaces for C, C++, Java, .Net, Perl, Python, Ruby, Tcl, ODBC, among others, and exceptional documentation.
+PostgreSQL[[5]](https://hub.docker.com/r/ubuntu/postgres) [[6]](https://hub.docker.com/r/ubuntu/postgres) is a powerful, open source object-relational database system. It is fully ACID compliant, has full support for foreign keys, joins, views, triggers, and stored procedures (in multiple languages). It includes most SQL:2008 data types, including INTEGER, NUMERIC, BOOLEAN, CHAR, VARCHAR, DATE, INTERVAL, and TIMESTAMP. It also supports storage of binary large objects, including pictures, sounds, or video. It has native programming interfaces for C, C++, Java, .Net, Perl, Python, Ruby, Tcl, ODBC, among others, and exceptional documentation.
 
 # Oracle SQL Developer Data Modeler
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/oracle-sql-developer-data-modeler.png" width="15%"/>
 </p>
 
-_"Oracle SQL Developer Data Modeler is a free graphical tool that enhances productivity and simplifies data modeling tasks. Using Oracle SQL Developer Data Modeler users can create, browse and edit, logical, relational, physical, multi-dimensional, and data type models. The Data Modeler provides forward and reverse engineering capabilities and supports collaborative development through integrated source code control. The Data Modeler can be used in both traditional and in Cloud environments"_ [[6]](https://www.oracle.com/database/technologies/appdev/datamodeler.html)
+_"Oracle SQL Developer Data Modeler is a free graphical tool that enhances productivity and simplifies data modeling tasks. Using Oracle SQL Developer Data Modeler users can create, browse and edit, logical, relational, physical, multi-dimensional, and data type models. The Data Modeler provides forward and reverse engineering capabilities and supports collaborative development through integrated source code control. The Data Modeler can be used in both traditional and in Cloud environments"_ [[7]](https://www.oracle.com/database/technologies/appdev/datamodeler.html)
 
 # Flyway
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/Flyway.png" width="25%"/>
 </p>
 
-_"Flyway is an open-source database migration tool. It strongly favors simplicity and convention over configuration."_ [[7]](https://flywaydb.org/documentation/)
+_"Flyway is an open-source database migration tool. It strongly favors simplicity and convention over configuration."_ [[8]](https://flywaydb.org/documentation/)
 
 # Docker
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/docker.png" width="25%"/>
 </p>
 
-"_Docker is an open source containerization platform. It enables developers to package applications into containers standardized executable components combining application source code with the operating system (OS) libraries and dependencies required to run that code in any environment._" [[8]](https://www.ibm.com/cloud/learn/docker) 
+"_Docker is an open source containerization platform. It enables developers to package applications into containers standardized executable components combining application source code with the operating system (OS) libraries and dependencies required to run that code in any environment._" [[9]](https://www.ibm.com/cloud/learn/docker) 
 
 
 # Docker Compose
@@ -65,4 +75,4 @@ _"Flyway is an open-source database migration tool. It strongly favors simplicit
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/publisher-subscriber-microservices/images/docker-compose.png" width="40%"/>
 </p>
 
-"_Compose is a tool for defining and running multi-container Docker applications. With Compose, you use a YAML file to configure your application’s services. Then, with a single command, you create and start all the services from your configuration._" [[9]](https://docs.docker.com/compose/) 
+"_Compose is a tool for defining and running multi-container Docker applications. With Compose, you use a YAML file to configure your application’s services. Then, with a single command, you create and start all the services from your configuration._" [[10]](https://docs.docker.com/compose/) 
