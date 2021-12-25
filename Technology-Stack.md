@@ -26,7 +26,7 @@ _These features work together to provide you with a tool that allows you to set 
 
 # Spring Data JPA
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/Spring Data JPA.png" width="15%"/>
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/Spring Data JPA.png" width="10%"/>
 </p>
 
 _"Spring Data JPA, part of the larger Spring Data family, makes it easy to easily implement JPA based repositories. This module deals with enhanced support for JPA based data access layers. It makes it easier to build Spring-powered applications that use data access technologies."_ [[3]](https://spring.io/projects/spring-data-jpa#overview)
