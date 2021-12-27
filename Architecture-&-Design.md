@@ -2,6 +2,7 @@
 * [High Level Architecture](#high-level-architecture)
 * [Network Device Inventory Design](#network-device-inventory-design)
 * [Data Transfer Object Design](#data-transfer-object-design)
+* [Domain Design](#domain-design)
 
 
 # High Level Architecture
@@ -18,4 +19,9 @@
 # Data Transfer Object Design
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/dto-class-diagram.PNG" width="100%">
+</p>
+
+# Domain Design
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/domain-class-diagram.PNG" width="200%">
 </p>
