@@ -2,9 +2,9 @@ Table Of Contents
 
   * [Home][home]
   * [Network Device Inventory REST API][network-device-inventory-rest-api]
+  * [Technology Stack][technology-stack]
   * [Database Modeling and Design][batabase-modeling-and-design]
   * [Architecture & Design][architecture-and-design]
-  * [Technology Stack][technology-stack]
 
 [home]: https://github.com/lyes-s/network-device-inventory/wiki
 [network-device-inventory-rest-api]: https://github.com/lyes-s/network-device-inventory/wiki/Network-Device-Inventory-REST-API
