@@ -12,5 +12,5 @@
  # Network Device Inventory Design
 
 
-<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/network-device-inventory-class-diagram.PNG" width="300%">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/network-device-inventory-class-diagram_2.PNG" width="300%">
 
