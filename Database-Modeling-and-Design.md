@@ -61,18 +61,18 @@ A table 'R' is in BCNF iff :
 
 # Data Definition Language
 
-```
+```SQL
 CREATE TABLE IF NOT EXISTS network_device
 (ipaddress varchar(255) NOT NULL,
  element_type varchar(255) NOT NULL,
  CONSTRAINT network_device_PK PRIMARY KEY(ipaddress));
 ```
-```
+```SQL
 CREATE TABLE IF NOT EXISTS neighbor
 (ipaddress varchar(255) NOT NULL,
 CONSTRAINT neighbor_pk PRIMARY KEY (ipaddress));
 ```
-```
+```SQL
 CREATE TABLE IF NOT EXISTS connection (
     network_device_ipaddress varchar(255) NOT NULL REFERENCES network_device(ipaddress) ON UPDATE CASCADE ON DELETE CASCADE,
     neighbor_ipaddress varchar(255) NOT NULL REFERENCES neighbor(ipaddress) ON UPDATE CASCADE ON DELETE CASCADE,
