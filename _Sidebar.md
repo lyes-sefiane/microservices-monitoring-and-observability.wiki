@@ -5,7 +5,7 @@ Table Of Contents
   * [Technology Stack][technology-stack]
   * [Database Modeling and Design][batabase-modeling-and-design]
   * [Architecture & Design][architecture-and-design]
-  * [Unit and Integration Tests][unit-and-integration-tests]
+  * [Application Test Suite][application-test-suite]
   * [Docker Deployment 🐳][docker-deployment]
 
 [home]: https://github.com/lyes-s/network-device-inventory/wiki
@@ -13,5 +13,5 @@ Table Of Contents
 [technology-stack]: https://github.com/lyes-s/network-device-inventory/wiki/Technology-Stack
 [batabase-modeling-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Database-Modeling-and-Design
 [architecture-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Architecture-&-Design
-[unit-and-integration-tests]: https://github.com/lyes-s/network-device-inventory/wiki/Unit-&-Integration-Tests
+[application-test-suite]: https://github.com/lyes-s/network-device-inventory/wiki/Application-Test-Suite
 [docker-deployment]: https://github.com/lyes-s/network-device-inventory/wiki/Docker-Deployment-🐳
