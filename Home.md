@@ -20,5 +20,5 @@ Table Of Contents
 [batabase-modeling-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Database-Modeling-and-Design
 [architecture-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Architecture-&-Design
 [application-test-suite]: https://github.com/lyes-s/network-device-inventory/wiki/Application-Test-Suite
-[documentation-with-openApi-swagger]:https://github.com/lyes-s/network-device-inventory/wiki/Documentation-with-OpenApi-Swagger
+[documentation-with-openApi-swagger]:https://lyes-s.github.io/network-device-inventory/
 [docker-deployment]: Docker-Deployment-🐳
