@@ -12,6 +12,7 @@ Table Of Contents
   * [Database Modeling and Design][batabase-modeling-and-design]
   * [Architecture & Design][architecture-and-design]
   * [Application Test Suite][application-test-suite]
+  * [Documentation with OpenAPI/Swagger][documentation-with-openApi-swagger]
   * [Docker Deployment 🐳][docker-deployment]
 
 [network-device-inventory-rest-api]: https://github.com/lyes-s/network-device-inventory/wiki/Network-Device-Inventory-REST-API
@@ -19,4 +20,5 @@ Table Of Contents
 [batabase-modeling-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Database-Modeling-and-Design
 [architecture-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Architecture-&-Design
 [application-test-suite]: https://github.com/lyes-s/network-device-inventory/wiki/Application-Test-Suite
+[documentation-with-openApi-swagger]:https://github.com/lyes-s/network-device-inventory/wiki/Documentation-with-OpenApi-Swagger
 [docker-deployment]: Docker-Deployment-🐳
