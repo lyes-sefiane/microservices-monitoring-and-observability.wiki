@@ -29,5 +29,5 @@
 
 # Exception Design
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/exception-class-diagram.PNG" width="200%">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/exception-class-diagram_v2.PNG" width="200%">
 </p>
