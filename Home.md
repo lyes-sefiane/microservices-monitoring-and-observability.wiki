@@ -11,7 +11,7 @@ Table Of Contents
   * [Technology Stack][technology-stack]
   * [Database Modeling and Design][batabase-modeling-and-design]
   * [Architecture & Design][architecture-and-design]
-  * [Application Test Suite with JUnit 5][application-test-suite-with-junit-5]
+  * [Application Test Suite with JUnit 5 & Mockito 🍸][application-test-suite-with-junit-5-&-mockito]
   * [Documentation with OpenAPI/Swagger][documentation-with-openApi-swagger]
   * [Docker Deployment 🐳][docker-deployment]
   * [Flyway DB Schema Migration 🕊][flyway-db-schema-migration]
@@ -20,7 +20,7 @@ Table Of Contents
 [technology-stack]: https://github.com/lyes-s/network-device-inventory/wiki/Technology-Stack
 [batabase-modeling-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Database-Modeling-and-Design
 [architecture-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Architecture-&-Design
-[application-test-suite-with-junit-5]: https://github.com/lyes-s/network-device-inventory/wiki/Application-Test-Suite-with-JUnit-5
+[application-test-suite-with-junit-5-&-mockito]: https://github.com/lyes-s/network-device-inventory/wiki/Application-Test-Suite-with-JUnit-5-&-Mockito-%F0%9F%8D%B8
 [documentation-with-openApi-swagger]:https://lyes-s.github.io/network-device-inventory/
 [docker-deployment]: https://github.com/lyes-s/network-device-inventory/wiki/Docker-Deployment-%F0%9F%90%B3
 [flyway-db-schema-migration]: https://github.com/lyes-s/network-device-inventory/wiki/Flyway-DB-Schema-Migration-%F0%9F%95%8A
