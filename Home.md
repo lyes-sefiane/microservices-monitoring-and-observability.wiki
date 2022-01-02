@@ -23,4 +23,4 @@ Table Of Contents
 [application-test-suite]: https://github.com/lyes-s/network-device-inventory/wiki/Application-Test-Suite
 [documentation-with-openApi-swagger]:https://lyes-s.github.io/network-device-inventory/
 [docker-deployment]: https://github.com/lyes-s/network-device-inventory/wiki/Docker-Deployment-%F0%9F%90%B3
-[flyway-db-schema-migration]: 
+[flyway-db-schema-migration]: https://github.com/lyes-s/network-device-inventory/wiki/Flyway-DB-Schema-Migration-%F0%9F%95%8A 
