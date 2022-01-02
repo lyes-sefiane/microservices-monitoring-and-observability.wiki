@@ -73,7 +73,7 @@ _"JUnit 5 is the next generation of JUnit. The goal is to create an up-to-date f
 
 # Mockito
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images//mockito.png" width="30%"/>
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images//mockito.png" width="40%"/>
 </p>
 
 _"Mockito is a mocking framework that tastes really good. It lets you write beautiful tests with a clean & simple API. Mockito doesn’t give you hangover because the tests are very readable and they produce clean verification errors."_ [[10]](https://site.mockito.org/)
