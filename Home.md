@@ -13,6 +13,7 @@ Table Of Contents
   * [Architecture & Design][architecture-and-design]
   * [Application Test Suite with JUnit 5 & Mockito 🍸][application-test-suite-with-junit-5-&-mockito]
   * [Documentation with OpenAPI/Swagger][documentation-with-openApi-swagger]
+  * [CRUD Operations with Postman 🚀][crud-operations-with-postman]
   * [Docker Deployment 🐳][docker-deployment]
   * [Flyway DB Schema Migration 🕊][flyway-db-schema-migration]
 
@@ -22,5 +23,6 @@ Table Of Contents
 [architecture-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Architecture-&-Design
 [application-test-suite-with-junit-5-&-mockito]: https://github.com/lyes-s/network-device-inventory/wiki/Application-Test-Suite-with-JUnit-5-&-Mockito-%F0%9F%8D%B8
 [documentation-with-openApi-swagger]:https://lyes-s.github.io/network-device-inventory/
+[crud-operations-with-postman]: https://github.com/lyes-s/network-device-inventory/wiki/CRUD-Operations-with-Postman-%F0%9F%9A%80
 [docker-deployment]: https://github.com/lyes-s/network-device-inventory/wiki/Docker-Deployment-%F0%9F%90%B3
 [flyway-db-schema-migration]: https://github.com/lyes-s/network-device-inventory/wiki/Flyway-DB-Schema-Migration-%F0%9F%95%8A
