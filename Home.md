@@ -7,7 +7,7 @@
 
 Table Of Contents
 
-  * [Network Device Inventory REST API][network-device-inventory-rest-api]
+  * [Network Device Inventory REST API 🧾][network-device-inventory-rest-api]
   * [Technology Stack 📚][technology-stack]
   * [Database Modeling and Design ⛓][database-modeling-and-design]
   * [Architecture & Design 🏗️][architecture-and-design]
@@ -17,7 +17,7 @@ Table Of Contents
   * [Docker Deployment 🐳][docker-deployment]
   * [Flyway DB Schema Migration 🕊][flyway-db-schema-migration]
 
-[network-device-inventory-rest-api]: https://github.com/lyes-s/network-device-inventory/wiki/Network-Device-Inventory-REST-API
+[network-device-inventory-rest-api]: https://github.com/lyes-s/network-device-inventory/wiki/Network-Device-Inventory-REST-API-%F0%9F%A7%BE
 [technology-stack]: https://github.com/lyes-s/network-device-inventory/wiki/Technology-Stack-%F0%9F%93%9A
 [database-modeling-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Database-Modeling-and-Design-%E2%9B%93
 [architecture-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Architecture-&-Design-%F0%9F%8F%97%EF%B8%8F
