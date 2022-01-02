@@ -9,7 +9,7 @@ Table Of Contents
 
   * [Network Device Inventory REST API][network-device-inventory-rest-api]
   * [Technology Stack][technology-stack]
-  * [Database Modeling and Design][database-modeling-and-design]
+  * [Database Modeling and Design ⛓][database-modeling-and-design]
   * [Architecture & Design 🏗️][architecture-and-design]
   * [Application Test Suite with JUnit 5 & Mockito 🍸][application-test-suite-with-junit-5-&-mockito]
   * [Documentation with OpenAPI/Swagger][documentation-with-openApi-swagger]
@@ -19,7 +19,7 @@ Table Of Contents
 
 [network-device-inventory-rest-api]: https://github.com/lyes-s/network-device-inventory/wiki/Network-Device-Inventory-REST-API
 [technology-stack]: https://github.com/lyes-s/network-device-inventory/wiki/Technology-Stack
-[database-modeling-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Database-Modeling-and-Design
+[database-modeling-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Database-Modeling-and-Design-%E2%9B%93
 [architecture-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Architecture-&-Design-%F0%9F%8F%97%EF%B8%8F
 [application-test-suite-with-junit-5-&-mockito]: https://github.com/lyes-s/network-device-inventory/wiki/Application-Test-Suite-with-JUnit-5-&-Mockito-%F0%9F%8D%B8
 [documentation-with-openApi-swagger]:https://lyes-s.github.io/network-device-inventory/
