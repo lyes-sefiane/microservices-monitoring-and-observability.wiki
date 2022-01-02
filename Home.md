@@ -14,6 +14,7 @@ Table Of Contents
   * [Application Test Suite][application-test-suite]
   * [Documentation with OpenAPI/Swagger][documentation-with-openApi-swagger]
   * [Docker Deployment 🐳][docker-deployment]
+  * [Flyway DB Schema Migration][flyway-db-schema-migration]
 
 [network-device-inventory-rest-api]: https://github.com/lyes-s/network-device-inventory/wiki/Network-Device-Inventory-REST-API
 [technology-stack]: https://github.com/lyes-s/network-device-inventory/wiki/Technology-Stack
@@ -22,3 +23,4 @@ Table Of Contents
 [application-test-suite]: https://github.com/lyes-s/network-device-inventory/wiki/Application-Test-Suite
 [documentation-with-openApi-swagger]:https://lyes-s.github.io/network-device-inventory/
 [docker-deployment]: https://github.com/lyes-s/network-device-inventory/wiki/Docker-Deployment-%F0%9F%90%B3
+[flyway-db-schema-migration]: 
