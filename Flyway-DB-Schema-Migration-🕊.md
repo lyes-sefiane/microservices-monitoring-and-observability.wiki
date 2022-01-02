@@ -25,13 +25,13 @@ total 16
 drwxrwxr-x 2 lsefiane lsefiane 4096 Jan  1 23:41 ./
 drwxrwxr-x 3 lsefiane lsefiane 4096 Jan  1 19:26 ../
 -rw-rw-r-- 1 lsefiane lsefiane  740 Jan  1 17:22 V1__init.sql
--rw-rw-r-- 1 lsefiane lsefiane   68 Jan  1 23:34 V2__add_description-column_to_table_network_device.sql
+-rw-rw-r-- 1 lsefiane lsefiane   68 Jan  1 23:34 V2__add_description_column_to_table_network_device.sql
 ```
 
-> DDL V2__add_description-column_to_table_network_device
+> DDL V2__add_description_column_to_table_network_device
 
 ```sql
-mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory/deployment/flyway/sql_versions$ cat V2__add_description-column_to_table_network_device.sql
+mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory/deployment/flyway/sql_versions$ cat V2__add_description_column_to_table_network_device.sql
 ALTER TABLE network_device
 ADD description VARCHAR (255) NOT NULL;
 ```
@@ -83,16 +83,15 @@ Flyway DB Schema Migration...
 postgreSQL is up-to-date
 Starting flyway ... done
 Attaching to flyway
-flyway                      | 2022-01-02T15:08:23.801871293Z Successfully applied 1 migration to schema "public", now at version v1 (execution time 00:00.064s)
-flyway                      | 2022-01-02T15:09:30.252686710Z Flyway Teams Edition 8.3.0 by Redgate
-flyway                      | 2022-01-02T15:09:30.258581874Z Database: jdbc:postgresql://postgres:5432/network_device_inventory (PostgreSQL 14.1)
-flyway                      | 2022-01-02T15:09:30.291495430Z ----------------------------------------
-flyway                      | 2022-01-02T15:09:30.291556030Z Flyway Teams features are enabled by default for the next 27 days. Learn more at https://rd.gt/3A4IWym
-flyway                      | 2022-01-02T15:09:30.291599431Z ----------------------------------------
-flyway                      | 2022-01-02T15:09:30.307835206Z Successfully validated 2 migrations (execution time 00:00.013s)
-flyway                      | 2022-01-02T15:09:30.317368209Z Current version of schema "public": 1
-flyway                      | 2022-01-02T15:09:30.332517873Z Migrating schema "public" to version "2 - add description-column to table network device"
-flyway                      | 2022-01-02T15:09:30.347401634Z Successfully applied 1 migration to schema "public", now at version v2 (execution time 00:00.037s)
-
+flyway                      | 2022-01-02T15:21:18.206300852Z Successfully applied 1 migration to schema "public", now at version v1 (execution time 00:00.061s)
+flyway                      | 2022-01-02T15:22:36.232464241Z Flyway Teams Edition 8.3.0 by Redgate
+flyway                      | 2022-01-02T15:22:36.236686892Z Database: jdbc:postgresql://postgres:5432/network_device_inventory (PostgreSQL 14.1)
+flyway                      | 2022-01-02T15:22:36.262210399Z ----------------------------------------
+flyway                      | 2022-01-02T15:22:36.262407702Z Flyway Teams features are enabled by default for the next 27 days. Learn more at https://rd.gt/3A4IWym
+flyway                      | 2022-01-02T15:22:36.262569504Z ----------------------------------------
+flyway                      | 2022-01-02T15:22:36.282814848Z Successfully validated 2 migrations (execution time 00:00.017s)
+flyway                      | 2022-01-02T15:22:36.293210173Z Current version of schema "public": 1
+flyway                      | 2022-01-02T15:22:36.308195254Z Migrating schema "public" to version "2 - add description column to table network device"
+flyway                      | 2022-01-02T15:22:36.323510638Z Successfully applied 1 migration to schema "public", now at version v2 (execution time 00:00.038s)
 ```
 
