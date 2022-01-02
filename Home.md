@@ -12,7 +12,7 @@ Table Of Contents
   * [Database Modeling and Design ⛓][database-modeling-and-design]
   * [Architecture & Design 🏗️][architecture-and-design]
   * [Application Test Suite with JUnit 5 & Mockito 🍸][application-test-suite-with-junit-5-&-mockito]
-  * [Documentation with OpenAPI/Swagger][documentation-with-openApi-swagger]
+  * [Documentation with OpenAPI/Swagger 🗃️][documentation-with-openApi-swagger]
   * [CRUD Operations with Postman 🚀][crud-operations-with-postman]
   * [Docker Deployment 🐳][docker-deployment]
   * [Flyway DB Schema Migration 🕊][flyway-db-schema-migration]
