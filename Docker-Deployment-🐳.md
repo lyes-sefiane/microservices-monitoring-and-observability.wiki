@@ -10,7 +10,7 @@
 
 ```bash
 
-mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory/deployment$ chmod +x deployment-script
+mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory/deployment$ chmod +x network-device-inventory-docker-deployment-script
 
 ```
 
