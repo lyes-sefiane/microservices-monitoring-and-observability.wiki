@@ -7,7 +7,7 @@
 
 Table Of Contents
 
-  * [Network Device Inventory REST API 🧾][network-device-inventory-rest-api]
+  * [Network Device Inventory RESTful API 🧾][network-device-inventory-rest-api]
   * [Technology Stack 📚][technology-stack]
   * [Database Modeling and Design ⛓][database-modeling-and-design]
   * [Architecture & Design 🏗️][architecture-and-design]
