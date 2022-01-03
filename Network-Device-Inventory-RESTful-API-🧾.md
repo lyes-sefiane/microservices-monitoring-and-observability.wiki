@@ -1,0 +1,24 @@
+Table Of Contents
+
+  * [What is RESTful API ?](#what-is-restful-api-)
+  * [REST Architecture Principles][technology-stack]
+
+# What is RESTful API ?
+
+_"A REST API (also known as RESTful API) is an application programming interface (API or web API) that conforms to the constraints of REST architectural style and allows for interaction with RESTful web services. REST stands for representational state transfer and was created by computer scientist Roy Fielding."_ [[1]](https://www.redhat.com/en/topics/api/what-is-a-rest-api)
+
+# REST Architecture Principles
+
+REST is a set of architectural constraints, not a protocol or a standard. In order for an API to be considered RESTful, it has to conform to the following criteria [[2]](https://www.mulesoft.com/resources/api/restful-api) :
+
+> _"1. Client-Server: This constraint operates on the concept that the client and the server should be separate from each other and allowed to evolve individually._
+
+> _2. Stateless: REST APIs are stateless, meaning that calls can be made independently of one another, and each call contains all of the data necessary to complete itself successfully._
+
+> _3. Cache: Because a stateless API can increase request overhead by handling large loads of incoming and outbound calls, a REST API should be designed to encourage the storage of cacheable data._
+
+> _4. Uniform Interface: The key to the decoupling client from server is having a uniform interface that allows independent evolution of the application without having the application’s services, or models and actions, tightly coupled to the API layer itself._
+
+> _5. Layered System: REST APIs have different layers of their architecture working together to build a hierarchy that helps create a more scalable and modular application._
+
+> _6. Code on Demand: Code on Demand allows for code or applets to be transmitted via the API for use within the application."_
