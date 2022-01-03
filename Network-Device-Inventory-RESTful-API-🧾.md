@@ -2,6 +2,7 @@ Table Of Contents
 
   * [What is RESTful API ?](#what-is-restful-api-)
   * [REST Architecture Principles](#rest-architecture-api)
+  * [What are Network Devices ?](#what-are-network-devices-)
 
 # What is RESTful API ?
 
@@ -30,3 +31,7 @@ REST is a set of architectural constraints, not a protocol or a standard. In ord
 ```bash
 "6. Code on Demand: Code on Demand allows for code or applets to be transmitted via the API for use within the application."
 ```
+
+# What are Network Devices ?
+
+_"Hardware devices that are used to connect computers, printers, fax machines and other electronic devices to a network are called network devices. These devices transfer data in a fast, secure and correct way over same or different networks. Network devices may be inter-network or intra-network. Some devices are installed on the device, like NIC card or RJ45 connector, whereas some are part of the network, like router, switch, etc"_ [[3]](https://www.tutorialspoint.com/communication_technologies/communication_technologies_network_devices.htm)
