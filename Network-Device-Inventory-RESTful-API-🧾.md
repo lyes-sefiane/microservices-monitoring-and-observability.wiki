@@ -35,3 +35,48 @@ REST is a set of architectural constraints, not a protocol or a standard. In ord
 # What are Network Devices ?
 
 _"Hardware devices that are used to connect computers, printers, fax machines and other electronic devices to a network are called network devices. These devices transfer data in a fast, secure and correct way over same or different networks. Network devices may be inter-network or intra-network. Some devices are installed on the device, like NIC card or RJ45 connector, whereas some are part of the network, like router, switch, etc"_ [[3]](https://www.tutorialspoint.com/communication_technologies/communication_technologies_network_devices.htm)
+
+# Network Device Inventory RESTful API
+
+The words "network" and "graph" are often used interchangeably. Network being used more often in concrete applications and graph as an abstract representation of the network.  
+
+The graph is defined as an ordered pair G = ( V , E ) where : 
+
+* V, a set of vertices (also called nodes or points)
+* E, a set of edges (also called links or lines)
+
+The purpose of Network Device Inventory RESTful API is to implement a graph representation of Network Devices with a relational approach as RESTful API, leveraging HTTP methods described by the RFC 2616 protocol with the following requests :
+
+* GET to fetch Network Device(s)
+* PUT to alter a Network Device
+* POST to create a Network Device
+* DELETE to eliminate a Network Device
+
+In the context of relational approach, the graph will be defined as an ordered pair G = ( V , E ) where : 
+
+* V, a set of Network Devices
+* E, a set of Connections (connecting a Network Device to a Neighbor as relation with a specific cost)
+
+```JSON
+{
+    "NetworkDevice": {
+        "address": "10.133.13.12",
+        "elementType": "router",
+        "neighbors": [
+            {
+                "address": "10.133.13.13",
+                "cost": 2
+            },
+            {
+                "address": "10.133.13.14",
+                "cost": 3
+            },
+            {
+                "address": "10.133.13.15",
+                "cost": 1
+            }
+        ]
+    }
+}
+```
+
