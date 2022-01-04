@@ -1,13 +1,9 @@
 <H1 align="center"> Welcome to the Network Device Inventory Wiki! </H1>
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/restful-api.png" width="50%">
-</p>
-
 
 Table Of Contents
 
-  * [Network Device Inventory RESTful API 🧾][network-device-inventory-rest-api]
+  * [Network Device Inventory Restful Web Service 🧾][network-device-inventory-rest-api]
   * [Technology Stack 📚][technology-stack]
   * [Database Modeling and Design ⛓][database-modeling-and-design]
   * [Architecture & Design 🏗️][architecture-and-design]
