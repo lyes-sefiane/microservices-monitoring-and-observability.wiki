@@ -11,7 +11,9 @@ _"Restful Web Services is a lightweight, maintainable, and scalable service that
 
 # REST Architecture Principles
 
-REST (REpresentational State Transfer) is a set of architectural constraints, not a protocol or a standard. In order for an API to be considered RESTful, it has to conform to the following criteria [[2]](https://www.mulesoft.com/resources/api/restful-api) :
+REST (REpresentational State Transfer) is a set of architectural constraints, not a protocol or a standard. 
+
+In order for an API to be considered RESTful, it has to conform to the following criteria [[2]](https://www.mulesoft.com/resources/api/restful-api) :
 
 ```bash
 "1. Client-Server: This constraint operates on the concept that the client and the server should be separate from each other and allowed to evolve individually."
