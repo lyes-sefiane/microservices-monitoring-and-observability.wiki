@@ -46,7 +46,7 @@ The graph is defined as an ordered pair G = ( V , E ) where :
 * V, a set of vertices (also called nodes or points)
 * E, a set of edges (also called links or lines)
 
-The purpose of Network Device Inventory RESTful API is to implement a graph representation of Network Devices with a [relational approach](https://github.com/lyes-s/network-device-inventory/wiki/Database-Modeling-and-Design-%E2%9B%93#entity-relationship-e-r-model) as RESTful API with Java ecosystem ( [Technology Stack](https://github.com/lyes-s/network-device-inventory/wiki/Technology-Stack-%F0%9F%93%9A) ), leveraging [HTTP methods](https://lyes-s.github.io/network-device-inventory/) described by the RFC 2616 protocol with the following requests :
+The purpose of Network Device Inventory RESTful API is to implement a graph representation of Network Devices with a [relational approach](https://github.com/lyes-s/network-device-inventory/wiki/Database-Modeling-and-Design-%E2%9B%93#entity-relationship-e-r-model) as RESTful API in Java ecosystem ( [Technology Stack](https://github.com/lyes-s/network-device-inventory/wiki/Technology-Stack-%F0%9F%93%9A) ), leveraging [HTTP methods](https://lyes-s.github.io/network-device-inventory/) described by the RFC 2616 protocol with the following requests :
 
 * GET to fetch Network Device(s)
 * PUT to alter a Network Device
