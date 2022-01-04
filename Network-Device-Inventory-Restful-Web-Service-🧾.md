@@ -7,11 +7,11 @@ Table Of Contents
 
 # What is Restful Web Service ?
 
-_"Restful Web Services is a lightweight, maintainable, and scalable service that is built on the REST architecture. Restful Web Service, expose API from your application in a secure, uniform, stateless manner to the calling client. The calling client can perform predefined operations using the Restful service. The underlying protocol for REST is HTTP. REST stands for REpresentational State Transfer."_ [[1]](https://www.guru99.com/restful-web-services.html)
+_"Restful Web Services is a lightweight, maintainable, and scalable service that is built on the REST architecture. Restful Web Service, expose API from your application in a secure, uniform, stateless manner to the calling client. The calling client can perform predefined operations using the Restful service. The underlying protocol for REST is HTTP."_ [[1]](https://www.guru99.com/restful-web-services.html)
 
 # REST Architecture Principles
 
-REST is a set of architectural constraints, not a protocol or a standard. In order for an API to be considered RESTful, it has to conform to the following criteria [[2]](https://www.mulesoft.com/resources/api/restful-api) :
+REST (REpresentational State Transfer) is a set of architectural constraints, not a protocol or a standard. In order for an API to be considered RESTful, it has to conform to the following criteria [[2]](https://www.mulesoft.com/resources/api/restful-api) :
 
 ```bash
 "1. Client-Server: This constraint operates on the concept that the client and the server should be separate from each other and allowed to evolve individually."
