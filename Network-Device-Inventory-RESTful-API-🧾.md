@@ -3,6 +3,7 @@ Table Of Contents
   * [What is RESTful API ?](#what-is-restful-api-)
   * [REST Architecture Principles](#rest-architecture-api)
   * [What are Network Devices ?](#what-are-network-devices-)
+  * [Objective](#objective)
 
 # What is RESTful API ?
 
@@ -36,7 +37,7 @@ REST is a set of architectural constraints, not a protocol or a standard. In ord
 
 _"Hardware devices that are used to connect computers, printers, fax machines and other electronic devices to a network are called network devices. These devices transfer data in a fast, secure and correct way over same or different networks. Network devices may be inter-network or intra-network. Some devices are installed on the device, like NIC card or RJ45 connector, whereas some are part of the network, like router, switch, etc"_ [[3]](https://www.tutorialspoint.com/communication_technologies/communication_technologies_network_devices.htm)
 
-# Network Device Inventory RESTful API
+# Objective
 
 The words "network" and "graph" are often used interchangeably. Network being used more often in concrete applications and graph as an abstract representation of the network.  
 
@@ -45,21 +46,16 @@ The graph is defined as an ordered pair G = ( V , E ) where :
 * V, a set of vertices (also called nodes or points)
 * E, a set of edges (also called links or lines)
 
-The purpose of Network Device Inventory RESTful API is to implement a graph representation of Network Devices with a relational approach as RESTful API, leveraging HTTP methods described by the RFC 2616 protocol with the following requests :
+The purpose of Network Device Inventory RESTful API is to implement a graph representation of Network Devices with a [relational approach](https://github.com/lyes-s/network-device-inventory/wiki/Database-Modeling-and-Design-%E2%9B%93#entity-relationship-e-r-model) as RESTful API with Java ecosystem ( [Technology Stack](https://github.com/lyes-s/network-device-inventory/wiki/Technology-Stack-%F0%9F%93%9A) ), leveraging [HTTP methods](https://lyes-s.github.io/network-device-inventory/) described by the RFC 2616 protocol with the following requests :
 
 * GET to fetch Network Device(s)
 * PUT to alter a Network Device
 * POST to create a Network Device
 * DELETE to eliminate a Network Device
 
-In the context of relational approach, the graph will be defined as an ordered pair G = ( V , E ) where : 
-
-* V, a set of Network Devices
-* E, a set of Connections (connecting a Network Device to a Neighbor as relation with a specific cost)
-
 ```JSON
-{
-    "NetworkDevice": {
+[
+    {
         "address": "10.133.13.12",
         "elementType": "router",
         "neighbors": [
@@ -75,8 +71,123 @@ In the context of relational approach, the graph will be defined as an ordered p
                 "address": "10.133.13.15",
                 "cost": 1
             }
+        ],
+        "links": [
+            {
+                "rel": "self",
+                "href": "http://localhost:8080/inventory/api/v1/network-devices/10.133.13.12"
+            }
+        ]
+    },
+    {
+        "address": "10.133.13.13",
+        "elementType": "server",
+        "neighbors": [],
+        "links": [
+            {
+                "rel": "self",
+                "href": "http://localhost:8080/inventory/api/v1/network-devices/10.133.13.13"
+            }
+        ]
+    },
+    {
+        "address": "10.133.13.14",
+        "elementType": "wireless router",
+        "neighbors": [
+            {
+                "address": "10.133.13.16",
+                "cost": 5
+            }
+        ],
+        "links": [
+            {
+                "rel": "self",
+                "href": "http://localhost:8080/inventory/api/v1/network-devices/10.133.13.14"
+            }
+        ]
+    },
+    {
+        "address": "10.133.13.15",
+        "elementType": "switch",
+        "neighbors": [
+            {
+                "address": "10.133.13.17",
+                "cost": 4
+            },
+            {
+                "address": "10.133.13.18",
+                "cost": 4
+            },
+            {
+                "address": "10.133.13.19",
+                "cost": 4
+            }
+        ],
+        "links": [
+            {
+                "rel": "self",
+                "href": "http://localhost:8080/inventory/api/v1/network-devices/10.133.13.15"
+            }
+        ]
+    },
+    {
+        "address": "10.133.13.16",
+        "elementType": "laptop",
+        "neighbors": [],
+        "links": [
+            {
+                "rel": "self",
+                "href": "http://localhost:8080/inventory/api/v1/network-devices/10.133.13.16"
+            }
+        ]
+    },
+    {
+        "address": "10.133.13.17",
+        "elementType": "desktop computer",
+        "neighbors": [
+            {
+                "address": "10.133.13.18",
+                "cost": 0
+            },
+            {
+                "address": "10.133.13.19",
+                "cost": 0
+            }
+        ],
+        "links": [
+            {
+                "rel": "self",
+                "href": "http://localhost:8080/inventory/api/v1/network-devices/10.133.13.17"
+            }
+        ]
+    },
+    {
+        "address": "10.133.13.18",
+        "elementType": "desktop computer",
+        "neighbors": [
+            {
+                "address": "10.133.13.19",
+                "cost": 0
+            }
+        ],
+        "links": [
+            {
+                "rel": "self",
+                "href": "http://localhost:8080/inventory/api/v1/network-devices/10.133.13.18"
+            }
+        ]
+    },
+    {
+        "address": "10.133.13.19",
+        "elementType": "desktop computer",
+        "neighbors": [],
+        "links": [
+            {
+                "rel": "self",
+                "href": "http://localhost:8080/inventory/api/v1/network-devices/10.133.13.19"
+            }
         ]
     }
-}
+]
 ```
 
