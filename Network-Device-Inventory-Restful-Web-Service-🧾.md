@@ -1,13 +1,13 @@
 Table Of Contents
 
-  * [What is RESTful API ?](#what-is-restful-api-)
+  * [What is Restful Web Service ?](#what-is-restful-web-service)
   * [REST Architecture Principles](#rest-architecture-api)
   * [What are Network Devices ?](#what-are-network-devices-)
   * [Objective](#objective)
 
-# What is RESTful API ?
+# What is Restful Web Service ?
 
-_"A REST API (also known as RESTful API) is an application programming interface (API or web API) that conforms to the constraints of REST architectural style and allows for interaction with RESTful web services. REST stands for representational state transfer and was created by computer scientist Roy Fielding."_ [[1]](https://www.redhat.com/en/topics/api/what-is-a-rest-api)
+_"Restful Web Services is a lightweight, maintainable, and scalable service that is built on the REST architecture. Restful Web Service, expose API from your application in a secure, uniform, stateless manner to the calling client. The calling client can perform predefined operations using the Restful service. The underlying protocol for REST is HTTP. REST stands for REpresentational State Transfer."_ [[1]](https://www.guru99.com/restful-web-services.html)
 
 # REST Architecture Principles
 
@@ -38,15 +38,7 @@ REST is a set of architectural constraints, not a protocol or a standard. In ord
 _"Hardware devices that are used to connect computers, printers, fax machines and other electronic devices to a network are called network devices. These devices transfer data in a fast, secure and correct way over same or different networks. Network devices may be inter-network or intra-network. Some devices are installed on the device, like NIC card or RJ45 connector, whereas some are part of the network, like router, switch, etc"_ [[3]](https://www.tutorialspoint.com/communication_technologies/communication_technologies_network_devices.htm)
 
 # Objective
-
-The words "network" and "graph" are often used interchangeably. Network being used more often in concrete applications and graph as an abstract representation of the network.  
-
-The graph is defined as an ordered pair G = ( V , E ) where : 
-
-* V, a set of vertices (also called nodes or points)
-* E, a set of edges (also called links or lines)
-
-The purpose of Network Device Inventory RESTful API is to implement a graph representation of Network Devices with a [relational approach](https://github.com/lyes-s/network-device-inventory/wiki/Database-Modeling-and-Design-%E2%9B%93#entity-relationship-e-r-model) as RESTful API in Java ecosystem ( [Technology Stack](https://github.com/lyes-s/network-device-inventory/wiki/Technology-Stack-%F0%9F%93%9A) ), leveraging [HTTP methods](https://lyes-s.github.io/network-device-inventory/) described by the RFC 2616 protocol with the following requests :
+The purpose of this application is to expose a graph representation of Network Devices with a [relational approach](https://github.com/lyes-s/network-device-inventory/wiki/Database-Modeling-and-Design-%E2%9B%93#entity-relationship-e-r-model) as RESTful Web Service developed with Java ecosystem ( [Technology Stack 👍 ](https://github.com/lyes-s/network-device-inventory/wiki/Technology-Stack-%F0%9F%93%9A) ), leveraging [HTTP methods](https://lyes-s.github.io/network-device-inventory/) described by the RFC 2616 protocol with the following requests :
 
 * GET to fetch Network Device(s)
 * PUT to alter a Network Device
