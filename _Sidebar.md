@@ -12,7 +12,7 @@ Table Of Contents
   * [Flyway DB Schema Migration 🕊][flyway-db-schema-migration]
 
 [home]: https://github.com/lyes-s/network-device-inventory/wiki
-[network-device-inventory-rest-api]: https://github.com/lyes-s/network-device-inventory/wiki/Network-Device-Inventory-RESTful-API-%F0%9F%A7%BE
+[network-device-inventory-rest-api]: https://github.com/lyes-s/network-device-inventory/wiki/Network-Device-Inventory-Restful-Web-Service-%F0%9F%A7%BE
 [technology-stack]: https://github.com/lyes-s/network-device-inventory/wiki/Technology-Stack-%F0%9F%93%9A
 [database-modeling-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Database-Modeling-and-Design-%E2%9B%93
 [architecture-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Architecture-&-Design-%F0%9F%8F%97%EF%B8%8F
