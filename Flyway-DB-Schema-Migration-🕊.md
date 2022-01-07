@@ -17,7 +17,7 @@ mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory/deploym
 
 Schema Migration from : V1 -> V2
 
-> DDL V1__init.sql : [Database-Modeling-and-Design#data-definition-language](https://github.com/lyes-s/network-device-inventory/wiki/Database-Modeling-and-Design#data-definition-language)
+> DDL V1__init.sql : [Database-Modeling-and-Design#data-definition-language](https://github.com/lyes-s/network-device-inventory/wiki/Database-Modeling-and-Design-%E2%9B%93#data-definition-language)
 
 ```bash
 mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory/deployment/flyway/sql_versions$ ll
