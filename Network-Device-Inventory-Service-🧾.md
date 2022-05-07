@@ -5,6 +5,29 @@ Table Of Contents
   * [What are Network Devices ?](#what-are-network-devices-)
   * [Objective](#objective)
 
+Related Pages
+
+  * [Technology Stack 📚][technology-stack]
+  * [Database Modeling and Design ⛓][database-modeling-and-design]
+  * [Architecture & Design 🏗️][architecture-and-design]
+  * [Application Test Suite with JUnit 5 & Mockito 🍸][application-test-suite-with-junit-5-&-mockito]
+  * [Documentation with OpenAPI/Swagger 🗃️][documentation-with-openApi-swagger]
+  * [CRUD Operations with Postman 🚀][crud-operations-with-postman]
+  * [Docker Deployment 🐳][docker-deployment]
+  * [Flyway DB Schema Migration 🕊][flyway-db-schema-migration]
+
+[home]: https://github.com/lyes-s/network-device-inventory/wiki
+[network-device-inventory-rest-api]: https://github.com/lyes-s/network-device-inventory/wiki/Network-Device-Inventory-Service-🧾
+[technology-stack]: https://github.com/lyes-s/network-device-inventory/wiki/Technology-Stack-%F0%9F%93%9A
+[database-modeling-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Database-Modeling-and-Design-%E2%9B%93
+[architecture-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Architecture-&-Design-%F0%9F%8F%97%EF%B8%8F
+[application-test-suite-with-junit-5-&-mockito]: https://github.com/lyes-s/network-device-inventory/wiki/Application-Test-Suite-with-JUnit-5-&-Mockito-%F0%9F%8D%B8
+[documentation-with-openApi-swagger]:https://lyes-s.github.io/network-device-inventory/
+[crud-operations-with-postman]: https://github.com/lyes-s/network-device-inventory/wiki/CRUD-Operations-with-Postman-%F0%9F%9A%80
+[docker-deployment]: https://github.com/lyes-s/network-device-inventory/wiki/Docker-Deployment-🐳
+[flyway-db-schema-migration]: https://github.com/lyes-s/network-device-inventory/wiki/Flyway-DB-Schema-Migration-%F0%9F%95%8A
+ 
+
 # What is Restful Web Service ?
 
 _"Restful Web Services is a lightweight, maintainable, and scalable service that is built on the REST architecture. Restful Web Service, expose API from your application in a secure, uniform, stateless manner to the calling client. The calling client can perform predefined operations using the Restful service. The underlying protocol for REST is HTTP."_ [[1]](https://www.guru99.com/restful-web-services.html)
