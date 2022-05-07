@@ -12,7 +12,7 @@ Table Of Contents
     * [JUnit 5 & Mockito Test Suite 🍸][application-test-suite-with-junit-5-&-mockito]
     * [OpenAPI/Swagger Documentation 🗃️][documentation-with-openApi-swagger]
     * [CRUD Operations with Postman 🚀][crud-operations-with-postman]
-    * [Docker Deployment 🐳][docker-deployment]
+    * [Inventory Profile Deployment 🐳][docker-deployment]
     * [Flyway DB Schema Migration 🕊][flyway-db-schema-migration]
 
 [technology-stack]: https://github.com/lyes-s/network-device-inventory/wiki/Technology-Stack-%F0%9F%93%9A
