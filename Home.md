@@ -1,4 +1,4 @@
-<H1 align="center"> Welcome to the Network Device Inventory Microservices Wiki! </H1>
+<H1 align="center"> Welcome to the Network Device Inventory Microservices! </H1>
 
 
 Table Of Contents
