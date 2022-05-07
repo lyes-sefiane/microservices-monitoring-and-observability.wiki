@@ -8,7 +8,7 @@
 # Bash Script Executable
 
 ```bash
-mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory/deployment$ chmod +x network-device-inventory-flyway-db-schema-migration-script
+mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory$ chmod +x scripts/inventory-profile-deployment/network-device-inventory-flyway-db-schema-migration-script
 ```
 
 # Flyway DB Schema Migration
@@ -20,7 +20,7 @@ Schema Migration from : V1 -> V2
 > DDL V1__init.sql : [Database-Modeling-and-Design#data-definition-language](https://github.com/lyes-s/network-device-inventory/wiki/Database-Modeling-and-Design-%E2%9B%93#data-definition-language)
 
 ```bash
-mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory/deployment/flyway/sql_versions$ ll
+mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory/flyway-service/sql_versions$ ll
 total 16
 drwxrwxr-x 2 lsefiane lsefiane 4096 Jan  1 23:41 ./
 drwxrwxr-x 3 lsefiane lsefiane 4096 Jan  1 19:26 ../
@@ -31,7 +31,7 @@ drwxrwxr-x 3 lsefiane lsefiane 4096 Jan  1 19:26 ../
 > DDL V2__add_description_column_to_table_network_device
 
 ```sql
-mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory/deployment/flyway/sql_versions$ cat V2__add_description_column_to_table_network_device.sql
+mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory/flyway-service/sql_versions$ cat V2__add_description_column_to_table_network_device.sql
 ALTER TABLE network_device
 ADD description VARCHAR (255) NOT NULL;
 ```
@@ -41,7 +41,7 @@ ADD description VARCHAR (255) NOT NULL;
 > Successfully applied 1 migration to schema "public", now at version v2 (execution time 00:00.037s)
 
 ```bash
-mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory/deployment$ ./network-device-inventory-flyway-db-schema-migration-script
+mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory$ ./scripts/inventory-profile-deployment/network-device-inventory-flyway-db-schema-migration-script
 
 ███╗   ██╗███████╗████████╗██╗    ██╗ ██████╗ ██████╗ ██╗  ██╗    ██████╗ ███████╗██╗   ██╗██╗ ██████╗███████╗
 ████╗  ██║██╔════╝╚══██╔══╝██║    ██║██╔═══██╗██╔══██╗██║ ██╔╝    ██╔══██╗██╔════╝██║   ██║██║██╔════╝██╔════╝
