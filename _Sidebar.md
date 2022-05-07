@@ -5,7 +5,7 @@ Table Of Contents
   * [Network Device Inventory Service 🧾][network-device-inventory-rest-api]
     * [Database Modeling and Design ⛓][database-modeling-and-design]
     * [Architecture & Design 🏗️][architecture-and-design]
-    * [Application Test Suite with JUnit 5 & Mockito 🍸][application-test-suite-with-junit-5-&-mockito]
+    * [JUnit 5 & Mockito Test Suite 🍸][application-test-suite-with-junit-5-&-mockito]
     * [OpenAPI/Swagger Documentation 🗃️][documentation-with-openApi-swagger]
     * [CRUD Operations with Postman 🚀][crud-operations-with-postman]
     * [Docker Deployment 🐳][docker-deployment]
