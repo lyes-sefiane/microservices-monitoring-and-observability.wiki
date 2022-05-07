@@ -1,5 +1,8 @@
 <H1 align="center"> Welcome to the Network Device Inventory Microservices! </H1>
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/microservice.png">
+</p>
 
 Table Of Contents
 
