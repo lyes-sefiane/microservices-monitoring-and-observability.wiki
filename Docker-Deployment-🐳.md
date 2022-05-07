@@ -10,14 +10,13 @@
 
 ```bash
 
-mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory/deployment$ chmod +x network-device-inventory-docker-deployment-script
-
+mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory$ chmod +x scripts/inventory-profile-deployment/network-device-inventory-docker-deployment-script
 ```
 
 # Docker Compose UP
 
 ```bash
-mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory/deployment$ ./network-device-inventory-docker-deployment-script
+mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory$ ./scripts/inventory-profile-deployment/network-device-inventory-docker-deployment-script
 
 ███╗   ██╗███████╗████████╗██╗    ██╗ ██████╗ ██████╗ ██╗  ██╗    ██████╗ ███████╗██╗   ██╗██╗ ██████╗███████╗
 ████╗  ██║██╔════╝╚══██╔══╝██║    ██║██╔═══██╗██╔══██╗██║ ██╔╝    ██╔══██╗██╔════╝██║   ██║██║██╔════╝██╔════╝
@@ -55,7 +54,7 @@ Creating flyway                   ... done
 
 ```
 ```bash
-mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory/deployment$ docker container ls -a
+mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory$ docker container ls -a
 CONTAINER ID   IMAGE                                      COMMAND                  CREATED          STATUS                              PORTS                                       NAMES
 44a071d1c9c5   flyway/flyway:latest                       "flyway -locations=f…"   25 minutes ago   Exited (0) 25 minutes ago                                                       flyway
 26469081be1d   lsefiane/network-device-inventory:latest   "java -jar network-d…"   25 minutes ago   Up 25 minutes (healthy)             0.0.0.0:8080->8080/tcp, :::8080->8080/tcp   network-device-inventory
@@ -64,7 +63,7 @@ CONTAINER ID   IMAGE                                      COMMAND               
 ## postgreSQL
 
 ```bash
-mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory/deployment$ docker logs postgreSQL
+mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory$ docker logs postgreSQL
 The files belonging to this database system will be owned by user "postgres".
 This user must also own the server process.
 
@@ -138,7 +137,7 @@ Successfully applied 1 migration to schema "public", now at version v1 (executio
 ## Network Device Inventory
 
 ```bash
-mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory/deployment$ docker logs network-device-inventory
+mitsuke ( ◥◣_◢◤ ) : ~/eclipse-workspace/network-device-inventory$ docker logs network-device-inventory
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
