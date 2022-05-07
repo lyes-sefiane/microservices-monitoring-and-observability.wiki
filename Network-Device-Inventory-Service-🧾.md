@@ -7,13 +7,12 @@ Table Of Contents
 
 Related Pages
 
-  * [Technology Stack 📚][technology-stack]
   * [Database Modeling and Design ⛓][database-modeling-and-design]
   * [Architecture & Design 🏗️][architecture-and-design]
   * [Application Test Suite with JUnit 5 & Mockito 🍸][application-test-suite-with-junit-5-&-mockito]
-  * [Documentation with OpenAPI/Swagger 🗃️][documentation-with-openApi-swagger]
+  * [OpenAPI/Swagger Documentation 🗃️][documentation-with-openApi-swagger]
   * [CRUD Operations with Postman 🚀][crud-operations-with-postman]
-  * [Docker Deployment 🐳][docker-deployment]
+  * [Inventory Profile Deployment 🐳][docker-deployment]
   * [Flyway DB Schema Migration 🕊][flyway-db-schema-migration]
 
 [home]: https://github.com/lyes-s/network-device-inventory/wiki
