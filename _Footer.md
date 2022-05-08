@@ -1,3 +1,3 @@
-_"A winner is a dreamer who never gives up."_
+_"The higher we soar the smaller we appear to those who cannot fly."_
 
-[Nelson Mandela]
+[Friedrich Nietzsche]
