@@ -15,6 +15,8 @@ Table Of Contents
     * [Inventory Profile Deployment 🐳][docker-deployment]
     * [Flyway DB Schema Migration 🕊][flyway-db-schema-migration]
   * [Microservices Monitoring][microservices-monitoring]
+    * [Architecture and Design][architecture-and-design]
+    * [Grafana][grafana]
 
 [technology-stack]: https://github.com/lyes-s/network-device-inventory/wiki/Technology-Stack-%F0%9F%93%9A
 [network-device-inventory-rest-api]: https://github.com/lyes-s/network-device-inventory/wiki/Network-Device-Inventory-Service-🧾
@@ -26,3 +28,5 @@ Table Of Contents
 [docker-deployment]: https://github.com/lyes-s/network-device-inventory/wiki/Docker-Deployment-%F0%9F%90%B3
 [flyway-db-schema-migration]: https://github.com/lyes-s/network-device-inventory/wiki/Flyway-DB-Schema-Migration-%F0%9F%95%8A
 [microservices-monitoring]: https://github.com/lyes-s/network-device-inventory/wiki/Microservices-Monitoring
+[architecture-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Architecture-and-Design
+[grafana]: https://github.com/lyes-s/network-device-inventory/wiki/Grafana
