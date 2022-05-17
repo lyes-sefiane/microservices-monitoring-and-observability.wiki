@@ -26,5 +26,5 @@ Table Of Contents
 [docker-deployment]: https://github.com/lyes-s/network-device-inventory/wiki/Docker-Deployment-🐳
 [flyway-db-schema-migration]: https://github.com/lyes-s/network-device-inventory/wiki/Flyway-DB-Schema-Migration-%F0%9F%95%8A
 [miceroservices-monitoring]: https://github.com/lyes-s/network-device-inventory/wiki/Microservices-Monitoring
-[architecture-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Architecture-and-Design
+[monitoring-architecture-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Monitoring-Architecture-and-Design
 [grafana]: https://github.com/lyes-s/network-device-inventory/wiki/Grafana
