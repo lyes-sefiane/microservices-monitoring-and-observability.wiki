@@ -11,7 +11,7 @@ Table Of Contents
     * [Inventory Profile Deployment 🐳][docker-deployment]
     * [Flyway DB Schema Migration 🕊][flyway-db-schema-migration]
   * [Microservices Monitoring][miceroservices-monitoring]
-    * [Architecture and Design][architecture-and-design]
+    * [Architecture and Design][monitoring-architecture-and-design]
     * [Grafana][grafana]
 
 
