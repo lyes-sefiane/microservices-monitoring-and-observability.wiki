@@ -10,7 +10,7 @@ Table Of Contents
     * [CRUD Operations with Postman 🚀][crud-operations-with-postman]
     * [Inventory Profile Deployment 🐳][docker-deployment]
     * [Flyway DB Schema Migration 🕊][flyway-db-schema-migration]
-  * [Microservices Monitoring][miceroservices-monitoring]
+  * [Monitoring][monitoring]
     * [Architecture and Design][monitoring-architecture-and-design]
     * [Grafana][grafana]
 
