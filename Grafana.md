@@ -23,6 +23,12 @@ Part 2
 </p>
 
 # Java, Spring Boot applications metrics. (Micrometer/Prometheus)
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/jvm-memory.PNG" width="100%">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/heap.PNG" width="100%">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/garbage.PNG" width="100%">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/buffer.PNG" width="100%">
+</p>
 
 # Postgres exporter metrics. (Postgres-exporter/Prometheus)
 <p align="center">
