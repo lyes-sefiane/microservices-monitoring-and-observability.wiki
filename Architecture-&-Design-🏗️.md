@@ -9,7 +9,7 @@
 # High Level Architecture
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/Architecture.PNG" width="100%">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/inventory-restful-web-service.PNG" width="100%">
 </p>
 
  # Network Device Inventory Design
