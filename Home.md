@@ -14,7 +14,7 @@ Table Of Contents
     * [CRUD Operations with Postman 🚀][crud-operations-with-postman]
     * [Inventory Profile Deployment 🐳][docker-deployment]
     * [Flyway DB Schema Migration 🕊][flyway-db-schema-migration]
-  * [Microservices Monitoring][microservices-monitoring]
+  * [Monitoring][monitoring]
     * [Architecture and Design][monitoring-architecture-and-design]
     * [Grafana][grafana]
 
@@ -27,6 +27,6 @@ Table Of Contents
 [crud-operations-with-postman]: https://github.com/lyes-s/network-device-inventory/wiki/CRUD-Operations-with-Postman-%F0%9F%9A%80
 [docker-deployment]: https://github.com/lyes-s/network-device-inventory/wiki/Docker-Deployment-%F0%9F%90%B3
 [flyway-db-schema-migration]: https://github.com/lyes-s/network-device-inventory/wiki/Flyway-DB-Schema-Migration-%F0%9F%95%8A
-[microservices-monitoring]: https://github.com/lyes-s/network-device-inventory/wiki/Microservices-Monitoring
+[monitoring]: https://github.com/lyes-s/network-device-inventory/wiki/Microservices-Monitoring
 [monitoring-architecture-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Monitoring-Architecture-and-Design
 [grafana]: https://github.com/lyes-s/network-device-inventory/wiki/Grafana
