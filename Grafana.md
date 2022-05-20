@@ -22,3 +22,8 @@ Part 2
 </p>
 
 # Postgres exporter metrics. (Postgres-exporter/Prometheus)
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/general-settings.PNG" width="100%">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/crud-operations.PNG" width="100%">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/checkpoint.PNG" width="100%">
+</p>
