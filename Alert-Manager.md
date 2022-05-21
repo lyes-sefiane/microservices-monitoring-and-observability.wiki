@@ -1,8 +1,8 @@
 **Table Of Contents**
-* [Alert Manager Configuration](#alert-manager-configuration)
+* [Configuration](#alert-manager-configuration)
 
 
-# Alert Manager Configuration
+# Configuration
 
 * [alertmanager.yml](https://github.com/lyes-s/network-device-inventory/blob/master/alertmanager-service/alertmanager.yml)
 
