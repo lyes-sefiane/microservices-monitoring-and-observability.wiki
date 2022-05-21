@@ -13,7 +13,8 @@ global:
 
   resolve_timeout: 1m
 
-  # The API URL to use for Slack notifications.
+  # The API URL to use for Slack notifications (WebHook URL).
+  # Refer to the screenshot : https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/integration-settings.PNG
   slack_api_url: <ADD_YOUR_SLACK_API_URL>
 
 
