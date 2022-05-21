@@ -17,6 +17,7 @@ Table Of Contents
   * [Monitoring][monitoring]
     * [Architecture and Design][monitoring-architecture-and-design]
     * [Grafana][grafana]
+    * [Prometheus][prometheus]
 
 [technology-stack]: https://github.com/lyes-s/network-device-inventory/wiki/Technology-Stack-%F0%9F%93%9A
 [network-device-inventory-rest-api]: https://github.com/lyes-s/network-device-inventory/wiki/Network-Device-Inventory-Service-🧾
@@ -30,3 +31,4 @@ Table Of Contents
 [monitoring]: https://github.com/lyes-s/network-device-inventory/wiki/Monitoring
 [monitoring-architecture-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Monitoring-Architecture-and-Design
 [grafana]: https://github.com/lyes-s/network-device-inventory/wiki/Grafana
+[prometheus]: https://github.com/lyes-s/network-device-inventory/wiki/Prometheus
