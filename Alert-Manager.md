@@ -51,7 +51,3 @@ receivers:
             {{ end }}
           {{ end }}
 ```
-
-# Slack Alerts Configuration
-
-* TODO
