@@ -16,6 +16,7 @@ Table Of Contents
     * [Slack Alerts][slack-alerts]
     * [Alert Manager][alert-manager]
     * [Grafana][grafana]
+    * [Firing Alerts Simulation][firing-alerts-simulation]
 
 [home]: https://github.com/lyes-s/network-device-inventory/wiki
 [technology-stack]: https://github.com/lyes-s/network-device-inventory/wiki/Technology-Stack-%F0%9F%93%9A
@@ -33,3 +34,4 @@ Table Of Contents
 [prometheus]: https://github.com/lyes-s/network-device-inventory/wiki/Prometheus
 [slack-alerts]: https://github.com/lyes-s/network-device-inventory/wiki/Slack-Alerts
 [alert-manager]: https://github.com/lyes-s/network-device-inventory/wiki/Alert-Manager
+[firing-alerts-simulation]: https://github.com/lyes-s/network-device-inventory/wiki/Firing-Alerts-Simulation
