@@ -16,10 +16,10 @@ Table Of Contents
     * [Flyway DB Schema Migration 🕊][flyway-db-schema-migration]
   * [Monitoring][monitoring]
     * [Architecture and Design][monitoring-architecture-and-design]
-    * [Grafana][grafana]
     * [Prometheus][prometheus]
     * [Slack Alerts][slack-alerts]
     * [Alert Manager][alert-manager]
+    * [Grafana][grafana]
 
 
 [technology-stack]: https://github.com/lyes-s/network-device-inventory/wiki/Technology-Stack-%F0%9F%93%9A
