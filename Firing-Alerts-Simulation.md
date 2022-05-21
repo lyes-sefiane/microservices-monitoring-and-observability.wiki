@@ -23,3 +23,22 @@ e36c1400ad61   gcr.io/cadvisor/cadvisor:latest                "/usr/bin/cadvisor
 b7a4243a80ae   consul:latest                                  "docker-entrypoint.s…"   10 minutes ago   Up 10 minutes             8300-8302/tcp, 8500/tcp, 8301-8302/udp, 8600/tcp, 8600/udp   consul
 6d358300da0e   prom/node-exporter                             "/bin/node_exporter …"   10 minutes ago   Up 10 minutes             9100/tcp                                                     node-exporter
 ```
+
+# Docker Instance Down Simulation
+
+* In this case we simulate 02 instances down : cadvisor and consul.
+
+```
+lyes-s ( ◥◣_◢◤ ) ~ $ docker stop cadvisor consul
+
+cadvisor
+consul
+```
+
+# Firing Alerts
+
+## Slack Alerts : [Active] Instance Down
+
+## Slack Alerts : [Resolved] Instance Down
+
+
