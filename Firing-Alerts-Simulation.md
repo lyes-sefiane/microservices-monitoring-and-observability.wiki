@@ -1,5 +1,7 @@
 **Table Of Contents**
 * [Docker Compose UP](#docker-compose-up)
+* [Docker Instance Down Simulation](#docker-instance-down-simulation)
+* [Firing Alerts](#firing-alerts)
 
 
 # Docker Compose UP
@@ -39,6 +41,13 @@ consul
 
 ## Slack Alerts : [Active] Instance Down
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/instance-down-alerts.PNG" width="100%">
+</p>
+
 ## Slack Alerts : [Resolved] Instance Down
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/resolved-instance-down-alerts.PNG" width="100%">
+</p>
 

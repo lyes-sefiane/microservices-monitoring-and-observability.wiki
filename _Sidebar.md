@@ -17,6 +17,7 @@ Table Of Contents
     * [Alert Manager][alert-manager]
     * [Grafana][grafana]
     * [Firing Alerts Simulation][firing-alerts-simulation]
+  * [CircleCI: Continuous Integration and Delivery][circle-ci]
 
 [home]: https://github.com/lyes-s/network-device-inventory/wiki
 [technology-stack]: https://github.com/lyes-s/network-device-inventory/wiki/Technology-Stack-%F0%9F%93%9A
@@ -35,3 +36,4 @@ Table Of Contents
 [slack-alerts]: https://github.com/lyes-s/network-device-inventory/wiki/Slack-Alerts
 [alert-manager]: https://github.com/lyes-s/network-device-inventory/wiki/Alert-Manager
 [firing-alerts-simulation]: https://github.com/lyes-s/network-device-inventory/wiki/Firing-Alerts-Simulation
+[circle-ci]: https://github.com/lyes-s/network-device-inventory/wiki/CircleCI-Continuous-Integration-and-Delivery
