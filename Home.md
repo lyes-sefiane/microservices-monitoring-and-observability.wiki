@@ -40,4 +40,4 @@ Table Of Contents
 [slack-alerts]: https://github.com/lyes-s/network-device-inventory/wiki/Slack-Alerts
 [alert-manager]: https://github.com/lyes-s/network-device-inventory/wiki/Alert-Manager
 [firing-alerts-simulation]: https://github.com/lyes-s/network-device-inventory/wiki/Firing-Alerts-Simulation
-[circle-ci]: https://github.com/lyes-s/network-device-inventory/wiki/CircleCI:-Continuous-Integration-and-Delivery
+[circle-ci]: https://github.com/lyes-s/network-device-inventory/wiki/CircleCI-Continuous-Integration-and-Delivery
