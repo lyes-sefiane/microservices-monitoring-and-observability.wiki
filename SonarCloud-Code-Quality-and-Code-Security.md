@@ -28,7 +28,7 @@
 
 ```
 orbs:
-  snyk: snyk/snyk@1.1.2
+  sonarcloud: sonarsource/sonarcloud@1.1.0
 ```
 
 #### Job Definition
