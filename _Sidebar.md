@@ -17,9 +17,9 @@ Table Of Contents
     * [Alert Manager][alert-manager]
     * [Grafana][grafana]
     * [Firing Alerts Simulation][firing-alerts-simulation]
-  * [CircleCI: Continuous Integration and Delivery][circle-ci]
   * [Snyk: Securing Code, Dependencies, Containers and Infrastructure as Code][snyk]
   * [SonarCloud: Code Quality and Code Security][sonar-cloud]
+  * [CircleCI: Continuous Integration and Delivery][circle-ci]
 
 [home]: https://github.com/lyes-s/network-device-inventory/wiki
 [technology-stack]: https://github.com/lyes-s/network-device-inventory/wiki/Technology-Stack-%F0%9F%93%9A
