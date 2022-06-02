@@ -1,9 +1,9 @@
 **Table Of Contents**
-* [What is SonarCloud](#what-is-sonarcloud)
+* [What is SonarCloud ?](#what-is-sonarcloud)
 * [Analysis Method](#analysis-method)
   * [CI Based Analysis](#ci-based-analysis)
 
-# What is SonarCloud
+# What is SonarCloud ?
 
 * Please refer to the official documentation available at https://docs.sonarcloud.io/
 
