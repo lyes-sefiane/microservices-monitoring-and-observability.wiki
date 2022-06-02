@@ -20,7 +20,7 @@
 1. Analyze projects - Select repositories (including Organization Import/Creation)
 2. Navigate to Administration > Analysis Method & Deactivate SonarCloud Automatic Analysis
 
-### Circle CI
+### CircleCI
 
 * Please refer to [.circleci/config.yml](https://github.com/lyes-s/network-device-inventory/blob/master/.circleci/config.yml) for more information
 
