@@ -22,6 +22,7 @@ Table Of Contents
     * [Grafana][grafana]
     * [Firing Alerts Simulation][firing-alerts-simulation]
   * [CircleCI: Continuous Integration and Delivery][circle-ci]
+* [Snyk: Securing Code, Dependencies, Containers and Infrastructure as Code][snyk]
   * [SonarCloud: Code Quality and Code Security][sonar-cloud] 
 
 
@@ -43,3 +44,4 @@ Table Of Contents
 [firing-alerts-simulation]: https://github.com/lyes-s/network-device-inventory/wiki/Firing-Alerts-Simulation
 [circle-ci]: https://github.com/lyes-s/network-device-inventory/wiki/CircleCI-Continuous-Integration-and-Delivery
 [sonar-cloud]: https://github.com/lyes-s/network-device-inventory/wiki/SonarCloud-Code-Quality-and-Code-Security
+[snyk]: https://github.com/lyes-s/network-device-inventory/wiki/Snyk-Securing-Code,-Dependencies,-Containers,-and-Infrastructure-as-Code
