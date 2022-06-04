@@ -7,7 +7,7 @@
 
 * Please refer to the official documentation available at https://docs.sonarcloud.io/
 
-![Image](https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/sonarcloud-v2.PNG)
+![Image](https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/sonarcloud-v3.PNG)
 
 # Analysis Method
 
