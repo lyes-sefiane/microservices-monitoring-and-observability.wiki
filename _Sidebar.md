@@ -2,7 +2,7 @@ Table Of Contents
 
   * [Home][home]
   * [Technology Stack 📚][technology-stack]
-  * [The Twelve Factor App Methodology][12-factor]
+  * [The Twelve Factor App Methodology 🔥][12-factor]
   * [Network Device Inventory Service 🧾][network-device-inventory-rest-api]
     * [Database Modeling and Design ⛓][database-modeling-and-design]
     * [Architecture & Design 🏗️][architecture-and-design]
