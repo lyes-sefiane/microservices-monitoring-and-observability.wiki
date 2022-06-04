@@ -23,7 +23,7 @@ Table Of Contents
   * [CircleCI: Continuous Integration and Delivery][circle-ci]
 
 [home]: https://github.com/lyes-s/network-device-inventory/wiki
-[12-factor]: https://github.com/lyes-s/network-device-inventory/wiki/The-Twelve-Factor-App-Methodology
+[12-factor]: https://github.com/lyes-s/network-device-inventory/wiki/The-Twelve-Factor-App-Methodology-%F0%9F%94%A5
 [technology-stack]: https://github.com/lyes-s/network-device-inventory/wiki/Technology-Stack-%F0%9F%93%9A
 [network-device-inventory-rest-api]: https://github.com/lyes-s/network-device-inventory/wiki/Network-Device-Inventory-Service-🧾
 [database-modeling-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Database-Modeling-and-Design-%E2%9B%93
