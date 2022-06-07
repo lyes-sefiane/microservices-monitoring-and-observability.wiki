@@ -12,6 +12,7 @@ Table Of Contents
     * [Inventory Profile Deployment 🐳][docker-deployment]
     * [Flyway DB Schema Migration 🕊][flyway-db-schema-migration]
   * [Network Graph Service 🌟][network-graph-service]
+    * [Learning MongoDB][learning-mongo-db]
   * [Monitoring][monitoring]
     * [Architecture and Design][monitoring-architecture-and-design]
     * [Prometheus][prometheus]
@@ -35,6 +36,7 @@ Table Of Contents
 [docker-deployment]: https://github.com/lyes-s/network-device-inventory/wiki/Docker-Deployment-🐳
 [flyway-db-schema-migration]: https://github.com/lyes-s/network-device-inventory/wiki/Flyway-DB-Schema-Migration-%F0%9F%95%8A
 [network-graph-service]: https://github.com/lyes-s/network-device-inventory/wiki/Network-Graph-Service-%F0%9F%8C%9F
+[learning-mongo-db]: https://github.com/lyes-s/network-device-inventory/wiki/Learning-MongoDB-%F0%9F%A7%BE
 [monitoring]: https://github.com/lyes-s/network-device-inventory/wiki/Monitoring
 [monitoring-architecture-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Monitoring-Architecture-and-Design
 [grafana]: https://github.com/lyes-s/network-device-inventory/wiki/Grafana
