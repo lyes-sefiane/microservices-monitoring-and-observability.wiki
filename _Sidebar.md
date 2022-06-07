@@ -12,7 +12,7 @@ Table Of Contents
     * [Inventory Profile Deployment 🐳][docker-deployment]
     * [Flyway DB Schema Migration 🕊][flyway-db-schema-migration]
   * [Network Graph Service 🌟][network-graph-service]
-    * [Learning MongoDB][learning-mongo-db]
+    * [Learning MongoDB 🧾][learning-mongo-db]
   * [Monitoring][monitoring]
     * [Architecture and Design][monitoring-architecture-and-design]
     * [Prometheus][prometheus]
