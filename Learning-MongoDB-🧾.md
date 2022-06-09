@@ -1,19 +1,14 @@
 Table Of Contents
 
   * [What Is MongoDB?](#What-Is-MongoDB)
-  * [MongoDB With Docker](#MongoDB-With-Docker)
+  * [MongoDB With Docker Environment Setup](#MongoDB-With-Docker-Environment-Setup)
+  * [Mongo Express](#mongo-express)
 
 # What Is MongoDB?
 
 "_MongoDB is a document database with the scalability and flexibility that you want with the querying and indexing that you need_" [ [1] ](https://www.mongodb.com/what-is-mongodb).
 
-# MongoDB With Docker
-
-## Docker Compose up
-
-```
-docker-compose -f mongodb.yml --env-file .env up -d
-```
+# MongoDB With Docker Environment Setup
 
 ## Docker Compose YML File
 
@@ -58,7 +53,43 @@ MONGO_EXPRESS_PORT=8081
 
 ## DB Init .sh File
 
+* [recipes.json](https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/data/recipes.json)
+* [users.json](https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/data/users.json)
+
 ```
 mongoimport --db cooker --collection recipes --drop --file /docker-entrypoint-initdb.d/recipes.json --jsonArray
 mongoimport --db cooker --collection users --drop --file /docker-entrypoint-initdb.d/users.json --jsonArray
 ```
+
+## Docker Compose up
+
+```
+lyes-s ( ◥◣_◢◤ ) ~/Documents/learning-mongo $ docker-compose -f mongodb.yml --env-file .env up -d
+
+Creating network "learning-mongo_default" with the default driver
+Creating mongodb ...
+Creating mongo-express ...
+Creating mongo-express ... done
+Creating mongodb       ... done
+```
+
+## Mongo Express
+
+```
+URL : http://localhost:8081/
+```
+### Mongo Express UI
+
+![Image](https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/mongo-express.PNG)
+
+### Cooker DB
+
+![Image](https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/cooker-db.PNG)
+
+### Collection Recipes
+
+![Image](https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/collection-recipes.PNG)
+
+### Collection Users
+
+![Image](https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/collections-users.PNG)
