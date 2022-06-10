@@ -1,16 +1,17 @@
 Table Of Contents
 
   * [What Is MongoDB?](#What-Is-MongoDB)
-  * [MongoDB With Docker Environment Setup](#MongoDB-With-Docker-Environment-Setup)
-  * [Mongo Express](#mongo-express)
+  * [Getting Started](#getting-started)
+    * [MongoDB With Docker Environment Setup](#MongoDB-With-Docker-Environment-Setup)
+    * [Mongo Express](#mongo-express)
 
 # What Is MongoDB?
 
 "_MongoDB is a document database with the scalability and flexibility that you want with the querying and indexing that you need_" [ [1] ](https://www.mongodb.com/what-is-mongodb).
 
-# MongoDB With Docker Environment Setup
+# Getting Started
 
-## Docker Compose YML File
+## MongoDB With Docker Environment Setup
 
 ```
 version: "3.9"
@@ -51,7 +52,7 @@ MONGDB_PORT=27017
 MONGO_EXPRESS_PORT=8081
 ```
 
-## DB Init .sh File
+## Import Data with Mongo Import
 
 * [recipes.json](https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/data/recipes.json)
 * [users.json](https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/data/users.json)
