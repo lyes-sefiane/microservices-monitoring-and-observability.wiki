@@ -5,6 +5,7 @@ Table Of Contents
     * [MongoDB With Docker Environment Setup](#MongoDB-With-Docker-Environment-Setup)
     * [Mongo Express](#mongo-express)
   * [Documents and Collections](#documents-and-collections)
+    * [Create Document](#create-document)
 
 # What Is MongoDB?
 
@@ -135,3 +136,8 @@ local   0.000GB
 > use cooker
 switched to db cooker
 ```
+## Create Document
+
+### What is a Document ?
+
+MongoDB documents are field-value pairs stored in a JSON like format called BSON (Binary JSON).
