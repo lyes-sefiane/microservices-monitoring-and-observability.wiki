@@ -136,8 +136,26 @@ local   0.000GB
 > use cooker
 switched to db cooker
 ```
-## Create Document
+# Create Document
 
-### What is a Document ?
+## What is a Document ?
 
 MongoDB documents are field-value pairs stored in a JSON like format called BSON (Binary JSON).
+
+## Using .insertOne() to Insert a Document to a Collection
+
+```
+// Preparing a document
+> doc = { "title": "Tacos", "desc" : "Yummie tacos", "cook_time" : 20 };
+
+{ "title" : "Tacos", "desc" : "Yummie tacos", "cook_time" : 20 }
+
+// Insert the document "doc" to "recipes" Collection
+> db.recipes.insertOne(doc)
+
+// Success.
+{
+        "acknowledged" : true,
+        "insertedId" : ObjectId("62a29c6859e7529499943d7c")
+}
+```
