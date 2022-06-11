@@ -7,6 +7,8 @@ Table Of Contents
   * [Query a Specific Document with a Specific Attributes to Include and Exclude](#query-a-specific-document-with-a-specific-attributes-to-include-and-exclude)
   * [Query a Specific Document with a Regex](#query-a-specific-document-with-a-regex)
 * [Limit](#limit)
+* [Sort](#sort)
+* [Skip](#skip)
 
 # Find
 
@@ -152,4 +154,50 @@ The limit() function in MongoDB is used to specify the maximum number of results
         "_id" : ObjectId("5e6fd805fa98021236426a24"),
         "title" : "Chicken Soft Tacos"
 }
+```
+# Sort
+
+The sort() method consists of two basic building blocks. These building blocks are fields to be sorted and the sort order. [ [1] ](https://www.bmc.com/blogs/mongodb-sorting/)
+
+* 1 : ASC
+
+```
+> db.recipes.find({}, {"title" : 1}).sort({"title" : 1})
+
+{ "_id" : ObjectId("5edf1cd43260aab97ea0d588"), "title" : "Apple Pie" }
+{ "_id" : ObjectId("5e87856d07beb474c074c5ca"), "title" : "Brown Sugar Meatloaf" }
+{ "_id" : ObjectId("5e6fd805fa98021236426a24"), "title" : "Chicken Soft Tacos" }
+{ "_id" : ObjectId("5e878f5220a4f574c0aa56db"), "title" : "Maple Smoked Salmon" }
+{ "_id" : ObjectId("5e877cba20a4f574c0aa56da"), "title" : "Pancakes" }
+{ "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"), "title" : "Tacos" }
+{ "_id" : ObjectId("5edf1d313260aab97ea0d589"), "title" : "Zucchini Brownies" }
+```
+
+* -1 : DESC
+
+```
+> db.recipes.find({}, {"title" : 1}).sort({"title" : -1})
+
+{ "_id" : ObjectId("5edf1d313260aab97ea0d589"), "title" : "Zucchini Brownies" }
+{ "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"), "title" : "Tacos" }
+{ "_id" : ObjectId("5e877cba20a4f574c0aa56da"), "title" : "Pancakes" }
+{ "_id" : ObjectId("5e878f5220a4f574c0aa56db"), "title" : "Maple Smoked Salmon" }
+{ "_id" : ObjectId("5e6fd805fa98021236426a24"), "title" : "Chicken Soft Tacos" }
+{ "_id" : ObjectId("5e87856d07beb474c074c5ca"), "title" : "Brown Sugar Meatloaf" }
+{ "_id" : ObjectId("5edf1cd43260aab97ea0d588"), "title" : "Apple Pie" }
+```
+
+# Skip
+
+The skip() method will skip the first n document from the query result
+
+```
+> db.recipes.find({}, {"title" : 1}).sort({"title" : -1}).skip(2);
+
+{ "_id" : ObjectId("5e877cba20a4f574c0aa56da"), "title" : "Pancakes" }
+{ "_id" : ObjectId("5e878f5220a4f574c0aa56db"), "title" : "Maple Smoked Salmon" }
+{ "_id" : ObjectId("5e6fd805fa98021236426a24"), "title" : "Chicken Soft Tacos" }
+{ "_id" : ObjectId("5e87856d07beb474c074c5ca"), "title" : "Brown Sugar Meatloaf" }
+{ "_id" : ObjectId("5edf1cd43260aab97ea0d588"), "title" : "Apple Pie" }
+
 ```
