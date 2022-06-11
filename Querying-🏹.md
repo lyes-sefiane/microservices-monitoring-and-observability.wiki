@@ -1,13 +1,14 @@
 Table Of Contents
 
-* [.find()](#find)
+* [Find](#find)
   * [Query Documents](#query-documents)
   * [Query a Specific Document](#query-a-specific-document)
   * [Query a Specific Document with a Specific Attributes](#query-a-specific-document-with-a-specific-attributes)
   * [Query a Specific Document with a Specific Attributes to Include and Exclude](#query-a-specific-document-with-a-specific-attributes-to-include-and-exclude)
   * [Query a Specific Document with a Regex](#query-a-specific-document-with-a-regex)
+* [Limit](#limit)
 
-# .find()
+# Find
 
 ## Query Documents
 
@@ -140,4 +141,15 @@ Table Of Contents
 > db.recipes.find({"title" : {$regex : /taco/i }}, {"title" : 1});
 { "_id" : ObjectId("5e6fd805fa98021236426a24"), "title" : "Chicken Soft Tacos" }
 { "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"), "title" : "Tacos" }
+```
+# Limit
+
+The limit() function in MongoDB is used to specify the maximum number of results to be returned.
+
+```
+> db.recipes.find({ "title" : {$regex : /taco/i} }, {"title" : 1}).limit(1).pretty();
+{
+        "_id" : ObjectId("5e6fd805fa98021236426a24"),
+        "title" : "Chicken Soft Tacos"
+}
 ```
