@@ -1,25 +1,27 @@
 Table Of Contents
 
-* [Find](#find)
-  * [Query Documents](#query-documents)
-  * [Query a Specific Document](#query-a-specific-document)
-  * [Query a Specific Document with a Specific Attributes](#query-a-specific-document-with-a-specific-attributes)
-  * [Query a Specific Document with a Specific Attributes to Include and Exclude](#query-a-specific-document-with-a-specific-attributes-to-include-and-exclude)
-  * [Query a Specific Document with a Regex](#query-a-specific-document-with-a-regex)
-* [Limit](#limit)
-* [Sort](#sort)
-* [Skip](#skip)
-* [Comparison Query Operators](#comparison-query-operators)
-* [Logical Query Operators](#logical-query-operators)
-  * [AND](#and)
-  * [OR](#or)
-* [Array Query Operators](#arrays-query-operators)
-  * [All](#all)
-  * [In](#in)
+* [Read Documents](#read-documents)
+  * [Find](#find)
+    * [Query Documents](#query-documents)
+    * [Query a Specific Document](#query-a-specific-document)
+    * [Query a Specific Document with a Specific Attributes](#query-a-specific-document-with-a-specific-attributes)
+    * [Query a Specific Document with a Specific Attributes to Include and Exclude](#query-a-specific-document-with-a-specific-attributes-to-include-and-exclude)
+    * [Query a Specific Document with a Regex](#query-a-specific-document-with-a-regex)
+  * [Limit](#limit)
+  * [Sort](#sort)
+  * [Skip](#skip)
+  * [Comparison Query Operators](#comparison-query-operators)
+  * [Logical Query Operators](#logical-query-operators)
+    * [AND](#and)
+    * [OR](#or)
+  * [Array Query Operators](#arrays-query-operators)
+    * [All](#all)
+    * [In](#in)
+* [Update Documents](#update-documents)
 
-# Find
-
-## Query Documents
+# Read Documents
+## Find
+### Query Documents
 
 ```
 // Find All Documents in "recipes" Collection
@@ -40,7 +42,7 @@ Table Of Contents
 }
 ```
 
-## Query a Specific Document  
+### Query a Specific Document  
 
 ```
 > db.recipes.find({"title" : "Tacos"}).pretty();
@@ -110,7 +112,7 @@ Table Of Contents
 }
 ```
 
-## Query a Specific Document with a Specific Attributes
+### Query a Specific Document with a Specific Attributes
 
 * By default, the query result returns all document fields. It is possible to specify the fields you want. To do so, you need to provide a second parameter to find (include attribute = 1). 
 
@@ -132,7 +134,7 @@ Table Of Contents
 }
 ```
 
-## Query a Specific Document with a Specific Attributes to Include and Exclude
+### Query a Specific Document with a Specific Attributes to Include and Exclude
 
 * By default, the query result returns all document fields. It is possible to specify the fields you want. To do so, you need to provide a second parameter to find (include attribute = 1, exclude attribute = 0). 
 
@@ -143,7 +145,7 @@ Table Of Contents
 { "title" : "Tacos", "type" : "Dinner" }
 ```
 
-## Query a Specific Document with a Regex
+### Query a Specific Document with a Regex
 
 ```
 // Find a document with title based on a regex. The result documents should return "title" attribute. 
@@ -151,7 +153,7 @@ Table Of Contents
 { "_id" : ObjectId("5e6fd805fa98021236426a24"), "title" : "Chicken Soft Tacos" }
 { "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"), "title" : "Tacos" }
 ```
-# Limit
+## Limit
 
 The limit() function in MongoDB is used to specify the maximum number of results to be returned.
 
@@ -162,7 +164,7 @@ The limit() function in MongoDB is used to specify the maximum number of results
         "title" : "Chicken Soft Tacos"
 }
 ```
-# Sort
+## Sort
 
 The sort() method consists of two basic building blocks. These building blocks are fields to be sorted and the sort order. [ [1] ](https://www.bmc.com/blogs/mongodb-sorting/)
 
@@ -194,7 +196,7 @@ The sort() method consists of two basic building blocks. These building blocks a
 { "_id" : ObjectId("5edf1cd43260aab97ea0d588"), "title" : "Apple Pie" }
 ```
 
-# Skip
+## Skip
 
 The skip() method will skip the first n document from the query result
 
@@ -207,7 +209,7 @@ The skip() method will skip the first n document from the query result
 { "_id" : ObjectId("5e87856d07beb474c074c5ca"), "title" : "Brown Sugar Meatloaf" }
 { "_id" : ObjectId("5edf1cd43260aab97ea0d588"), "title" : "Apple Pie" }
 ```
-# Comparison Query Operators
+## Comparison Query Operators
 
 * $lt : Matches values that are less than a specified value.
 * $lte : Matches values that are less than or equal to a specified value.
@@ -215,9 +217,9 @@ The skip() method will skip the first n document from the query result
 * $gte : Matches values that are greater than or equal to a specified value.
 * $in : Matches any of the values specified in an array.
 
-# Logical Query Operators
+## Logical Query Operators
 
-## AND
+### AND
 
 ```
 // Find documents titles in recipes where cook_time <= 30 min **and** preparation time <= 10 min
@@ -227,7 +229,7 @@ The skip() method will skip the first n document from the query result
 { "_id" : ObjectId("5e877cba20a4f574c0aa56da"), "title" : "Pancakes" }
 { "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"), "title" : "Tacos" }
 ```
-## OR
+### OR
 
 ```
 // Find documents titles in recipes where cook_time <= 30 min **or** preparation time <= 10 min
@@ -238,9 +240,9 @@ The skip() method will skip the first n document from the query result
 { "_id" : ObjectId("5e877cba20a4f574c0aa56da"), "title" : "Pancakes" }
 { "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"), "title" : "Tacos" }
 ```
-# Array Query Operators
+## Array Query Operators
 
-## All
+### All
 
 Matches arrays that contain all elements specified in the query.
 
@@ -269,7 +271,7 @@ Matches arrays that contain all elements specified in the query.
 }
 ```
 
-## In
+### In
 
 Matches any of the values specified in an array.
 
@@ -315,3 +317,4 @@ Matches any of the values specified in an array.
 }
 
 ```
+# Update Documents
