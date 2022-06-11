@@ -183,3 +183,10 @@ MongoDB documents are field-value pairs stored in a JSON like format called BSON
 
 { "title" : "Tacos", "type" : "Dinner" }
 ```
+
+```
+// Find a document with title based on a regex. The result documents should return "title" attribute. 
+> db.recipes.find({"title" : {$regex : /taco/i }}, {"title" : 1});
+{ "_id" : ObjectId("5e6fd805fa98021236426a24"), "title" : "Chicken Soft Tacos" }
+{ "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"), "title" : "Tacos" }
+```
