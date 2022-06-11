@@ -2,6 +2,7 @@ Table Of Contents
 
 * [MongoDB Connection in Docker](#mongodb-connection-in-docker)
 * [Create Document](#create-document)
+* [Collections](#collections)
 
 
 # MongoDB Connection in Docker
@@ -189,4 +190,17 @@ MongoDB documents are field-value pairs stored in a JSON like format called BSON
 > db.recipes.find({"title" : {$regex : /taco/i }}, {"title" : 1});
 { "_id" : ObjectId("5e6fd805fa98021236426a24"), "title" : "Chicken Soft Tacos" }
 { "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"), "title" : "Tacos" }
+```
+
+# Collections
+
+## What is a Collection ?
+
+A collection is a grouping of MongoDB documents.
+
+```
+> show collections
+
+recipes
+users
 ```
