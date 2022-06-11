@@ -114,7 +114,7 @@ Table Of Contents
 
 ### Query a Specific Document with a Specific Attributes
 
-* By default, the query result returns all document fields. It is possible to specify the fields you want. To do so, you need to provide a second parameter to find (include attribute = 1). 
+By default, the query result returns all document fields. It is possible to specify the fields you want. To do so, you need to provide a second parameter to find (include attribute = 1). 
 
 ```
 // Find a document with title "Tacos". The result document should return only "title" attribute. 
@@ -136,7 +136,7 @@ Table Of Contents
 
 ### Query a Specific Document with a Specific Attributes to Include and Exclude
 
-* By default, the query result returns all document fields. It is possible to specify the fields you want. To do so, you need to provide a second parameter to find (include attribute = 1, exclude attribute = 0). 
+By default, the query result returns all document fields. It is possible to specify the fields you want. To do so, you need to provide a second parameter to find (include attribute = 1, exclude attribute = 0). 
 
 ```
 // Find a document with title "Tacos". The result document should return "title" and "type" attributes and exclude the Id. 
