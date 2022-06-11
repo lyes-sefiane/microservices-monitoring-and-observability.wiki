@@ -9,6 +9,7 @@ Table Of Contents
 * [Limit](#limit)
 * [Sort](#sort)
 * [Skip](#skip)
+* [Operators and Arrays](#operators-and-arrays)
 
 # Find
 
@@ -199,5 +200,17 @@ The skip() method will skip the first n document from the query result
 { "_id" : ObjectId("5e6fd805fa98021236426a24"), "title" : "Chicken Soft Tacos" }
 { "_id" : ObjectId("5e87856d07beb474c074c5ca"), "title" : "Brown Sugar Meatloaf" }
 { "_id" : ObjectId("5edf1cd43260aab97ea0d588"), "title" : "Apple Pie" }
+```
+# Operators and Arrays
 
+* $lt : less than | $lte : less than or equal
+* $gt : greater than | $gt : greater than or equal
+
+```
+// Find documents titles in recipes where cook_time is lower than or equal 30 min and preparation time is less then or equal 10 min and 
+> db.recipes.find({ "cook_time" : {$lte : 30}, "prep_time" : {$lte : 10} }, {"title" : 1});
+
+{ "_id" : ObjectId("5e6fd805fa98021236426a24"), "title" : "Chicken Soft Tacos" }
+{ "_id" : ObjectId("5e877cba20a4f574c0aa56da"), "title" : "Pancakes" }
+{ "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"), "title" : "Tacos" }
 ```
