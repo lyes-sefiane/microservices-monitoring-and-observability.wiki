@@ -10,6 +10,8 @@ Table Of Contents
 * [Sort](#sort)
 * [Skip](#skip)
 * [Operators and Arrays](#operators-and-arrays)
+  * [AND](#and)
+  * [OR](#or)
 
 # Find
 
@@ -206,10 +208,23 @@ The skip() method will skip the first n document from the query result
 * $lt : less than | $lte : less than or equal
 * $gt : greater than | $gt : greater than or equal
 
+## AND
+
 ```
-// Find documents titles in recipes where cook_time <= 30 min **and** preparation time <= 10 min and 
+// Find documents titles in recipes where cook_time <= 30 min **and** preparation time <= 10 min
 > db.recipes.find({ "cook_time" : {$lte : 30}, "prep_time" : {$lte : 10} }, {"title" : 1});
 
+{ "_id" : ObjectId("5e6fd805fa98021236426a24"), "title" : "Chicken Soft Tacos" }
+{ "_id" : ObjectId("5e877cba20a4f574c0aa56da"), "title" : "Pancakes" }
+{ "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"), "title" : "Tacos" }
+```
+## OR
+
+```
+// Find documents titles in recipes where cook_time <= 30 min **or** preparation time <= 10 min
+> db.recipes.find({ $or : [{"cook_time":{$lte:30}} , {"prep_time":{$lte:10}}] }, {"title" : 1});
+
+{ "_id" : ObjectId("5e878f5220a4f574c0aa56db"), "title" : "Maple Smoked Salmon" }
 { "_id" : ObjectId("5e6fd805fa98021236426a24"), "title" : "Chicken Soft Tacos" }
 { "_id" : ObjectId("5e877cba20a4f574c0aa56da"), "title" : "Pancakes" }
 { "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"), "title" : "Tacos" }
