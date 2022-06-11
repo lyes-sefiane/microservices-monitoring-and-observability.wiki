@@ -1,10 +1,15 @@
 Table Of Contents
 
 * [.find()](#find)
+  * [Query Documents](#query-documents)
+  * [Query a Specific Document](#query-a-specific-document)
+  * [Query a Specific Document with a Specific Attributes](#query-a-specific-document-with-a-specific-attributes)
+  * [Query a Specific Document with a Specific Attributes to Include and Exclude](#query-a-specific-document-with-a-specific-attributes-to-include-and-exclude)
+  * [Query a Specific Document with a Regex](#query-a-specific-document-with-a-regex)
 
 # .find()
 
-## Using .find() to Query Documents
+## Query Documents
 
 ```
 // Find All Documents in "recipes" Collection
@@ -25,7 +30,7 @@ Table Of Contents
 }
 ```
 
-## Using .find( {...} ) with a Query Document Parameter to Query a Specific Document  
+## Query a Specific Document  
 
 ```
 > db.recipes.find({"title" : "Tacos"}).pretty();
@@ -95,7 +100,9 @@ Table Of Contents
 }
 ```
 
-* By default, the query result returns all document fields. It is possible to specify the fields you want. To do so, you need to provide a second parameter to find (include attribute = 1, exclude attribute = 0). 
+## Query a Specific Document with a Specific Attributes
+
+* By default, the query result returns all document fields. It is possible to specify the fields you want. To do so, you need to provide a second parameter to find (include attribute = 1). 
 
 ```
 // Find a document with title "Tacos". The result document should return only "title" attribute. 
@@ -115,12 +122,18 @@ Table Of Contents
 }
 ```
 
+## Query a Specific Document with a Specific Attributes to Include and Exclude
+
+* By default, the query result returns all document fields. It is possible to specify the fields you want. To do so, you need to provide a second parameter to find (include attribute = 1, exclude attribute = 0). 
+
 ```
 // Find a document with title "Tacos". The result document should return "title" and "type" attributes and exclude the Id. 
 > db.recipes.find({"title" : "Tacos"}, {"title" : 1, "type" : 1, "_id" : 0}).pretty();
 
 { "title" : "Tacos", "type" : "Dinner" }
 ```
+
+## Query a Specific Document with a Regex
 
 ```
 // Find a document with title based on a regex. The result documents should return "title" attribute. 
