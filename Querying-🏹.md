@@ -207,7 +207,7 @@ The skip() method will skip the first n document from the query result
 * $gt : greater than | $gt : greater than or equal
 
 ```
-// Find documents titles in recipes where cook_time is lower than or equal 30 min and preparation time is less then or equal 10 min and 
+// Find documents titles in recipes where cook_time <= 30 min **and** preparation time <= 10 min and 
 > db.recipes.find({ "cook_time" : {$lte : 30}, "prep_time" : {$lte : 10} }, {"title" : 1});
 
 { "_id" : ObjectId("5e6fd805fa98021236426a24"), "title" : "Chicken Soft Tacos" }
