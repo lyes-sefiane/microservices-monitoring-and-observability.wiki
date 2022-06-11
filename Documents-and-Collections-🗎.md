@@ -87,7 +87,7 @@ MongoDB documents are field-value pairs stored in a JSON like format called BSON
 }
 ```
 
-## Using .find( {...} ) with a Query Document Parameter to Query a Specific Document
+## Using .find( {...} ) with a Query Document Parameter to Query a Specific Document  
 
 ```
 > db.recipes.find({"title" : "Tacos"}).pretty();
@@ -155,4 +155,31 @@ MongoDB documents are field-value pairs stored in a JSON like format called BSON
         ],
         "type" : "Dinner"
 }
+```
+
+* By default, the query result returns all document fields. It is possible to specify the fields you want. To do so, you need to provide a second parameter to find (include attribute = 1, exclude attribute = 0). 
+
+```
+// Find a document with title "Tacos". The result document should return only "title" attribute. 
+> db.recipes.find({"title" : "Tacos"}, {"title" : 1}).pretty();
+
+{ "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"), "title" : "Tacos" }
+
+```
+
+```
+// Find a document with title "Tacos". The result document should return "title" and "type" attributes. 
+> db.recipes.find({"title" : "Tacos"}, {"title" : 1, "type" : 1}).pretty();
+{
+        "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"),
+        "title" : "Tacos",
+        "type" : "Dinner"
+}
+```
+
+```
+// Find a document with title "Tacos". The result document should return "title" and "type" attributes and exclude the Id. 
+> db.recipes.find({"title" : "Tacos"}, {"title" : 1, "type" : 1, "_id" : 0}).pretty();
+
+{ "title" : "Tacos", "type" : "Dinner" }
 ```
