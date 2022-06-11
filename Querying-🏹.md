@@ -9,10 +9,13 @@ Table Of Contents
 * [Limit](#limit)
 * [Sort](#sort)
 * [Skip](#skip)
-* [Operators](#operators)
+* [Comparison Query Operators](#comparison-query-operators)
+* [Logical Query Operators](#logical-query-operators)
   * [AND](#and)
   * [OR](#or)
-* [Arrays](#arrays)
+* [Array Query Operators](#arrays-query-operators)
+  * [All](#all)
+  * [In](#in)
 
 # Find
 
@@ -204,10 +207,15 @@ The skip() method will skip the first n document from the query result
 { "_id" : ObjectId("5e87856d07beb474c074c5ca"), "title" : "Brown Sugar Meatloaf" }
 { "_id" : ObjectId("5edf1cd43260aab97ea0d588"), "title" : "Apple Pie" }
 ```
-# Operators and Arrays
+# Comparison Query Operators
 
-* $lt : less than | $lte : less than or equal
-* $gt : greater than | $gt : greater than or equal
+* $lt : Matches values that are less than a specified value.
+* $lte : Matches values that are less than or equal to a specified value.
+* $gt : Matches values that are greater than a specified value.
+* $gte : Matches values that are greater than or equal to a specified value.
+* $in : Matches any of the values specified in an array.
+
+# Logical Query Operators
 
 ## AND
 
@@ -230,4 +238,80 @@ The skip() method will skip the first n document from the query result
 { "_id" : ObjectId("5e877cba20a4f574c0aa56da"), "title" : "Pancakes" }
 { "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"), "title" : "Tacos" }
 ```
-# Arrays
+# Array Query Operators
+
+## All
+
+Matches arrays that contain all elements specified in the query.
+
+```
+> db.recipes.find( {"tags" : { $all : ["easy", "quick"] } }, {"title" : 1, "tags" : 1}).pretty()
+
+{
+        "_id" : ObjectId("5e6fd805fa98021236426a24"),
+        "title" : "Chicken Soft Tacos",
+        "tags" : [
+                "mexican",
+                "quick",
+                "easy",
+                "chicken"
+        ]
+}
+{
+        "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"),
+        "title" : "Tacos",
+        "tags" : [
+                "mexican",
+                "quick",
+                "easy",
+                "ground beef"
+        ]
+}
+```
+
+## In
+
+Matches any of the values specified in an array.
+
+```
+> db.recipes.find({"tags" : { $in : ["easy", "quick"] } }, {"title" : 1, "tags" : 1} ).pretty()
+
+{
+        "_id" : ObjectId("5e6fd805fa98021236426a24"),
+        "title" : "Chicken Soft Tacos",
+        "tags" : [
+                "mexican",
+                "quick",
+                "easy",
+                "chicken"
+        ]
+}
+{
+        "_id" : ObjectId("5e87856d07beb474c074c5ca"),
+        "title" : "Brown Sugar Meatloaf",
+        "tags" : [
+                "ground beef",
+                "family meal",
+                "easy"
+        ]
+}
+{
+        "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"),
+        "title" : "Tacos",
+        "tags" : [
+                "mexican",
+                "quick",
+                "easy",
+                "ground beef"
+        ]
+}
+{
+        "_id" : ObjectId("5edf1d313260aab97ea0d589"),
+        "title" : "Zucchini Brownies",
+        "tags" : [
+                "sweets",
+                "easy"
+        ]
+}
+
+```
