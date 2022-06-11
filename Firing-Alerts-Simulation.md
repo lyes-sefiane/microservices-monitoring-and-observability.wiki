@@ -7,7 +7,9 @@
 # Docker Compose UP
 
 ```
-COMPOSE_PROFILES=inventory,monitoring docker-compose --env-file .env  up -d
+cd docker-compose/
+
+docker-compose -f service-registry.yml -f network-device-inventory.yml -f monitoring.yml -f gateway.yml --env-file .env  up -d
 ```
 ```
 
