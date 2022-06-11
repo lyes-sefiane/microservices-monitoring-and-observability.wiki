@@ -9,9 +9,10 @@ Table Of Contents
 * [Limit](#limit)
 * [Sort](#sort)
 * [Skip](#skip)
-* [Operators and Arrays](#operators-and-arrays)
+* [Operators](#operators)
   * [AND](#and)
   * [OR](#or)
+* [Arrays](#arrays)
 
 # Find
 
@@ -229,3 +230,4 @@ The skip() method will skip the first n document from the query result
 { "_id" : ObjectId("5e877cba20a4f574c0aa56da"), "title" : "Pancakes" }
 { "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"), "title" : "Tacos" }
 ```
+# Arrays
