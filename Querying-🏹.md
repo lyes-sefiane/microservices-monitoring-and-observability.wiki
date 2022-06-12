@@ -21,9 +21,11 @@ Table Of Contents
     * [All](#all)
     * [In](#in)
 * [Update Documents](#update-documents)
+  * [Update Fields](#update-fields)
     * [Set](#set)
     * [Unset](#unset)
     * [Inc](#inc)
+  * [Update Arrays](#update-arrays)
 
 # Create Documents
 
@@ -366,7 +368,9 @@ Matches any of the values specified in an array.
 ```
 # Update Documents
 
-## Set
+## Update Fields
+
+### Set
 
 The Set operator replaces the value of a field with the specified value
 
@@ -395,7 +399,7 @@ Note :
 { "acknowledged" : true, "matchedCount" : 1, "modifiedCount" : 1 }
 ```
 
-# Unset
+### Unset
 
 The unset operator deletes a particular field.
 
@@ -413,7 +417,7 @@ The unset operator deletes a particular field.
 
 { "acknowledged" : true, "matchedCount" : 1, "modifiedCount" : 1 }
 ```
-# Inc
+### Inc
 
 The inc operator increments a field by a specified value.
 
@@ -439,3 +443,4 @@ The inc operator increments a field by a specified value.
 }
 ```
 
+## Update Arrays
