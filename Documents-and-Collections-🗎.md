@@ -77,6 +77,39 @@ users
 
 Examples : 
 
+## Help
+
+```bash
+cooker> db.recipes.find().help()
+
+  Collection Cursor:
+
+    addOption                                  Adds OP_QUERY wire protocol flags, such as the tailable flag, to change the behavior of queries. Accepts: DBQuery.Option fields tailable, slaveOk, noTimeout, awaitData, exhaust, partial.
+    allowDiskUse                               Sets the 'allowDiskUse' option. If no argument is passed, the default is true.
+    allowPartialResults                        Sets the 'partial' option to true.
+    collation                                  Specifies the collation for the cursor returned by the db.collection.find(). To use, append to the db.collection.find().
+    comment                                    Adds a comment field to the query.
+    count                                      Counts the number of documents referenced by a cursor.
+    hasNext                                    cursor.hasNext() returns true if the cursor returned by the db.collection.find() query can iterate further to return more documents. NOTE: if the cursor is tailable with awaitData then hasNext will block until a document is returned. To check if a document is in the cursor's batch without waiting, use tryNext instead
+    hint                                       Call this method on a query to override MongoDB’s default index selection and query optimization process. Use db.collection.getIndexes() to return the list of current indexes on a collection.
+    limit                                      Use the limit() method on a cursor to specify the maximum number of documents the cursor will return.
+    max                                        Specifies the exclusive upper bound for a specific index in order to constrain the results of find(). max() provides a way to specify an upper bound on compound key indexes.
+    maxAwaitTimeMS                             Set a maxAwaitTimeMS on a tailing cursor query to allow to customize the timeout value for the option awaitData (Only supported on MongoDB 3.2 or higher, ignored otherwise)
+    min                                        Specifies the inclusive lower bound for a specific index in order to constrain the results of find(). min() provides a way to specify lower bounds on compound key indexes.
+    next                                       The next document in the cursor returned by the db.collection.find() method. NOTE: if the cursor is tailable with awaitData then hasNext will block until a document is returned. To check if a document is in the cursor's batch without waiting, use tryNext instead
+    noCursorTimeout                            Instructs the server to avoid closing a cursor automatically after a period of inactivity.
+    oplogReplay                                Sets oplogReplay cursor flag to true.
+    readPref                                   Append readPref() to a cursor to control how the client routes the query to members of the replica set.
+    returnKey                                  Modifies the cursor to return index keys rather than the documents.
+    size                                       A count of the number of documents that match the db.collection.find() query after applying any cursor.skip() and cursor.limit() methods.
+    tailable                                   Marks the cursor as tailable.
+    maxScan                                    deprecated, non-functional
+    showRecordId                               Modifies the output of a query by adding a field $recordId to matching documents. $recordId is the internal key which uniquely identifies a document in a collection.
+    readConcern                                Specify a read concern for the db.collection.find() method.
+
+```
+
+
 ## Console Table
 
 ```bash
