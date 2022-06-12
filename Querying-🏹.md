@@ -28,6 +28,9 @@ Table Of Contents
   * [Update Arrays](#update-arrays)
     * [Push](#push)
     * [Pull](#pull)
+* [Delete Documents](#delete-documents)
+  * [Delete One Document](#delete-one-document)
+  * [Delete Many Documents](#delete-many-documents)
 
 # Create Documents
 
@@ -512,3 +515,73 @@ The pull operator removes from an existing array all instances of a value or val
         ]
 }
 ```
+
+# Delete Documents
+
+
+## Delete One Document
+
+To delete a single document, use deleteOne().
+
+```
+// Given The following documents, we would like to delete a document where title is Tacos-2.
+> db.recipes.find({}, {"title" : 1});
+
+{ "_id" : ObjectId("5e878f5220a4f574c0aa56db"), "title" : "Maple Smoked Salmon v2" }
+{ "_id" : ObjectId("5e6fd805fa98021236426a24"), "title" : "Chicken Soft Tacos" }
+{ "_id" : ObjectId("5e87856d07beb474c074c5ca"), "title" : "Brown Sugar Meatloaf" }
+{ "_id" : ObjectId("5e877cba20a4f574c0aa56da"), "title" : "Pancakes" }
+{ "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"), "title" : "Tacos" }
+{ "_id" : ObjectId("5edf1d313260aab97ea0d589"), "title" : "Zucchini Brownies" }
+{ "_id" : ObjectId("5edf1cd43260aab97ea0d588"), "title" : "Apple Pie" }
+{ "_id" : ObjectId("62a5304b5ea12a1ef17a0039"), "title" : "Tacos" }
+{ "_id" : ObjectId("62a5304b5ea12a1ef17a003a"), "title" : "Tacos-2" }
+
+// Use delete one
+> db.recipes.deleteOne({"title": "Tacos-2"});
+{ "acknowledged" : true, "deletedCount" : 1 }
+
+// After deletion
+> db.recipes.find({}, {"title" : 1});
+{ "_id" : ObjectId("5e878f5220a4f574c0aa56db"), "title" : "Maple Smoked Salmon v2" }
+{ "_id" : ObjectId("5e6fd805fa98021236426a24"), "title" : "Chicken Soft Tacos" }
+{ "_id" : ObjectId("5e87856d07beb474c074c5ca"), "title" : "Brown Sugar Meatloaf" }
+{ "_id" : ObjectId("5e877cba20a4f574c0aa56da"), "title" : "Pancakes" }
+{ "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"), "title" : "Tacos" }
+{ "_id" : ObjectId("5edf1d313260aab97ea0d589"), "title" : "Zucchini Brownies" }
+{ "_id" : ObjectId("5edf1cd43260aab97ea0d588"), "title" : "Apple Pie" }
+{ "_id" : ObjectId("62a5304b5ea12a1ef17a0039"), "title" : "Tacos" }
+
+```
+
+## Delete Many Documents
+
+To delete many documents, use deleteMany().
+
+```
+// Given The following documents, we would like to delete documents where titles are Tacos, Maple Smoked Salmon v2.
+> db.recipes.find({}, {"title" : 1});
+{ "_id" : ObjectId("5e878f5220a4f574c0aa56db"), "title" : "Maple Smoked Salmon v2" }
+{ "_id" : ObjectId("5e6fd805fa98021236426a24"), "title" : "Chicken Soft Tacos" }
+{ "_id" : ObjectId("5e87856d07beb474c074c5ca"), "title" : "Brown Sugar Meatloaf" }
+{ "_id" : ObjectId("5e877cba20a4f574c0aa56da"), "title" : "Pancakes" }
+{ "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"), "title" : "Tacos" }
+{ "_id" : ObjectId("5edf1d313260aab97ea0d589"), "title" : "Zucchini Brownies" }
+{ "_id" : ObjectId("5edf1cd43260aab97ea0d588"), "title" : "Apple Pie" }
+{ "_id" : ObjectId("62a5304b5ea12a1ef17a0039"), "title" : "Tacos" }
+
+// Delete 02 documents
+> db.recipes.deleteMany({"title": "Tacos"}, {"title" : "Maple Smoked Salmon v2"});
+{ "acknowledged" : true, "deletedCount" : 2 }
+
+// After Deletion
+> db.recipes.find({}, {"title" : 1});
+{ "_id" : ObjectId("5e878f5220a4f574c0aa56db"), "title" : "Maple Smoked Salmon v2" }
+{ "_id" : ObjectId("5e6fd805fa98021236426a24"), "title" : "Chicken Soft Tacos" }
+{ "_id" : ObjectId("5e87856d07beb474c074c5ca"), "title" : "Brown Sugar Meatloaf" }
+{ "_id" : ObjectId("5e877cba20a4f574c0aa56da"), "title" : "Pancakes" }
+{ "_id" : ObjectId("5edf1d313260aab97ea0d589"), "title" : "Zucchini Brownies" }
+{ "_id" : ObjectId("5edf1cd43260aab97ea0d588"), "title" : "Apple Pie" }
+```
+
+
