@@ -51,21 +51,7 @@ MongoDB documents are field-value pairs stored in a JSON like format called BSON
 
 ## Using .insertOne() to Insert a Document to a Collection
 
-```
-// Preparing a document
-> doc = { "title": "Tacos", "desc" : "Yummie tacos", "cook_time" : 20 };
-
-{ "title" : "Tacos", "desc" : "Yummie tacos", "cook_time" : 20 }
-
-// Insert the document "doc" to "recipes" Collection
-> db.recipes.insertOne(doc)
-
-// Success.
-{
-        "acknowledged" : true,
-        "insertedId" : ObjectId("62a29c6859e7529499943d7c")
-}
-```
+Please refer to : [Create One Document](https://github.com/lyes-s/network-device-inventory/wiki/Querying-%F0%9F%8F%B9#create-one-document)
 
 # Collections
 
