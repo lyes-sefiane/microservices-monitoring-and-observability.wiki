@@ -3,6 +3,7 @@ Table Of Contents
 * [MongoDB Connection in Docker](#mongodb-connection-in-docker)
 * [Create Document](#create-document)
 * [Collections](#collections)
+* [Cursor](#cursor)
 * [The new MongoDB Shell](#the-new-mongodb-shell)
 
 
@@ -70,6 +71,24 @@ A collection is a grouping of MongoDB documents.
 recipes
 users
 ```
+
+# Cursor
+
+_The Cursor is a MongoDB Collection of the document which is returned upon the find method execution. By default, it is automatically executed as a loop. However, we can explicitly get specific index document from being returned cursor._ [ [1] ](https://www.softwaretestinghelp.com/mongodb/cursor-in-mongodb/)
+
+In mongosh, you can use the toArray() method to iterate the cursor and return the documents in an array.
+
+```
+// Access to the first element returned by the cursor
+cooker> db.recipes.find({}, {"title" : 1}).toArray()[0];
+
+{
+  _id: ObjectId("5e878f5220a4f574c0aa56db"),
+  title: 'Maple Smoked Salmon v2'
+}
+```
+The toArray() method loads into RAM all documents returned by the cursor.
+
 
 # The new MongoDB Shell
 
