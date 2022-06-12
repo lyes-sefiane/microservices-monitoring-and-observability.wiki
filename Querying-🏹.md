@@ -23,6 +23,7 @@ Table Of Contents
 * [Update Documents](#update-documents)
     * [Set](#set)
     * [Unset](#unset)
+    * [Inc](#inc)
 
 # Create Documents
 
@@ -412,7 +413,29 @@ The unset operator deletes a particular field.
 
 { "acknowledged" : true, "matchedCount" : 1, "modifiedCount" : 1 }
 ```
+# Inc
 
+The inc operator increments a field by a specified value.
 
+```
+// Given the field "likes_count", we would like to increment the existing value by 1 
+> db.recipes.find({"title" : "Maple Smoked Salmon v2"}, {"title" : 1, "likes_count" : 1}).pretty()
+{
+        "_id" : ObjectId("5e878f5220a4f574c0aa56db"),
+        "title" : "Maple Smoked Salmon v2",
+        "likes_count" : 1
+}
 
+// Inc operator usage on update
+> db.recipes.updateOne({"title" : "Maple Smoked Salmon v2"}, {$inc : {"likes_count" : 1}});
+{ "acknowledged" : true, "matchedCount" : 1, "modifiedCount" : 1 }
+
+// After update
+> db.recipes.find({"title" : "Maple Smoked Salmon v2"}, {"title" : 1, "likes_count" : 1}).pretty()
+{
+        "_id" : ObjectId("5e878f5220a4f574c0aa56db"),
+        "title" : "Maple Smoked Salmon v2",
+        "likes_count" : 2
+}
+```
 
