@@ -44,6 +44,25 @@ Table Of Contents
 
 ## Create Many Documents
 
+```
+> doc = { "title": "Tacos", "desc" : "Yummie tacos", "cook_time" : 20 };
+{ "title" : "Tacos", "desc" : "Yummie tacos", "cook_time" : 20 }
+
+> doc2 = { "title": "Tacos-2", "desc" : "Yummie tacos", "cook_time" : 20 };
+{ "title" : "Tacos-2", "desc" : "Yummie tacos", "cook_time" : 20 }
+
+// Insert an Array of Documents
+> db.recipes.insertMany([doc, doc2]);
+{
+        "acknowledged" : true,
+        "insertedIds" : [
+                ObjectId("62a5304b5ea12a1ef17a0039"),
+                ObjectId("62a5304b5ea12a1ef17a003a")
+        ]
+}
+```
+
+
 # Read Documents
 ## Find
 ### Query Documents
