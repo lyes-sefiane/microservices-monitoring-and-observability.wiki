@@ -36,7 +36,7 @@ Table Of Contents
 
 ## Create One Document 
 
-```
+```bash
 // Preparing a document
 > doc = { "title": "Tacos", "desc" : "Yummie tacos", "cook_time" : 20 };
 
@@ -54,7 +54,7 @@ Table Of Contents
 
 ## Create Many Documents
 
-```
+```bash
 > doc = { "title": "Tacos", "desc" : "Yummie tacos", "cook_time" : 20 };
 { "title" : "Tacos", "desc" : "Yummie tacos", "cook_time" : 20 }
 
@@ -77,7 +77,7 @@ Table Of Contents
 ## Find
 ### Query Documents
 
-```
+```bash
 // Find All Documents in "recipes" Collection
 > db.recipes.find()
 
@@ -98,7 +98,7 @@ Table Of Contents
 
 ### Query a Specific Document  
 
-```
+```bash
 > db.recipes.find({"title" : "Tacos"}).pretty();
 {
         "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"),
@@ -170,7 +170,7 @@ Table Of Contents
 
 By default, the query result returns all document fields. It is possible to specify the fields you want. To do so, you need to provide a second parameter to find (include attribute = 1). 
 
-```
+```bash
 // Find a document with title "Tacos". The result document should return only "title" attribute. 
 > db.recipes.find({"title" : "Tacos"}, {"title" : 1}).pretty();
 
@@ -178,7 +178,7 @@ By default, the query result returns all document fields. It is possible to spec
 
 ```
 
-```
+```bash
 // Find a document with title "Tacos". The result document should return "title" and "type" attributes. 
 > db.recipes.find({"title" : "Tacos"}, {"title" : 1, "type" : 1}).pretty();
 {
@@ -192,7 +192,7 @@ By default, the query result returns all document fields. It is possible to spec
 
 By default, the query result returns all document fields. It is possible to specify the fields you want. To do so, you need to provide a second parameter to find (include attribute = 1, exclude attribute = 0). 
 
-```
+```bash
 // Find a document with title "Tacos". The result document should return "title" and "type" attributes and exclude the Id. 
 > db.recipes.find({"title" : "Tacos"}, {"title" : 1, "type" : 1, "_id" : 0}).pretty();
 
@@ -201,7 +201,7 @@ By default, the query result returns all document fields. It is possible to spec
 
 ### Query a Specific Document with a Regex
 
-```
+```bash
 // Find a document with title based on a regex. The result documents should return "title" attribute. 
 > db.recipes.find({"title" : {$regex : /taco/i }}, {"title" : 1});
 { "_id" : ObjectId("5e6fd805fa98021236426a24"), "title" : "Chicken Soft Tacos" }
@@ -211,7 +211,7 @@ By default, the query result returns all document fields. It is possible to spec
 
 The limit() function in MongoDB is used to specify the maximum number of results to be returned.
 
-```
+```bash
 > db.recipes.find({ "title" : {$regex : /taco/i} }, {"title" : 1}).limit(1).pretty();
 {
         "_id" : ObjectId("5e6fd805fa98021236426a24"),
@@ -224,7 +224,7 @@ The sort() method consists of two basic building blocks. These building blocks a
 
 * 1 : ASC
 
-```
+```bash
 > db.recipes.find({}, {"title" : 1}).sort({"title" : 1})
 
 { "_id" : ObjectId("5edf1cd43260aab97ea0d588"), "title" : "Apple Pie" }
@@ -238,7 +238,7 @@ The sort() method consists of two basic building blocks. These building blocks a
 
 * -1 : DESC
 
-```
+```bash
 > db.recipes.find({}, {"title" : 1}).sort({"title" : -1})
 
 { "_id" : ObjectId("5edf1d313260aab97ea0d589"), "title" : "Zucchini Brownies" }
@@ -254,7 +254,7 @@ The sort() method consists of two basic building blocks. These building blocks a
 
 The skip() method will skip the first n document from the query result
 
-```
+```bash
 > db.recipes.find({}, {"title" : 1}).sort({"title" : -1}).skip(2);
 
 { "_id" : ObjectId("5e877cba20a4f574c0aa56da"), "title" : "Pancakes" }
@@ -275,7 +275,7 @@ The skip() method will skip the first n document from the query result
 
 ### AND
 
-```
+```bash
 // Find documents titles in recipes where cook_time <= 30 min **and** preparation time <= 10 min
 > db.recipes.find({ "cook_time" : {$lte : 30}, "prep_time" : {$lte : 10} }, {"title" : 1});
 
@@ -285,7 +285,7 @@ The skip() method will skip the first n document from the query result
 ```
 ### OR
 
-```
+```bash
 // Find documents titles in recipes where cook_time <= 30 min **or** preparation time <= 10 min
 > db.recipes.find({ $or : [{"cook_time":{$lte:30}} , {"prep_time":{$lte:10}}] }, {"title" : 1});
 
@@ -300,7 +300,7 @@ The skip() method will skip the first n document from the query result
 
 Matches arrays that contain all elements specified in the query.
 
-```
+```bash
 > db.recipes.find( {"tags" : { $all : ["easy", "quick"] } }, {"title" : 1, "tags" : 1}).pretty()
 
 {
@@ -329,7 +329,7 @@ Matches arrays that contain all elements specified in the query.
 
 Matches any of the values specified in an array.
 
-```
+```bash
 > db.recipes.find({"tags" : { $in : ["easy", "quick"] } }, {"title" : 1, "tags" : 1} ).pretty()
 
 {
@@ -383,7 +383,7 @@ Note :
 
 * If the attribute does not exist, it will be inserted. 
 
-```
+```bash
 > db.recipes.find({}, {"title" : 1});
 { "_id" : ObjectId("5e878f5220a4f574c0aa56db"), "title" : "Maple Smoked Salmon" }
 { "_id" : ObjectId("5e6fd805fa98021236426a24"), "title" : "Chicken Soft Tacos" }
@@ -408,7 +408,7 @@ Note :
 
 The unset operator deletes a particular field.
 
-```
+```bash
 // Given the following document where we inserted a new field
 > db.recipes.find({"title" : "Maple Smoked Salmon v2"}, { "title" :1, "vegan" : 1 }).pretty()
 {
@@ -426,7 +426,7 @@ The unset operator deletes a particular field.
 
 The inc operator increments a field by a specified value.
 
-```
+```bash
 // Given the field "likes_count", we would like to increment the existing value by 1 
 > db.recipes.find({"title" : "Maple Smoked Salmon v2"}, {"title" : 1, "likes_count" : 1}).pretty()
 {
@@ -454,7 +454,7 @@ The inc operator increments a field by a specified value.
 
 The push operator appends a specified value to an array.
 
-```
+```bash
 // Given a Tacos with likes array : [1, 415] (refers to User IDs).
 > db.recipes.find({"title" : "Tacos"}, {"title" : 1, "likes" : 1}).pretty();
 {
@@ -487,7 +487,7 @@ The push operator appends a specified value to an array.
 
 The pull operator removes from an existing array all instances of a value or values that match a specified condition.
 
-```
+```bash
 // Given a document with likes array. We would like to remove a user id. Example : User Id -> 415.
 > db.recipes.find({"title" : "Tacos"}, {"title" : 1, "likes" : 1}).pretty();
 {
@@ -523,7 +523,7 @@ The pull operator removes from an existing array all instances of a value or val
 
 To delete a single document, use deleteOne().
 
-```
+```bash
 // Given The following documents, we would like to delete a document where title is Tacos-2.
 > db.recipes.find({}, {"title" : 1});
 
@@ -558,7 +558,7 @@ To delete a single document, use deleteOne().
 
 To delete many documents, use deleteMany().
 
-```
+```bash
 // Given The following documents, we would like to delete documents where titles are Tacos, Maple Smoked Salmon v2.
 > db.recipes.find({}, {"title" : 1});
 { "_id" : ObjectId("5e878f5220a4f574c0aa56db"), "title" : "Maple Smoked Salmon v2" }
