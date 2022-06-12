@@ -7,39 +7,43 @@ Table Of Contents
 
 # MongoDB Connection in Docker
 
-```
-lyes-s ( ◥◣_◢◤ ) ~/Documents/learning-mongo $ docker exec -it mongodb mongo
+```bash
+lyes-s ( ◥◣_◢◤ ) ~/Documents/learning-mongo $ winpty docker exec -it mongodb mongosh
 
-MongoDB shell version v5.0.9
-connecting to: mongodb://127.0.0.1:27017/?compressors=disabled&gssapiServiceName=mongodb
-Implicit session: session { "id" : UUID("29b03d8f-4a41-451a-9ca7-c4a28a091816") }
-MongoDB server version: 5.0.9
-================
-Warning: the "mongo" shell has been superseded by "mongosh",
-which delivers improved usability and compatibility.The "mongo" shell has been deprecated and will be removed in
-an upcoming release.
-For installation instructions, see
-https://docs.mongodb.com/mongodb-shell/install/
-================
+Current Mongosh Log ID: 62a62f286a037bb3f5ea0a30
+Connecting to:          mongodb://127.0.0.1:27017/?directConnection=true&serverS
+electionTimeoutMS=2000&appName=mongosh+1.5.0
+Using MongoDB:          5.0.9
+Using Mongosh:          1.5.0
+
+For mongosh info see: https://docs.mongodb.com/mongodb-shell/
+
+
+To help improve our products, anonymous usage data is collected and sent to MongoDB periodically (https://www.mongodb.com/legal/privacy-policy).
+You can opt-out by running the disableTelemetry() command.
+
+Warning: Found ~/.mongorc.js, but not ~/.mongoshrc.js. ~/.mongorc.js will not be loaded.
+  You may want to copy or rename ~/.mongorc.js to ~/.mongoshrc.js.
+
 // Use Admin Database
-> use admin
+test> use admin
 switched to db admin
 
 // Authentication with DB username & password
-> db.auth("root", "example");
+admin> db.auth("root", "example");
 
 // Connection Success
-1
+{ ok: 1 }
 
 // Show Databases
-> show dbs;
-admin   0.000GB
-config  0.000GB
-cooker  0.000GB
-local   0.000GB
+admin> show dbs;
+admin   100.00 KiB
+config  108.00 KiB
+cooker  120.00 KiB
+local    72.00 KiB
 
 // Use Cooker Database
-> use cooker
+admin> use cooker
 switched to db cooker
 ```
 
