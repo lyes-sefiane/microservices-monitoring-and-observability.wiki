@@ -65,7 +65,7 @@ Please refer to : [Create One Document](https://github.com/lyes-s/network-device
 
 A collection is a grouping of MongoDB documents.
 
-```
+```bash
 > show collections
 
 recipes
@@ -78,7 +78,7 @@ _The Cursor is a MongoDB Collection of the document which is returned upon the f
 
 In mongosh, you can use the toArray() method to iterate the cursor and return the documents in an array.
 
-```
+```bash
 // Access to the first element returned by the cursor
 cooker> db.recipes.find({}, {"title" : 1}).toArray()[0];
 
