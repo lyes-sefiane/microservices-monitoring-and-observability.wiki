@@ -21,6 +21,7 @@ Table Of Contents
     * [All](#all)
     * [In](#in)
 * [Update Documents](#update-documents)
+    * [Set](#set)
 
 # Create Documents
 
@@ -362,3 +363,32 @@ Matches any of the values specified in an array.
 
 ```
 # Update Documents
+
+## Set
+
+The Set operator replaces the value of a field with the specified value
+
+Note : 
+
+* If the attribute does not exist, it will be inserted. 
+
+```
+> db.recipes.find({}, {"title" : 1});
+{ "_id" : ObjectId("5e878f5220a4f574c0aa56db"), "title" : "Maple Smoked Salmon" }
+{ "_id" : ObjectId("5e6fd805fa98021236426a24"), "title" : "Chicken Soft Tacos" }
+{ "_id" : ObjectId("5e87856d07beb474c074c5ca"), "title" : "Brown Sugar Meatloaf" }
+{ "_id" : ObjectId("5e877cba20a4f574c0aa56da"), "title" : "Pancakes" }
+{ "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"), "title" : "Tacos" }
+{ "_id" : ObjectId("5edf1d313260aab97ea0d589"), "title" : "Zucchini Brownies" }
+{ "_id" : ObjectId("5edf1cd43260aab97ea0d588"), "title" : "Apple Pie" }
+{ "_id" : ObjectId("62a5304b5ea12a1ef17a0039"), "title" : "Tacos" }
+{ "_id" : ObjectId("62a5304b5ea12a1ef17a003a"), "title" : "Tacos-2" }
+
+// Update Title : "Maple Smoked Salmon" to "Maple Smoked Salmon v2" 
+> db.recipes.updateOne({"title" : "Maple Smoked Salmon"}, {$set : { "title" : "Maple Smoked Salmon v2"}});
+{ "acknowledged" : true, "matchedCount" : 1, "modifiedCount" : 1 }
+
+// Update vegan attribute. It will be created as it is not available
+> db.recipes.updateOne({"title" : "Maple Smoked Salmon"}, {$set : { "vegan" : false}});
+{ "acknowledged" : true, "matchedCount" : 0, "modifiedCount" : 0 }
+```
