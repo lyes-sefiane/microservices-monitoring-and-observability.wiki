@@ -389,6 +389,6 @@ Note :
 { "acknowledged" : true, "matchedCount" : 1, "modifiedCount" : 1 }
 
 // Update vegan attribute. It will be created as it is not available
-> db.recipes.updateOne({"title" : "Maple Smoked Salmon"}, {$set : { "vegan" : false}});
-{ "acknowledged" : true, "matchedCount" : 0, "modifiedCount" : 0 }
+> db.recipes.updateOne({"title" : "Maple Smoked Salmon v2"}, {$set : { "vegan" : false}});
+{ "acknowledged" : true, "matchedCount" : 1, "modifiedCount" : 1 }
 ```
