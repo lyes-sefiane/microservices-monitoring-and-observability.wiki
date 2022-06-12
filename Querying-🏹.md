@@ -22,6 +22,7 @@ Table Of Contents
     * [In](#in)
 * [Update Documents](#update-documents)
     * [Set](#set)
+    * [Unset](#unset)
 
 # Create Documents
 
@@ -388,7 +389,13 @@ Note :
 > db.recipes.updateOne({"title" : "Maple Smoked Salmon"}, {$set : { "title" : "Maple Smoked Salmon v2"}});
 { "acknowledged" : true, "matchedCount" : 1, "modifiedCount" : 1 }
 
-// Update vegan attribute. It will be created as it is not available
+// Update vegan attribute. It will be added as it is not available
 > db.recipes.updateOne({"title" : "Maple Smoked Salmon v2"}, {$set : { "vegan" : false}});
 { "acknowledged" : true, "matchedCount" : 1, "modifiedCount" : 1 }
 ```
+
+# Unset
+
+The unset operator deletes a particular field.
+
+
