@@ -398,4 +398,21 @@ Note :
 
 The unset operator deletes a particular field.
 
+```
+// Given the following document where we inserted a new field
+> db.recipes.find({"title" : "Maple Smoked Salmon v2"}, { "title" :1, "vegan" : 1 }).pretty()
+{
+        "_id" : ObjectId("5e878f5220a4f574c0aa56db"),
+        "title" : "Maple Smoked Salmon v2",
+        "vegan" : false
+}
+
+// In order to delete "vegan" field, we will perform an unset
+> db.recipes.updateOne({"title" : "Maple Smoked Salmon v2"}, {$unset:{"vegan":1}});
+
+{ "acknowledged" : true, "matchedCount" : 1, "modifiedCount" : 1 }
+```
+
+
+
 
