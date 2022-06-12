@@ -26,6 +26,22 @@ Table Of Contents
 
 ## Create One Document 
 
+```
+// Preparing a document
+> doc = { "title": "Tacos", "desc" : "Yummie tacos", "cook_time" : 20 };
+
+{ "title" : "Tacos", "desc" : "Yummie tacos", "cook_time" : 20 }
+
+// Insert the document "doc" to "recipes" Collection
+> db.recipes.insertOne(doc)
+
+// Success.
+{
+        "acknowledged" : true,
+        "insertedId" : ObjectId("62a29c6859e7529499943d7c")
+}
+```
+
 ## Create Many Documents
 
 # Read Documents
