@@ -26,6 +26,8 @@ Table Of Contents
     * [Unset](#unset)
     * [Inc](#inc)
   * [Update Arrays](#update-arrays)
+    * [Push](#push)
+    * [Pull](#pull)
 
 # Create Documents
 
@@ -444,3 +446,69 @@ The inc operator increments a field by a specified value.
 ```
 
 ## Update Arrays
+
+### Push
+
+The push operator appends a specified value to an array.
+
+```
+// Given a Tacos with likes array : [1, 415] (refers to User IDs).
+> db.recipes.find({"title" : "Tacos"}, {"title" : 1, "likes" : 1}).pretty();
+{
+        "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"),
+        "title" : "Tacos",
+        "likes" : [
+                1,
+                415
+        ]
+}
+
+// Let's Push an other User ID to simulate a Like. 
+> db.recipes.updateOne({"title" : "Tacos"}, {$push: { "likes":60 } } );
+{ "acknowledged" : true, "matchedCount" : 1, "modifiedCount" : 1 }
+
+// After Push, User ID 60 added. In case the array we are looking to push to does not exists, the field and the values will not be inserted. 
+> db.recipes.find({"title" : "Tacos"}, {"title" : 1, "likes" : 1}).pretty();
+{
+        "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"),
+        "title" : "Tacos",
+        "likes" : [
+                1,
+                415,
+                60
+        ]
+}
+```
+
+### Pull
+
+The pull operator removes from an existing array all instances of a value or values that match a specified condition.
+
+```
+// Given a document with likes array. We would like to remove a user id. Example : User Id -> 415.
+> db.recipes.find({"title" : "Tacos"}, {"title" : 1, "likes" : 1}).pretty();
+{
+        "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"),
+        "title" : "Tacos",
+        "likes" : [
+                1,
+                415,
+                60
+        ]
+}
+
+// Pull 415 from likes array
+> db.recipes.updateOne({"title" : "Tacos"}, {$pull: { "likes":415 } } );
+{ "acknowledged" : true, "matchedCount" : 1, "modifiedCount" : 1 }
+
+// After update
+> db.recipes.find({"title" : "Tacos"}, {"title" : 1, "likes" : 1}).pretty();
+{
+        "_id" : ObjectId("5e5e9c470d33e9e8e3891b35"),
+        "title" : "Tacos",
+        "likes" : [
+                1,
+                60
+        ]
+}
+```
