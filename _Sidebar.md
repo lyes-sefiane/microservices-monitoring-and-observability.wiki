@@ -16,6 +16,7 @@ Table Of Contents
        * [Getting Started 😈][getting-started]
        * [Documents and Collections 🗎][documents-and-collections]
        * [Querying 🏹][querying]
+       * [Data and Schema Modeling ☝️][data-and-schema-modelig]
   * [Monitoring][monitoring]
     * [Architecture and Design][monitoring-architecture-and-design]
     * [Prometheus][prometheus]
@@ -43,6 +44,7 @@ Table Of Contents
 [learning-mongo-db]: https://github.com/lyes-s/network-device-inventory/wiki/Learning-MongoDB-%F0%9F%A7%BE
 [documents-and-collections]: https://github.com/lyes-s/network-device-inventory/wiki/Documents-and-Collections-%F0%9F%97%8E
 [querying]: https://github.com/lyes-s/network-device-inventory/wiki/Querying-%F0%9F%8F%B9
+[data-and-schema-modelig]: https://github.com/lyes-s/network-device-inventory/wiki/Data-and-Schema-Modeling-%E2%98%9D%EF%B8%8F
 [monitoring]: https://github.com/lyes-s/network-device-inventory/wiki/Monitoring
 [monitoring-architecture-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Monitoring-Architecture-and-Design
 [grafana]: https://github.com/lyes-s/network-device-inventory/wiki/Grafana
