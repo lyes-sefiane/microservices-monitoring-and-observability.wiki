@@ -1,5 +1,8 @@
 Table Of Contents
 
+* [Create Documents](#create-documents)
+    * [Create One Document](#create-one-document)
+    * [Create Many Documents](#create-many-documents)
 * [Read Documents](#read-documents)
   * [Find](#find)
     * [Query Documents](#query-documents)
@@ -18,6 +21,12 @@ Table Of Contents
     * [All](#all)
     * [In](#in)
 * [Update Documents](#update-documents)
+
+# Create Documents
+
+## Create One Document 
+
+## Create Many Documents
 
 # Read Documents
 ## Find
