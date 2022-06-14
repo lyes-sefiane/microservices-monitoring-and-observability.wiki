@@ -10,7 +10,7 @@ Table Of Contents
 # MongoDB Connection in Docker
 
 ```bash
-lyes-s ( ◥◣_◢◤ ) ~/Documents/learning-mongo $ winpty docker exec -it mongodb mongosh
+lyes-s ( ◥◣_◢◤ ) ~/Documents/learning-mongo $ docker exec -it mongodb mongosh
 
 Current Mongosh Log ID: 62a62f286a037bb3f5ea0a30
 Connecting to:          mongodb://127.0.0.1:27017/?directConnection=true&serverS
