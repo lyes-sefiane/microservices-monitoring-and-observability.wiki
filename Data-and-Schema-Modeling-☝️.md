@@ -1,6 +1,11 @@
 Table Of Contents
 
 * [How We Need to Think Differently](#How-We-Need-to-Think-Differently)
+* [Basic Indexes](#basic-indexes)
+  * [Get Indexes](#get-indexes)
+  * [Create Index](#create-index)
+    * [Index In Action](#index-in-action)
+  * [Delete Index](#delete-index)
 
 # How We Need to Think Differently
 
@@ -162,6 +167,17 @@ cooker> db.recipes.find({"title" : "Apple Pie"}, {"title" : 1}).explain("executi
   },
   ok: 1
 }
+```
+
+## Delete Index
+
+```bash
+cooker> db.recipes.dropIndex("title_index");
+{ nIndexesWas: 2, ok: 1 }
+
+cooker> db.recipes.getIndexes()
+[ { v: 2, key: { _id: 1 }, name: '_id_' } ]
+
 ```
 
 
