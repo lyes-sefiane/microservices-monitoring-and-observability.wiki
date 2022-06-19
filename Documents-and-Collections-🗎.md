@@ -32,7 +32,9 @@ test> use admin
 switched to db admin
 
 // Authentication with DB username & password
-admin> db.auth("root", "example");
+admin> db.auth("root", passwordPrompt());
+Enter password
+*******
 
 // Connection Success
 { ok: 1 }
