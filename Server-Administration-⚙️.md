@@ -109,4 +109,12 @@ processManagement:
 
 A replica set is a group of MongoDB servers, called nodes, containing an identical copy of the data. If one of the servers fails, the other two will pick up the load while the crashed one restarts. [ [1] ](https://www.mongodb.com/compatibility/deploying-a-mongodb-cluster-with-docker)
 
+More Information : [ [2] ](https://www.mongodb.com/docs/manual/replication/)
 
+```bash
+
+# Replica
+replication:
+  replSetName: cookerSet
+
+```
