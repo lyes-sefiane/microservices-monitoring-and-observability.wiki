@@ -5,6 +5,7 @@ Table Of Contents
 * [Max Incoming Connections](#max-incoming-connections)
 * [Process Management](#process-management)
 * [Replication](#replication)
+* [Sharding](#sharding)
 
 # Default MongoDB config file
 
@@ -116,5 +117,18 @@ More Information : [ [2] ](https://www.mongodb.com/docs/manual/replication/)
 # Replica
 replication:
   replSetName: cookerSet
+
+```
+
+# Sharding
+
+Sharding is a method for distributing data across multiple machines. MongoDB uses sharding to support deployments with very large data sets and high throughput operations. MongoDB supports horizontal scaling through sharding. [ [3] ](https://www.mongodb.com/docs/manual/reference/glossary/#std-term-sharding) 
+
+More Information [[4]](https://www.mongodb.com/docs/manual/tutorial/deploy-shard-cluster/)
+
+```bash
+
+sharding:
+  clusterRole: configsvr
 
 ```
