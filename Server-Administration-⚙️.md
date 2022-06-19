@@ -210,7 +210,7 @@ drwxr-xr-x 1 lyess 197609    0 Jun 19 13:08 ../
 -rw-r--r-- 1 lyess 197609  172 Jun 19 13:08 users.metadata.json
 
 ```
-## fsyncLock
+## fsyncUnlock
 
 Reduces the lock taken by db.fsyncLock() on a mongod instance by 1.
 
