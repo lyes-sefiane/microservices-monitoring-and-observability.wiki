@@ -8,6 +8,7 @@ Table Of Contents
      * [Querying 🏹][querying]
      * [Indexes ☝️][data-and-schema-modelig]
      * [Server Administration ⚙️][server-administration]
+  * [The SOLID Design Principles 👨‍🎓][solid]
   * [The Twelve Factor App Methodology 🔥][12-factor]
   * [Network Device Inventory Service 🧾][network-device-inventory-rest-api]
     * [Database Modeling and Design ⛓][database-modeling-and-design]
@@ -57,3 +58,4 @@ Table Of Contents
 [circle-ci]: https://github.com/lyes-s/network-device-inventory/wiki/CircleCI-Continuous-Integration-and-Delivery
 [sonar-cloud]: https://github.com/lyes-s/network-device-inventory/wiki/SonarCloud-Code-Quality-and-Code-Security
 [snyk]: https://github.com/lyes-s/network-device-inventory/wiki/Snyk-Securing-Code,-Dependencies,-Containers-and-Infrastructure-as-Code
+[solid]: https://github.com/lyes-s/network-device-inventory/wiki/The-SOLID-Design-Principles-%F0%9F%91%A8%E2%80%8D%F0%9F%8E%93
