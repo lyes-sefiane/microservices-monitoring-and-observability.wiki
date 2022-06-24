@@ -2,7 +2,7 @@ Table Of Contents
 
   * [Home][home]
   * [Technology Stack 📚][technology-stack]
-  * [Learning MongoDB 🧾][learning-mongo-db]
+  * [MongoDB : Build Faster. Build Smarter 🧾][learning-mongo-db]
      * [Getting Started 😈][getting-started]
      * [Documents and Collections 🗎][documents-and-collections]
      * [Querying 🏹][querying]
@@ -43,7 +43,7 @@ Table Of Contents
 [flyway-db-schema-migration]: https://github.com/lyes-s/network-device-inventory/wiki/Flyway-DB-Schema-Migration-%F0%9F%95%8A
 [network-graph-service]: https://github.com/lyes-s/network-device-inventory/wiki/Network-Graph-Service-%F0%9F%8C%9F
 [getting-started]: https://github.com/lyes-s/network-device-inventory/wiki/Getting-Started-%F0%9F%98%88
-[learning-mongo-db]: https://github.com/lyes-s/network-device-inventory/wiki/Learning-MongoDB-%F0%9F%A7%BE
+[learning-mongo-db]: https://github.com/lyes-s/network-device-inventory/wiki/MongoDB-:-Build-Faster.-Build-Smarter-%F0%9F%A7%BE
 [documents-and-collections]: https://github.com/lyes-s/network-device-inventory/wiki/Documents-and-Collections-%F0%9F%97%8E
 [querying]: https://github.com/lyes-s/network-device-inventory/wiki/Querying-%F0%9F%8F%B9
 [data-and-schema-modelig]: https://github.com/lyes-s/network-device-inventory/wiki/Indexes-%E2%98%9D%EF%B8%8F
