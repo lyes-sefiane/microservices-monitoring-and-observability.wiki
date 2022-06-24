@@ -41,7 +41,7 @@ Table Of Contents
 [database-modeling-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Database-Modeling-and-Design-%E2%9B%93
 [architecture-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Architecture-&-Design-%F0%9F%8F%97%EF%B8%8F
 [application-test-suite-with-junit-5-&-mockito]: https://github.com/lyes-s/network-device-inventory/wiki/Application-Test-Suite-with-JUnit-5-&-Mockito-%F0%9F%8D%B8
-[documentation-with-openApi-swagger]:https://lyes-s.github.io/network-device-inventory/
+[documentation-with-openApi-swagger]:https://app.swaggerhub.com/apis-docs/lye-s/network-device_inventory/1.0
 [crud-operations-with-postman]: https://github.com/lyes-s/network-device-inventory/wiki/CRUD-Operations-with-Postman-%F0%9F%9A%80
 [docker-deployment]: https://github.com/lyes-s/network-device-inventory/wiki/Docker-Deployment-%F0%9F%90%B3
 [flyway-db-schema-migration]: https://github.com/lyes-s/network-device-inventory/wiki/Flyway-DB-Schema-Migration-%F0%9F%95%8A
