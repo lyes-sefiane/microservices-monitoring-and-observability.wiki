@@ -1,7 +1,7 @@
 Table Of Contents
 
 * [Single Responsibility Principle](#single-responsibility-principle)
-* [Open/Closed Design Principle](#openclosed-design-principle)
+* [Open-Closed Design Principle](#open-closed-design-principle)
 * [Liskov Substitution Principle](#liskov-substitution-principle)
 * [Interface Segregation Principle](#interface-segregation-principle)
 * [Dependency Inversion Principle](#dependency-inversion-principle)
@@ -23,7 +23,7 @@ The Entity class has three separate responsibilities: reporting, calculation, an
 
 A better approach would be to separate the above class into three classes with separate responsibilities.
 
-# **O**pen/Closed Design Principle
+# **O**pen-Closed Design Principle
 
 * A module should be open for extension but closed for modification
 
