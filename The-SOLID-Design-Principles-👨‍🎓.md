@@ -32,7 +32,7 @@ public class Pizza {
     public double getPrice (Pizza pizza) {
         if (pizza instanceof Vegetarian) {
             return pizza.getPrice() * 0.9;
-        if (pizza instanceof meatFeastPizza) {
+        if (pizza instanceof MeatFeastPizza) {
            return pizza.getPrice() * 0.5;
     }
 }
