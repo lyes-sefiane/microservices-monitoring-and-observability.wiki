@@ -7,6 +7,7 @@ Table Of Contents
 
   * [Technology Stack 📚][technology-stack]
   * [Apache Kafka : Building Scalable Applications ❄️][apache-fafka-building-scalable-applications]
+    * [Getting Started 🌞][getting-started-kafka]
   * [MongoDB : Build Faster. Build Smarter 🧾][learning-mongo-db]
     * [Getting Started 😈][getting-started]
     * [Documents and Collections 🗎][documents-and-collections]
@@ -65,3 +66,4 @@ Table Of Contents
 [sonar-cloud]: https://github.com/lyes-s/network-device-inventory/wiki/SonarCloud-Code-Quality-and-Code-Security
 [snyk]: https://github.com/lyes-s/network-device-inventory/wiki/Snyk-Securing-Code,-Dependencies,-Containers-and-Infrastructure-as-Code
 [solid]: https://github.com/lyes-s/network-device-inventory/wiki/The-SOLID-Design-Principles-%F0%9F%91%A8%E2%80%8D%F0%9F%8E%93
+[getting-started-kafka]: https://github.com/lyes-s/network-device-inventory/wiki/Getting-Started-%F0%9F%8C%9E
