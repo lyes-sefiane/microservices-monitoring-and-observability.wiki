@@ -12,7 +12,7 @@ _Apache Kafka is an open-source distributed event streaming platform used by tho
 ## Messages
 A Kafka message is the unit of data that is collected, stored and distributed by Kafka. It is also called an event. 
 
-A message can be any piece of data (row, record, map, bloc etc...).
+A message can be any piece of data (row, record, map, blob etc...).
 
 Kafka treats all messages as a byte array. The structure is imposed by Publisher and understood by the Consumer. 
 
