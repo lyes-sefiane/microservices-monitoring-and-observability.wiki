@@ -58,6 +58,16 @@ Note
 * All these messages are internally stored by Kafka as byte arrays. Hence the content can take any form as long as the producers and consumers agree on the format.
 
 ## Topics
+
+Topics in Kafka hold and manage messages. It can be considered as a queue for similar messages (in practice). 
+
+Kafka support multiple topics per Kafka instance. 
+
+Each topic support multiple Producers and Consumers to publish data to the topic concurrently.  
+
+Each topic has multiple partitions that physically split data across multiple files.
+
+
 ## Kafka Brokers
 ## Logs in Kafka
 ## Producers and Consumers
