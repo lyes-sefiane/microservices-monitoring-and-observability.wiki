@@ -6,6 +6,15 @@
 Table Of Contents
 
   * [Technology Stack 📚][technology-stack]
+  * [Apache Kafka : Building Scalable Applications ❄️][apache-fafka-building-scalable-applications]
+    * [Getting Started 🌞][getting-started-kafka]
+  * [MongoDB : Build Faster. Build Smarter 🧾][learning-mongo-db]
+    * [Getting Started 😈][getting-started]
+    * [Documents and Collections 🗎][documents-and-collections]
+    * [Querying 🏹][querying]
+    * [Indexes ☝️][data-and-schema-modelig]
+    * [Server Administration ⚙️][server-administration]
+  * [The SOLID Design Principles 👨‍🎓][solid]
   * [The Twelve Factor App Methodology 🔥][12-factor]
   * [Network Device Inventory Service 🧾][network-device-inventory-rest-api]
     * [Database Modeling and Design ⛓][database-modeling-and-design]
@@ -16,12 +25,6 @@ Table Of Contents
     * [Inventory Profile Deployment 🐳][docker-deployment]
     * [Flyway DB Schema Migration 🕊][flyway-db-schema-migration]
   * [Network Graph Service 🌟][network-graph-service]
-    * [Learning MongoDB 🧾][learning-mongo-db]
-      * [Getting Started 😈][getting-started]
-      * [Documents and Collections 🗎][documents-and-collections]
-      * [Querying 🏹][querying]
-      * [Indexes ☝️][data-and-schema-modelig]
-      * [Server Administration ⚙️][server-administration]
   * [Monitoring][monitoring]
     * [Architecture and Design][monitoring-architecture-and-design]
     * [Prometheus][prometheus]
@@ -40,12 +43,13 @@ Table Of Contents
 [database-modeling-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Database-Modeling-and-Design-%E2%9B%93
 [architecture-and-design]: https://github.com/lyes-s/network-device-inventory/wiki/Architecture-&-Design-%F0%9F%8F%97%EF%B8%8F
 [application-test-suite-with-junit-5-&-mockito]: https://github.com/lyes-s/network-device-inventory/wiki/Application-Test-Suite-with-JUnit-5-&-Mockito-%F0%9F%8D%B8
-[documentation-with-openApi-swagger]:https://lyes-s.github.io/network-device-inventory/
+[documentation-with-openApi-swagger]:https://app.swaggerhub.com/apis-docs/lye-s/network-device_inventory/1.0
 [crud-operations-with-postman]: https://github.com/lyes-s/network-device-inventory/wiki/CRUD-Operations-with-Postman-%F0%9F%9A%80
 [docker-deployment]: https://github.com/lyes-s/network-device-inventory/wiki/Docker-Deployment-%F0%9F%90%B3
 [flyway-db-schema-migration]: https://github.com/lyes-s/network-device-inventory/wiki/Flyway-DB-Schema-Migration-%F0%9F%95%8A
 [network-graph-service]: https://github.com/lyes-s/network-device-inventory/wiki/Network-Graph-Service-%F0%9F%8C%9F
-[learning-mongo-db]: https://github.com/lyes-s/network-device-inventory/wiki/Learning-MongoDB-%F0%9F%A7%BE
+[apache-fafka-building-scalable-applications]: https://github.com/lyes-s/network-device-inventory/wiki/Apache-Kafka-:-Building-Scalable-Applications-%E2%9D%84%EF%B8%8F
+[learning-mongo-db]: https://github.com/lyes-s/network-device-inventory/wiki/MongoDB-:-Build-Faster.-Build-Smarter-%F0%9F%A7%BE
 [getting-started]: https://github.com/lyes-s/network-device-inventory/wiki/Getting-Started-%F0%9F%98%88
 [documents-and-collections]: https://github.com/lyes-s/network-device-inventory/wiki/Documents-and-Collections-%F0%9F%97%8E
 [querying]: https://github.com/lyes-s/network-device-inventory/wiki/Querying-%F0%9F%8F%B9
@@ -61,3 +65,5 @@ Table Of Contents
 [circle-ci]: https://github.com/lyes-s/network-device-inventory/wiki/CircleCI-Continuous-Integration-and-Delivery
 [sonar-cloud]: https://github.com/lyes-s/network-device-inventory/wiki/SonarCloud-Code-Quality-and-Code-Security
 [snyk]: https://github.com/lyes-s/network-device-inventory/wiki/Snyk-Securing-Code,-Dependencies,-Containers-and-Infrastructure-as-Code
+[solid]: https://github.com/lyes-s/network-device-inventory/wiki/The-SOLID-Design-Principles-%F0%9F%91%A8%E2%80%8D%F0%9F%8E%93
+[getting-started-kafka]: https://github.com/lyes-s/network-device-inventory/wiki/Getting-Started-%F0%9F%8C%9E
