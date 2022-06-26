@@ -2,6 +2,12 @@ Table Of Contents
 
 * [What Is Kafka?](#What-Is-Kafka)
 * [Basic Concepts](#Basic-Concepts)
+  * [Messages](#Messages)
+  * [Topics](#Topics)
+  * [Kafka Brokers](#Kafka-Brokers)
+  * [Logs in Kafka](#Logs-in-Kafka)
+  * [Producers and Consumers](#Producers-and-Consumers)
+  * [Zookeeper](#Zookeeper)
 
 
 # What Is Kafka?
