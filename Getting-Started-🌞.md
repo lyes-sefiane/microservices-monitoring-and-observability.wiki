@@ -67,6 +67,8 @@ Each topic support multiple Producers and Consumers to publish data to the topic
 
 Each topic has multiple partitions that physically split data across multiple files.
 
+Source [[2]](https://www.linkedin.com/learning/apache-kafka-essential-training-getting-started/getting-started-with-apache-kafka?autoplay=false)
+
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/kafka-topic.PNG" width="100%">
 </p>
@@ -83,7 +85,12 @@ Multiple Kafka brokers can be clustered together to form a single Kafka cluster.
 
 In addition, each partition will have a corresponding broker as its leader. The leader then manages that specific partition. 
 
-A Kafka broker also takes care of replicating topic partitions across multiple brokers. In case one broker goes down, the other brokers can take over the corresponding topic partitions (this provides fault tolerance for Kafka).                   
+A Kafka broker also takes care of replicating topic partitions across multiple brokers. In case one broker goes down, the other brokers can take over the corresponding topic partitions (this provides fault tolerance for Kafka).       
+
+Source [[2]](https://www.linkedin.com/learning/apache-kafka-essential-training-getting-started/getting-started-with-apache-kafka?autoplay=false)
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/kafka-broker.PNG" width="100%">
+</p>            
 
 ## Logs in Kafka
 ## Producers and Consumers
