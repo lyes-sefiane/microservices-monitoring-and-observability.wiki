@@ -72,6 +72,19 @@ Each topic has multiple partitions that physically split data across multiple fi
 </p>
 
 ## Kafka Brokers
+
+A broker is a running Kafka instance. It is a physical process that runs on the base operating system and executes all Kafka functions. 
+
+A Kafka process listens on a specific port. Usually this is 9092 (it's configurable). It receives messages from producers and stores them locally in logs. Consumers subscribe to specific topics within the Kafka broker. The broker keeps track of all active consumers. It also keep a heartbeat with every consumer. So when a consumer dies, it ca track and reset.
+
+Kafka brokers manage the life cycle of topics. They track and manage topic partitions as well as the corresponding partition logs.
+
+Multiple Kafka brokers can be clustered together to form a single Kafka cluster. Within a Kafka cluster, there is one Kafka broker instance that will act as the active controller for that cluster.
+
+In addition, each partition will have a corresponding broker as its leader. The leader then manages that specific partition. 
+
+A Kafka broker also takes care of replicating topic partitions across multiple brokers. In case one broker goes down, the other brokers can take over the corresponding topic partitions (this provides fault tolerance for Kafka).                   
+
 ## Logs in Kafka
 ## Producers and Consumers
 ## Zookeeper
