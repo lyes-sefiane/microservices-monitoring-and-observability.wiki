@@ -113,4 +113,36 @@ $KAFKA_ROOT/config/server.properties:log.dirs
 ```       
 
 ## Producers and Consumers
+
+### Producers
+
+A producer is any client that published data to Kafka. To build one, the developers needs to use a Kafka client library (libraries are available for multiple languages) within the code and publish data.
+
+There are multiple concurrent producers for each topic (could be in different physical processes or threads in the same process). 
+
+It is the job of the producer to : 
+
+* Identify the key of the message (typical key would include customer Ids, product Ids etc...).
+* Serialize the message data to byte arrays. 
+
+There are Synchronous and Asynchronous options available for publishing to Kafka. 
+
+Note
+
+* Asynchronous option don't wait for an acknowledgement from the broker before proceeding with the next message. It's faster but results in complex tracking of acknowledgement and republishing.   
+
+### Consumers
+
+Used to consume and use the messages from Kafka. Typical examples of consumers include : log filter or data archiver.   
+
+Consumers can consume a message anytime (Streaming/batching) as long as the message is stored in the log files and not pruned over.  
+
+In real time, the producer and the consumer are running at the same time and as each message is published it is immediately consumed.  
+
+There can be multiple concurrent consumers per topic and each consumer will get a complete set of messages from the topic. If scaling is needed beyond one consumer for a specific job, the consumers can be grouped into consumer groups and share the load.
+
+Consumers are responsible for deserializing the messages in byte array format and recreating the original objects sent by the producers. They also can manage the offset for data that they would consume. They can consume from the start of the topic or from a specific offset. They also provide acknowledgement to the brokers once they have successfully consumed a message.          
+
+
+
 ## Zookeeper
