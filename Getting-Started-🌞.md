@@ -67,6 +67,9 @@ Each topic support multiple Producers and Consumers to publish data to the topic
 
 Each topic has multiple partitions that physically split data across multiple files.
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/kafka-topic.PNG" width="100%">
+</p>
 
 ## Kafka Brokers
 ## Logs in Kafka
