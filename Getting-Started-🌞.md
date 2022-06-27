@@ -144,5 +144,18 @@ There can be multiple concurrent consumers per topic and each consumer will get 
 Consumers are responsible for deserializing the messages in byte array format and recreating the original objects sent by the producers. They also can manage the offset for data that they would consume. They can consume from the start of the topic or from a specific offset. They also provide acknowledgement to the brokers once they have successfully consumed a message.          
 
 
-
 ## Zookeeper
+
+_Apache ZooKeeper is an effort to develop and maintain an open-source server which enables highly reliable distributed coordination._ [[3]](https://zookeeper.apache.org/)
+
+Kafka needs an instance of Zookeeper provision with it on deployment. Zookeeper is a centralized service that is used for storing configuration information as well as helping with distributed synchronization. It serves as the central (real-time) information store for Kafka. There are ongoing efforts to make Kafka independent of Zookeeper ( version >= 2.8.0 [[4]](https://towardsdatascience.com/kafka-no-longer-requires-zookeeper-ebfbf3862104) ).
+
+Zookeeper helps also Kafka in broker management. When each Kafka broker starts up, they : 
+- Register themselves with Zookeeper.     
+- Discover about other Kafka brokers from the same Zookeeper. 
+
+Typically, the first broker that starts up, register itself as the active controller. It then controls and manages other brokers in the cluster. If the active controller fails, one of the other brokers will take up the role. This synchronization is handled through Zookeeper.   
+
+Zookeeper is also used to manage topics. All topics and their partitions are registered with Zookeeper. It is used to track and manage broker leaders for each of the partitions. 
+
+In production environment, it is recommended to install Zookeeper as a cluster to provide fault tolerance.                
