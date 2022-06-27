@@ -83,7 +83,7 @@ Source [[2]](https://www.linkedin.com/learning/apache-kafka-essential-training-g
 
 A broker is a running Kafka instance. It is a physical process that runs on the base operating system and executes all Kafka functions. 
 
-A Kafka process listens on a specific port. Usually this is 9092 (it's configurable). It receives messages from producers and stores them locally in logs. Consumers subscribe to specific topics within the Kafka broker. The broker keeps track of all active consumers. It also keep a heartbeat with every consumer. So when a consumer dies, it ca track and reset.
+A Kafka process listens on a specific port. Usually this is 9092 (it's configurable). It receives messages from producers and stores them locally in logs. Consumers subscribe to specific topics within the Kafka broker. The broker keeps track of all active consumers. It also keep a heartbeat with every consumer. So when a consumer dies, it can track and reset.
 
 Kafka brokers manage the life cycle of topics. They track and manage topic partitions as well as the corresponding partition logs.
 
