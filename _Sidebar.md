@@ -6,6 +6,7 @@ Table Of Contents
     * [The Twelve Factor App Methodology 🔥][12-factor]
     * [Apache Kafka : Building Scalable Applications ❄️][apache-fafka-building-scalable-applications]
        * [Getting Started 🌞][getting-started-kafka]
+       * [Using The Kafka Command Line ⌨️][command-line]
     * [MongoDB : Build Faster. Build Smarter 🧾][learning-mongo-db]
        * [Getting Started 😈][getting-started]
        * [Documents and Collections 🗎][documents-and-collections]
@@ -65,3 +66,4 @@ Table Of Contents
 [solid]: https://github.com/lyes-s/network-device-inventory/wiki/The-SOLID-Design-Principles-%F0%9F%91%A8%E2%80%8D%F0%9F%8E%93
 [getting-started-kafka]: https://github.com/lyes-s/network-device-inventory/wiki/Getting-Started-%F0%9F%8C%9E
 [prerequisites]: https://github.com/lyes-s/network-device-inventory/wiki/Prerequisites-%F0%9F%91%BD
+[command-line]: https://github.com/lyes-s/network-device-inventory/wiki/Using-The-Kafka-Command-Line-%E2%8C%A8%EF%B8%8F
