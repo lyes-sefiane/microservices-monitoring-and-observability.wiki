@@ -1,7 +1,6 @@
 Table Of Contents
 
   * [Home][home]
-  * [Technology Stack 📚][technology-stack]
   * [Apache Kafka : Building Scalable Applications ❄️][apache-fafka-building-scalable-applications]
      * [Getting Started 🌞][getting-started-kafka]
   * [MongoDB : Build Faster. Build Smarter 🧾][learning-mongo-db]
@@ -13,6 +12,7 @@ Table Of Contents
   * [The SOLID Design Principles 👨‍🎓][solid]
   * [The Twelve Factor App Methodology 🔥][12-factor]
   * [Network Device Inventory Service 🧾][network-device-inventory-rest-api]
+    * [Technology Stack 📚][technology-stack]
     * [Database Modeling and Design ⛓][database-modeling-and-design]
     * [Architecture & Design 🏗️][architecture-and-design]
     * [JUnit 5 & Mockito Test Suite 🍸][application-test-suite-with-junit-5-&-mockito]
