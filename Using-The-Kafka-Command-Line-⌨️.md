@@ -1,6 +1,7 @@
 Table Of Contents
 
 * [Kafka Client Scripts](#kafka-client-scripts)
+* [Creating a Topic](#creating-a-topic)
 
 # Kafka Client Scripts
 
@@ -129,7 +130,9 @@ kafka-broker-api-versions.sh  kafka-delegation-tokens.sh   kafka-metadata-shell.
 kafka-cluster.sh              kafka-delete-records.sh      kafka-mirror-maker.sh        kafka-storage.sh                    windows
 kafka-configs.sh              kafka-dump-log.sh            kafka-producer-perf-test.sh  kafka-streams-application-reset.sh  zookeeper-security-migration.sh
 ```
+# Creating a Topic
 
+ 
 
 
 
