@@ -1,1 +1,26 @@
-TODO
+Table Of Contents
+
+* [The SOLID Design Principles 👨‍🎓][solid]
+* [The Twelve Factor App Methodology 🔥][12-factor]
+* [Apache Kafka : Building Scalable Applications ❄️][apache-fafka-building-scalable-applications]
+    * [Getting Started 🌞][getting-started-kafka]
+* [MongoDB : Build Faster. Build Smarter 🧾][learning-mongo-db]
+    * [Getting Started 😈][getting-started]
+    * [Documents and Collections 🗎][documents-and-collections]
+    * [Querying 🏹][querying]
+    * [Indexes ☝️][data-and-schema-modelig]
+    * [Server Administration ⚙️][server-administration]
+	  
+	  
+	  
+[solid]: https://github.com/lyes-s/network-device-inventory/wiki/The-SOLID-Design-Principles-%F0%9F%91%A8%E2%80%8D%F0%9F%8E%93
+[getting-started-kafka]: https://github.com/lyes-s/network-device-inventory/wiki/Getting-Started-%F0%9F%8C%9E
+[prerequisites]: https://github.com/lyes-s/network-device-inventory/wiki/Prerequisites-%F0%9F%91%BD
+[learning-mongo-db]: https://github.com/lyes-s/network-device-inventory/wiki/MongoDB-:-Build-Faster.-Build-Smarter-%F0%9F%A7%BE
+[getting-started]: https://github.com/lyes-s/network-device-inventory/wiki/Getting-Started-%F0%9F%98%88
+[documents-and-collections]: https://github.com/lyes-s/network-device-inventory/wiki/Documents-and-Collections-%F0%9F%97%8E
+[querying]: https://github.com/lyes-s/network-device-inventory/wiki/Querying-%F0%9F%8F%B9
+[data-and-schema-modelig]: https://github.com/lyes-s/network-device-inventory/wiki/Indexes-%E2%98%9D%EF%B8%8F
+[server-administration]: https://github.com/lyes-s/network-device-inventory/wiki/Server-Administration-%E2%9A%99%EF%B8%8F 
+[12-factor]: https://github.com/lyes-s/network-device-inventory/wiki/The-Twelve-Factor-App-Methodology-%F0%9F%94%A5
+[apache-fafka-building-scalable-applications]: https://github.com/lyes-s/network-device-inventory/wiki/Apache-Kafka-:-Building-Scalable-Applications-%E2%9D%84%EF%B8%8F
