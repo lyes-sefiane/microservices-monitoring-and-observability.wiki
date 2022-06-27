@@ -5,16 +5,17 @@
 
 Table Of Contents
 
-  * [Apache Kafka : Building Scalable Applications ❄️][apache-fafka-building-scalable-applications]
-    * [Getting Started 🌞][getting-started-kafka]
-  * [MongoDB : Build Faster. Build Smarter 🧾][learning-mongo-db]
-    * [Getting Started 😈][getting-started]
-    * [Documents and Collections 🗎][documents-and-collections]
-    * [Querying 🏹][querying]
-    * [Indexes ☝️][data-and-schema-modelig]
-    * [Server Administration ⚙️][server-administration]
-  * [The SOLID Design Principles 👨‍🎓][solid]
-  * [The Twelve Factor App Methodology 🔥][12-factor]
+  * [Prerequisites 👽][prerequisites]
+    * [The SOLID Design Principles 👨‍🎓][solid]
+    * [The Twelve Factor App Methodology 🔥][12-factor]
+    * [Apache Kafka : Building Scalable Applications ❄️][apache-fafka-building-scalable-applications]
+      * [Getting Started 🌞][getting-started-kafka]
+    * [MongoDB : Build Faster. Build Smarter 🧾][learning-mongo-db]
+      * [Getting Started 😈][getting-started]
+      * [Documents and Collections 🗎][documents-and-collections]
+      * [Querying 🏹][querying]
+      * [Indexes ☝️][data-and-schema-modelig]
+      * [Server Administration ⚙️][server-administration]
   * [Network Device Inventory Service 🧾][network-device-inventory-rest-api]
     * [Technology Stack 📚][technology-stack]
     * [Database Modeling and Design ⛓][database-modeling-and-design]
@@ -67,3 +68,4 @@ Table Of Contents
 [snyk]: https://github.com/lyes-s/network-device-inventory/wiki/Snyk-Securing-Code,-Dependencies,-Containers-and-Infrastructure-as-Code
 [solid]: https://github.com/lyes-s/network-device-inventory/wiki/The-SOLID-Design-Principles-%F0%9F%91%A8%E2%80%8D%F0%9F%8E%93
 [getting-started-kafka]: https://github.com/lyes-s/network-device-inventory/wiki/Getting-Started-%F0%9F%8C%9E
+[prerequisites]: https://github.com/lyes-s/network-device-inventory/wiki/Prerequisites-%F0%9F%91%BD
