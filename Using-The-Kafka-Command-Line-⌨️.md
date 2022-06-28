@@ -6,6 +6,7 @@ Table Of Contents
 * [Publishing Messages to Topics](#Publishing-Messages-to-Topics)
 * [Consuming Messages from Topics](#Consuming-Messages-from-Topics)
 * [Topic Management](#Topic-Management)
+* [Kafka Setup](#Kafka-Setup)
 
 # Kafka Client Scripts
 
@@ -288,10 +289,138 @@ I have no name!@9cabe77834ff:/opt/bitnami/kafka/bin$
 Topic kafka.learning.alerts is marked for deletion.
 Note: This will have no impact if delete.topic.enable is not set to true.
 ```
+# Kafka Setup
 
+```python
+lyes-s ( ◥◣_◢◤ ) ~/Documents/Kafka $ docker exec -it zookeeper bash
+I have no name!@73efedc1be7f:/$ cd opt/bitnami/zookeeper/bin/
+I have no name!@73efedc1be7f:/opt/bitnami/zookeeper/bin$ ls -la
+total 84
+drwxr-xr-x 2 root root  4096 May  5 11:00 .
+drwxr-xr-x 1 root root  4096 Jun 27 03:17 ..
+-rwxr-xr-x 1 root root   232 May  5 10:52 README.txt
+-rwxr-xr-x 1 root root  1978 May  5 10:52 zkCleanup.sh
+-rwxr-xr-x 1 root root  1115 May  5 10:52 zkCli.cmd
+-rwxr-xr-x 1 root root  1576 May  5 10:52 zkCli.sh
+-rwxr-xr-x 1 root root  1810 May  5 10:52 zkEnv.cmd
+-rwxr-xr-x 1 root root  3613 May  5 10:52 zkEnv.sh
+-rwxr-xr-x 1 root root  4559 May  5 10:52 zkServer-initialize.sh
+-rwxr-xr-x 1 root root  1243 May  5 10:52 zkServer.cmd
+-rwxr-xr-x 1 root root 11591 May  5 10:52 zkServer.sh
+-rwxr-xr-x 1 root root   988 May  5 10:52 zkSnapShotToolkit.cmd
+-rwxr-xr-x 1 root root  1377 May  5 10:52 zkSnapShotToolkit.sh
+-rwxr-xr-x 1 root root   987 May  5 10:52 zkSnapshotComparer.cmd
+-rwxr-xr-x 1 root root  1374 May  5 10:52 zkSnapshotComparer.sh
+-rwxr-xr-x 1 root root   996 May  5 10:52 zkTxnLogToolkit.cmd
+-rwxr-xr-x 1 root root  1385 May  5 10:52 zkTxnLogToolkit.sh
+```
+1. Execute Zookeeper Client
 
+```python
+I have no name!@73efedc1be7f:/opt/bitnami/zookeeper/bin$ zkCli.sh
+/opt/bitnami/java/bin/java
+Connecting to localhost:2181
+2022-06-28 18:36:57,201 [myid:] - INFO  [main:o.a.z.Environment@98] - Client environment:zookeeper.version=3.8.0-5a02a05eddb59aee6ac762f7ea82e92a68eb9c0f, built on 2022-02-25 08:49 UTC
+2022-06-28 18:36:57,202 [myid:] - INFO  [main:o.a.z.Environment@98] - Client environment:host.name=73efedc1be7f
+2022-06-28 18:36:57,202 [myid:] - INFO  [main:o.a.z.Environment@98] - Client environment:java.version=11.0.15
+2022-06-28 18:36:57,203 [myid:] - INFO  [main:o.a.z.Environment@98] - Client environment:java.vendor=BellSoft
+2022-06-28 18:36:57,203 [myid:] - INFO  [main:o.a.z.Environment@98] - Client environment:java.home=/opt/bitnami/java
+2022-06-28 18:36:57,203 [myid:] - INFO  [main:o.a.z.Environment@98] - Client environment:java.class.path=/opt/bitnami/zookeeper/bin/../zookeeper-server/target/classes:/opt/bitnami/zookeepe
+r/bin/../build/classes:/opt/bitnami/zookeeper/bin/../zookeeper-server/target/lib/*.jar:/opt/bitnami/zookeeper/bin/../build/lib/*.jar:/opt/bitnami/zookeeper/bin/../lib/zookeeper-prometheus-
+metrics-3.8.0.jar:/opt/bitnami/zookeeper/bin/../lib/zookeeper-jute-3.8.0.jar:/opt/bitnami/zookeeper/bin/../lib/zookeeper-3.8.0.jar:/opt/bitnami/zookeeper/bin/../lib/snappy-java-1.1.7.7.jar
+:/opt/bitnami/zookeeper/bin/../lib/slf4j-api-1.7.30.jar:/opt/bitnami/zookeeper/bin/../lib/simpleclient_servlet-0.9.0.jar:/opt/bitnami/zookeeper/bin/../lib/simpleclient_hotspot-0.9.0.jar:/o
+pt/bitnami/zookeeper/bin/../lib/simpleclient_common-0.9.0.jar:/opt/bitnami/zookeeper/bin/../lib/simpleclient-0.9.0.jar:/opt/bitnami/zookeeper/bin/../lib/netty-transport-native-unix-common-
+4.1.73.Final.jar:/opt/bitnami/zookeeper/bin/../lib/netty-transport-native-epoll-4.1.73.Final.jar:/opt/bitnami/zookeeper/bin/../lib/netty-transport-classes-epoll-4.1.73.Final.jar:/opt/bitna
+mi/zookeeper/bin/../lib/netty-transport-4.1.73.Final.jar:/opt/bitnami/zookeeper/bin/../lib/netty-tcnative-classes-2.0.48.Final.jar:/opt/bitnami/zookeeper/bin/../lib/netty-tcnative-2.0.48.F
+inal.jar:/opt/bitnami/zookeeper/bin/../lib/netty-resolver-4.1.73.Final.jar:/opt/bitnami/zookeeper/bin/../lib/netty-handler-4.1.73.Final.jar:/opt/bitnami/zookeeper/bin/../lib/netty-common-4
+.1.73.Final.jar:/opt/bitnami/zookeeper/bin/../lib/netty-codec-4.1.73.Final.jar:/opt/bitnami/zookeeper/bin/../lib/netty-buffer-4.1.73.Final.jar:/opt/bitnami/zookeeper/bin/../lib/metrics-cor
+e-4.1.12.1.jar:/opt/bitnami/zookeeper/bin/../lib/logback-core-1.2.10.jar:/opt/bitnami/zookeeper/bin/../lib/logback-classic-1.2.10.jar:/opt/bitnami/zookeeper/bin/../lib/jline-2.14.6.jar:/op
+t/bitnami/zookeeper/bin/../lib/jetty-util-ajax-9.4.43.v20210629.jar:/opt/bitnami/zookeeper/bin/../lib/jetty-util-9.4.43.v20210629.jar:/opt/bitnami/zookeeper/bin/../lib/jetty-servlet-9.4.43
+.v20210629.jar:/opt/bitnami/zookeeper/bin/../lib/jetty-server-9.4.43.v20210629.jar:/opt/bitnami/zookeeper/bin/../lib/jetty-security-9.4.43.v20210629.jar:/opt/bitnami/zookeeper/bin/../lib/j
+etty-io-9.4.43.v20210629.jar:/opt/bitnami/zookeeper/bin/../lib/jetty-http-9.4.43.v20210629.jar:/opt/bitnami/zookeeper/bin/../lib/javax.servlet-api-3.1.0.jar:/opt/bitnami/zookeeper/bin/../l
+ib/jackson-databind-2.13.1.jar:/opt/bitnami/zookeeper/bin/../lib/jackson-core-2.13.1.jar:/opt/bitnami/zookeeper/bin/../lib/jackson-annotations-2.13.1.jar:/opt/bitnami/zookeeper/bin/../lib/
+commons-io-2.11.0.jar:/opt/bitnami/zookeeper/bin/../lib/commons-cli-1.4.jar:/opt/bitnami/zookeeper/bin/../lib/audience-annotations-0.12.0.jar:/opt/bitnami/zookeeper/bin/../zookeeper-*.jar:
+/opt/bitnami/zookeeper/bin/../zookeeper-server/src/main/resources/lib/*.jar:/opt/bitnami/zookeeper/bin/../conf:
+2022-06-28 18:36:57,203 [myid:] - INFO  [main:o.a.z.Environment@98] - Client environment:java.library.path=/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib
+2022-06-28 18:36:57,203 [myid:] - INFO  [main:o.a.z.Environment@98] - Client environment:java.io.tmpdir=/tmp
+2022-06-28 18:36:57,203 [myid:] - INFO  [main:o.a.z.Environment@98] - Client environment:java.compiler=<NA>
+2022-06-28 18:36:57,204 [myid:] - INFO  [main:o.a.z.Environment@98] - Client environment:os.name=Linux
+2022-06-28 18:36:57,204 [myid:] - INFO  [main:o.a.z.Environment@98] - Client environment:os.arch=amd64
+2022-06-28 18:36:57,204 [myid:] - INFO  [main:o.a.z.Environment@98] - Client environment:os.version=5.4.72-microsoft-standard-WSL2
+2022-06-28 18:36:57,204 [myid:] - INFO  [main:o.a.z.Environment@98] - Client environment:user.name=?
+2022-06-28 18:36:57,204 [myid:] - INFO  [main:o.a.z.Environment@98] - Client environment:user.home=?
+2022-06-28 18:36:57,204 [myid:] - INFO  [main:o.a.z.Environment@98] - Client environment:user.dir=/opt/bitnami/zookeeper/bin
+2022-06-28 18:36:57,204 [myid:] - INFO  [main:o.a.z.Environment@98] - Client environment:os.memory.free=1012MB
+2022-06-28 18:36:57,205 [myid:] - INFO  [main:o.a.z.Environment@98] - Client environment:os.memory.max=1024MB
+2022-06-28 18:36:57,205 [myid:] - INFO  [main:o.a.z.Environment@98] - Client environment:os.memory.total=1024MB
+2022-06-28 18:36:57,207 [myid:] - INFO  [main:o.a.z.ZooKeeper@637] - Initiating client connection, connectString=localhost:2181 sessionTimeout=30000 watcher=org.apache.zookeeper.ZooKeeperM
+ain$MyWatcher@2b662a77
+2022-06-28 18:36:57,214 [myid:] - INFO  [main:o.a.z.c.X509Util@77] - Setting -D jdk.tls.rejectClientInitiatedRenegotiation=true to disable client-initiated TLS renegotiation
+2022-06-28 18:36:57,218 [myid:] - INFO  [main:o.a.z.ClientCnxnSocket@239] - jute.maxbuffer value is 1048575 Bytes
+2022-06-28 18:36:57,225 [myid:] - INFO  [main:o.a.z.ClientCnxn@1732] - zookeeper.request.timeout value is 0. feature enabled=false
+Welcome to ZooKeeper!
+2022-06-28 18:36:57,235 [myid:localhost:2181] - INFO  [main-SendThread(localhost:2181):o.a.z.ClientCnxn$SendThread@1171] - Opening socket connection to server localhost/127.0.0.1:2181.
+2022-06-28 18:36:57,235 [myid:localhost:2181] - INFO  [main-SendThread(localhost:2181):o.a.z.ClientCnxn$SendThread@1173] - SASL config status: Will not attempt to authenticate using SASL (
+unknown error)
+2022-06-28 18:36:57,248 [myid:localhost:2181] - INFO  [main-SendThread(localhost:2181):o.a.z.ClientCnxn$SendThread@1005] - Socket connection established, initiating session, client: /127.0
+.0.1:45848, server: localhost/127.0.0.1:2181
+JLine support is enabled
+2022-06-28 18:36:57,259 [myid:localhost:2181] - INFO  [main-SendThread(localhost:2181):o.a.z.ClientCnxn$SendThread@1444] - Session establishment complete on server localhost/127.0.0.1:2181
+, session id = 0x10000488fb40007, negotiated timeout = 30000
 
+WATCHER::
+
+WatchedEvent state:SyncConnected type:None path:null
+# We are now connected to Zookeeper Client
+[zk: localhost:2181(CONNECTED) 0]
+```
  
+2. Available Nodes
 
+```python
+[zk: localhost:2181(CONNECTED) 0] ls /
+[admin, brokers, cluster, config, consumers, controller, controller_epoch, feature, isr_change_notification, latest_producer_id_block, log_dir_event_notification, zookeeper]
+```
 
+3. Brokers Registered With Zookeeper
 
+```python
+[zk: localhost:2181(CONNECTED) 2] ls /brokers/ids
+# 1 Kafka broker registered for now
+[1001]
+```
+
+4. Details about a Specific broker
+
+```json
+[zk: localhost:2181(CONNECTED) 3] get /brokers/ids/1001
+
+{
+  "listener_security_protocol_map":{"INTERNAL":"PLAINTEXT","EXTERNAL":"PLAINTEXT"},
+  "endpoints":["INTERNAL://kafka:29092","EXTERNAL://localhost:9092"],
+  "jmx_port":-1,"features":{},
+  "host":"kafka",
+  "timestamp":"1656438552566",
+  "port":29092,
+  "version":5
+}
+```
+5. List Of Topics Currently Available
+
+```python
+[zk: localhost:2181(CONNECTED) 5] ls /brokers/topics
+[__consumer_offsets, kafka.learning.tweets]
+```
+6. Details about a Specific Topic
+
+```json
+[zk: localhost:2181(CONNECTED) 6] get /brokers/topics/kafka.learning.tweets
+{
+  "version":2,
+  "partitions":{
+    "0":[1001]
+  },
+  "adding_replicas":{},
+  "removing_replicas":{}
+}
+```
