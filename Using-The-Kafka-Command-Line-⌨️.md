@@ -7,6 +7,8 @@ Table Of Contents
 * [Consuming Messages from Topics](#Consuming-Messages-from-Topics)
 * [Topic Management](#Topic-Management)
 * [Kafka Setup](#Kafka-Setup)
+  * [Zookeeper](#Zookeeper)
+  * [Kafka Server Properties](Kafka-Server-Properties)
 
 # Kafka Client Scripts
 
@@ -291,6 +293,8 @@ Note: This will have no impact if delete.topic.enable is not set to true.
 ```
 # Kafka Setup
 
+## Zookeeper
+
 ```python
 lyes-s ( ◥◣_◢◤ ) ~/Documents/Kafka $ docker exec -it zookeeper bash
 I have no name!@73efedc1be7f:/$ cd opt/bitnami/zookeeper/bin/
@@ -424,3 +428,4 @@ WatchedEvent state:SyncConnected type:None path:null
   "removing_replicas":{}
 }
 ```
+## Kafka Server Properties
