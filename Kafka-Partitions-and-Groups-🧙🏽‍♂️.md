@@ -3,6 +3,7 @@ Table Of Contents
 * [Partitions](#Partitions)
 * [Creating Topics with Partitions](#Creating-Topics-with-Partitions)
 * [Publishing Messages To Topics with Keys](#Publishing-Messages-To-Topics-with-Keys)
+* [Consumer Groups](#Consumer-Groups)
 
 # Partitions
 
@@ -106,6 +107,16 @@ I☻i���☺��~4�☺��~4��������������
 I have no name!@f871c6f4b068:/bitnami/kafka/data$ cat kafka.learning.orders-1/00000000000000000000.log 
 # Empty for now
 I have no name!@f871c6f4b068:/bitnami/kafka/data$ cat kafka.learning.orders-2/00000000000000000000.log
-
 ```
 
+# Consumer Groups
+
+A consumer group is a group of consumers that share a topic workload. A topic may be generating thousands of messages in a short amount of time. It may not be possible for one single consumer process to keep up with processing these messages. For scalability, multiple processes can be started and the messages ca be distributed among them for load balancing. A consumer group is a logical group of consumers that Kafka uses for such load distribution. 
+
+Each message will be sent to only one consumer within a consumer group. That consumer is then responsible for processing the message and acknowledge back to Kafka. 
+
+Consumers split workload among themselves using partitions. Kafka keep tracks of the active number of consumers for a given topic, it then distributes the messages between these consumers. Kafka only considers the number of partitions for distribution, not the number of messages expected in each partition. It is expected that the Number of partitions are equal or higher than the number of consumers in a group.
+
+We can create multiple consumer groups, each with a different set of consumers. Each group will get a full copy of all the messages, but each message will be sent only to one consumer within each consumer group.
+
+When new consumers come up or existing consumers go down, Kafka takes care of re-balancing the load by reassigning partitions among live consumers.                    
