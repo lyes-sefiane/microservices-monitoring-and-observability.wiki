@@ -5,6 +5,7 @@ Table Of Contents
 * [Publishing Messages To Topics with Keys](#Publishing-Messages-To-Topics-with-Keys)
 * [Consumer Groups](#Consumer-Groups)
 * [Consumer Offset Management](#Consumer-Offset-Management)
+* [Consuming Partitioned Data](#Consuming-Partitioned-Data)
 
 # Partitions
 
@@ -149,3 +150,37 @@ Source [[1]](https://www.linkedin.com/learning/apache-kafka-essential-training-g
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/kafka-offset-management.PNG" width="100%">
 </p>                         
+
+# Consuming Partitioned Data
+
+* Consume messages using a consumer group
+
+```python
+I have no name!@f871c6f4b068:/opt/bitnami/kafka/bin$         
+>        ./kafka-console-consumer.sh \
+>             --bootstrap-server localhost:29092 \
+>             --topic kafka.learning.orders \
+>             --group test-consumer-group \
+>             --property print.key=true \
+>             --property key.separator=" = " \
+>             --from-beginning
+1001 = "Mouse,23.05"
+1002 = "Keyboard,10.00"
+^CProcessed a total of 2 messages
+```
+
+* Check current status of offsets
+
+```python
+I have no name!@f871c6f4b068:/opt/bitnami/kafka/bin$         
+>        ./kafka-consumer-groups.sh \
+>             --bootstrap-server localhost:29092 \
+>             --describe \
+>             --all-groups
+
+GROUP               TOPIC                 PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                         HOST            CLIENT-ID
+test-consumer-group kafka.learning.orders 0          2               2               0               consumer-test-consumer-group-1-cd6d8963-d850-471f-bfd1-2798599f4369 /172.18.0.3     consumer-test-consumer-group-1
+test-consumer-group kafka.learning.orders 1          0               0               0               consumer-test-consumer-group-1-cd6d8963-d850-471f-bfd1-2798599f4369 /172.18.0.3     consumer-test-consumer-group-1
+test-consumer-group kafka.learning.orders 2          0               0               0               consumer-test-consumer-group-1-cd6d8963-d850-471f-bfd1-2798599f4369 /172.18.0.3     consumer-test-consumer-group-1
+
+```
