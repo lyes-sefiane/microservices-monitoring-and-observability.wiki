@@ -2,6 +2,7 @@ Table Of Contents
 
 * [Partitions](#Partitions)
 * [Creating Topics with Partitions](#Creating-Topics-with-Partitions)
+* [Publishing Messages To Topics with Keys](#Publishing-Messages-To-Topics-with-Keys)
 
 # Partitions
 
@@ -21,5 +22,90 @@ The partition for a message is determined by its message key. Kafka uses a hashi
 
 # Creating Topics with Partitions
 
+* Create a Topic with 03 partitions
 
+```python
+I have no name!@f871c6f4b068:/opt/bitnami/kafka/bin$         
+>      ./kafka-topics.sh \
+>             --zookeeper zookeeper:2181 \
+>             --create \
+>             --topic kafka.learning.orders \
+>             --partitions 3 \
+>             --replication-factor 1
+WARNING: Due to limitations in metric names, topics with a period ('.') or underscore ('_') could collide. To avoid issues it is best to use either, but not both.
+Created topic kafka.learning.orders.
+```
+
+* Check topic partitioning
+
+```python
+I have no name!@f871c6f4b068:/opt/bitnami/kafka/bin$         
+>        ./kafka-topics.sh \
+>             --zookeeper zookeeper:2181 \
+>             --topic kafka.learning.orders \
+>             --describe
+Topic: kafka.learning.orders    PartitionCount: 3       ReplicationFactor: 1    Configs:
+        Topic: kafka.learning.orders    Partition: 0    Leader: 1001    Replicas: 1001  Isr: 1001
+        Topic: kafka.learning.orders    Partition: 1    Leader: 1001    Replicas: 1001  Isr: 1001
+        Topic: kafka.learning.orders    Partition: 2    Leader: 1001    Replicas: 1001  Isr: 1001
+```
+
+# Publishing Messages To Topics with Keys
+
+* Publishing with Keys 
+
+```python
+I have no name!@f871c6f4b068:/opt/bitnami/kafka/bin$         
+>       ./kafka-console-producer.sh \
+>             --bootstrap-server localhost:29092 \
+>             --property "parse.key=true" \
+>             --property "key.separator=:" \
+>             --topic kafka.learning.orders
+>1001:"Mouse,23.05"
+>1002:"Keyboard,10.00"
+```
+
+* Navigate to data directory 
+
+```python
+I have no name!@f871c6f4b068:/bitnami/kafka/data$ ls -la
+total 40
+drwxrwxr-x 1 root root 4096 Jun 29 17:26 .
+drwxrwxr-x 1 root root 4096 Apr 20  2021 ..
+-rw-r--r-- 1 1001 root    0 Jun 29 16:40 .lock
+-rw-r--r-- 1 1001 root    0 Jun 29 16:40 cleaner-offset-checkpoint
+drwxr-xr-x 2 1001 root 4096 Jun 29 17:16 kafka.learning.orders-0
+drwxr-xr-x 2 1001 root 4096 Jun 29 17:16 kafka.learning.orders-1
+drwxr-xr-x 2 1001 root 4096 Jun 29 17:16 kafka.learning.orders-2
+-rw-r--r-- 1 1001 root    4 Jun 29 17:26 log-start-offset-checkpoint
+-rw-r--r-- 1 1001 root   91 Jun 29 16:41 meta.properties
+-rw-r--r-- 1 1001 root   82 Jun 29 17:26 recovery-point-offset-checkpoint
+-rw-r--r-- 1 1001 root   82 Jun 29 17:26 replication-offset-checkpoint
+```
+
+* Kafka.learning.order* directories
+
+```python
+I have no name!@f871c6f4b068:/bitnami/kafka/data$ ls kafka.learning.orders*
+kafka.learning.orders-0:
+00000000000000000000.index  00000000000000000000.log  00000000000000000000.timeindex  leader-epoch-checkpoint
+
+kafka.learning.orders-1:
+00000000000000000000.index  00000000000000000000.log  00000000000000000000.timeindex  leader-epoch-checkpoint
+
+kafka.learning.orders-2:
+00000000000000000000.index  00000000000000000000.log  00000000000000000000.timeindex  leader-epoch-checkpoint
+```
+
+* Inspect Partitions 
+
+```python
+I have no name!@f871c6f4b068:/bitnami/kafka/data$ cat kafka.learning.orders-0/00000000000000000000.log
+I☻i���☺��~4�☺��~4���������������☺1001→"Mouse,23.05"☺L☻��-j☺��~��☺��~����������������☺1002 "Keyboard,10.00"
+# Empty for now
+I have no name!@f871c6f4b068:/bitnami/kafka/data$ cat kafka.learning.orders-1/00000000000000000000.log 
+# Empty for now
+I have no name!@f871c6f4b068:/bitnami/kafka/data$ cat kafka.learning.orders-2/00000000000000000000.log
+
+```
 
