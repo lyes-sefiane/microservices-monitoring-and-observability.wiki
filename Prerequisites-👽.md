@@ -4,6 +4,8 @@ Table Of Contents
 * [The Twelve Factor App Methodology 🔥][12-factor]
 * [Apache Kafka : Building Scalable Applications ❄️][apache-fafka-building-scalable-applications]
     * [Getting Started 🌞][getting-started-kafka]
+    * [Using The Kafka Command Line ⌨️][command-line]
+    * [Kafka Partitions and Groups 🧙🏽‍♂️][kafka-partitions-and-groups]
 * [MongoDB : Build Faster. Build Smarter 🧾][learning-mongo-db]
     * [Getting Started 😈][getting-started]
     * [Documents and Collections 🗎][documents-and-collections]
@@ -24,3 +26,5 @@ Table Of Contents
 [server-administration]: https://github.com/lyes-s/network-device-inventory/wiki/Server-Administration-%E2%9A%99%EF%B8%8F 
 [12-factor]: https://github.com/lyes-s/network-device-inventory/wiki/The-Twelve-Factor-App-Methodology-%F0%9F%94%A5
 [apache-fafka-building-scalable-applications]: https://github.com/lyes-s/network-device-inventory/wiki/Apache-Kafka-:-Building-Scalable-Applications-%E2%9D%84%EF%B8%8F
+[command-line]: https://github.com/lyes-s/network-device-inventory/wiki/Using-The-Kafka-Command-Line-%E2%8C%A8%EF%B8%8F
+[kafka-partitions-and-groups]:https://github.com/lyes-s/network-device-inventory/wiki/Kafka-Partitions-and-Groups-%F0%9F%A7%99%F0%9F%8F%BD%E2%80%8D%E2%99%82%EF%B8%8F
