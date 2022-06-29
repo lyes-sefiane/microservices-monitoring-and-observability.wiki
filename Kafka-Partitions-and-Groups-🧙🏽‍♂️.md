@@ -4,6 +4,7 @@ Table Of Contents
 * [Creating Topics with Partitions](#Creating-Topics-with-Partitions)
 * [Publishing Messages To Topics with Keys](#Publishing-Messages-To-Topics-with-Keys)
 * [Consumer Groups](#Consumer-Groups)
+* [Consumer Offset Management](#Consumer-Offset-Management)
 
 # Partitions
 
@@ -127,4 +128,24 @@ Source [[1]](https://www.linkedin.com/learning/apache-kafka-essential-training-g
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/consumer-groups.PNG" width="100%">
 </p>   
 
-                  
+# Consumer Offset Management
+
+Consumer Offset us a number to track message consumption by each consumer and partition. As each message is received by Kafka, it allocates a message ID to the message. Kafka then maintains the message ID offset on a by consumer and by partition basis to track consumption. 
+
+Kafka brokers keep track of both what is sent to the consumer and what is acknowledged by the consumer by using two offset values:
+- Current offset : last message sent to a given consumer
+- Committed offset : last message acknowledged by consumer        
+
+By default, Kafka consumers auto acknowledge on receipt, but this can be changed by the consumer.
+
+When Kafka brokers don't receive acknowledgement within a set timeout, they will resend the message to the consumer (in case failure/timeout). This ensures at least one delivery of each message to a consumer group.
+
+A message can be delivered multiple times if acknowledgement does not happen within a timeout. 
+
+When a consumer group starts up, it has the option of requesting messages either from the start, only the latest or from given offset (start/new/from-offset).      
+
+Source [[1]](https://www.linkedin.com/learning/apache-kafka-essential-training-getting-started/getting-started-with-apache-kafka?autoplay=false)
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/kafka-offset-management.PNG" width="100%">
+</p>                         
