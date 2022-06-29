@@ -5,18 +5,21 @@
 
 Table Of Contents
 
-  * [Technology Stack 📚][technology-stack]
-  * [Apache Kafka : Building Scalable Applications ❄️][apache-fafka-building-scalable-applications]
-    * [Getting Started 🌞][getting-started-kafka]
-  * [MongoDB : Build Faster. Build Smarter 🧾][learning-mongo-db]
-    * [Getting Started 😈][getting-started]
-    * [Documents and Collections 🗎][documents-and-collections]
-    * [Querying 🏹][querying]
-    * [Indexes ☝️][data-and-schema-modelig]
-    * [Server Administration ⚙️][server-administration]
-  * [The SOLID Design Principles 👨‍🎓][solid]
-  * [The Twelve Factor App Methodology 🔥][12-factor]
+  * [Prerequisites 👽][prerequisites]
+    * [The SOLID Design Principles 👨‍🎓][solid]
+    * [The Twelve Factor App Methodology 🔥][12-factor]
+    * [Apache Kafka : Building Scalable Applications ❄️][apache-fafka-building-scalable-applications]
+      * [Getting Started 🌞][getting-started-kafka]
+      * [Using The Kafka Command Line ⌨️][command-line]
+      * [Kafka Partitions and Groups 🧙🏽‍♂️][kafka-partitions-and-groups]
+    * [MongoDB : Build Faster. Build Smarter 🧾][learning-mongo-db]
+      * [Getting Started 😈][getting-started]
+      * [Documents and Collections 🗎][documents-and-collections]
+      * [Querying 🏹][querying]
+      * [Indexes ☝️][data-and-schema-modelig]
+      * [Server Administration ⚙️][server-administration]
   * [Network Device Inventory Service 🧾][network-device-inventory-rest-api]
+    * [Technology Stack 📚][technology-stack]
     * [Database Modeling and Design ⛓][database-modeling-and-design]
     * [Architecture & Design 🏗️][architecture-and-design]
     * [JUnit 5 & Mockito Test Suite 🍸][application-test-suite-with-junit-5-&-mockito]
@@ -67,3 +70,6 @@ Table Of Contents
 [snyk]: https://github.com/lyes-s/network-device-inventory/wiki/Snyk-Securing-Code,-Dependencies,-Containers-and-Infrastructure-as-Code
 [solid]: https://github.com/lyes-s/network-device-inventory/wiki/The-SOLID-Design-Principles-%F0%9F%91%A8%E2%80%8D%F0%9F%8E%93
 [getting-started-kafka]: https://github.com/lyes-s/network-device-inventory/wiki/Getting-Started-%F0%9F%8C%9E
+[prerequisites]: https://github.com/lyes-s/network-device-inventory/wiki/Prerequisites-%F0%9F%91%BD
+[command-line]: https://github.com/lyes-s/network-device-inventory/wiki/Using-The-Kafka-Command-Line-%E2%8C%A8%EF%B8%8F
+[kafka-partitions-and-groups]:https://github.com/lyes-s/network-device-inventory/wiki/Kafka-Partitions-and-Groups-%F0%9F%A7%99%F0%9F%8F%BD%E2%80%8D%E2%99%82%EF%B8%8F

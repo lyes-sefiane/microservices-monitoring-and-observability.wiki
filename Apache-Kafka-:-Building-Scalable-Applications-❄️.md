@@ -1,5 +1,10 @@
 Table Of Contents
 
 * [Getting Started 🌞][getting-started-kafka]
+* [Using The Kafka Command Line ⌨️][command-line]
+* [Kafka Partitions and Groups 🧙🏽‍♂️][kafka-partitions-and-groups]
+
 
 [getting-started-kafka]: https://github.com/lyes-s/network-device-inventory/wiki/Getting-Started-%F0%9F%8C%9E
+[command-line]: https://github.com/lyes-s/network-device-inventory/wiki/Using-The-Kafka-Command-Line-%E2%8C%A8%EF%B8%8F
+[kafka-partitions-and-groups]:https://github.com/lyes-s/network-device-inventory/wiki/Kafka-Partitions-and-Groups-%F0%9F%A7%99%F0%9F%8F%BD%E2%80%8D%E2%99%82%EF%B8%8F
