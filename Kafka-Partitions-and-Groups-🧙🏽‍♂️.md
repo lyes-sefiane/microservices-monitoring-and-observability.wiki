@@ -119,4 +119,6 @@ Consumers split workload among themselves using partitions. Kafka keep tracks of
 
 We can create multiple consumer groups, each with a different set of consumers. Each group will get a full copy of all the messages, but each message will be sent only to one consumer within each consumer group.
 
-When new consumers come up or existing consumers go down, Kafka takes care of re-balancing the load by reassigning partitions among live consumers.                    
+When new consumers come up or existing consumers go down, Kafka takes care of re-balancing the load by reassigning partitions among live consumers.  
+
+                  
