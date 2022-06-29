@@ -121,7 +121,7 @@ We can create multiple consumer groups, each with a different set of consumers. 
 
 When new consumers come up or existing consumers go down, Kafka takes care of re-balancing the load by reassigning partitions among live consumers.
 
-Source [[2]](https://www.linkedin.com/learning/apache-kafka-essential-training-getting-started/getting-started-with-apache-kafka?autoplay=false)
+Source [[1]](https://www.linkedin.com/learning/apache-kafka-essential-training-getting-started/getting-started-with-apache-kafka?autoplay=false)
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/consumer-groups.PNG" width="100%">
