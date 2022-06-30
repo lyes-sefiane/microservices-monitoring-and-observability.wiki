@@ -69,3 +69,10 @@ The leader replica is assigned to a leader broker. The leader broker manages all
 When a topic is created, the controller takes care of distributing partitions. It first distribute the leader replicas among the brokers available. If the number of brokers is less than the number of partitions, a single broker may get multiple leader replicas for the same topic. Then it distributes the follower replica to brokers such that the replicas are not owned by brokers which are not the leader broker.
 
 The replication factor cannot be larger than the total number of brokers available (**replication factor <= number of brokers**).                               
+
+Source [[1]](https://www.linkedin.com/learning/apache-kafka-essential-training-building-scalable-applications?autoplay=false)
+
+In the example below, leader replicas are shown **green** and the follower replicas are shown in **blue**.
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/kafka-replication.PNG" width="100%">
+</p>     
