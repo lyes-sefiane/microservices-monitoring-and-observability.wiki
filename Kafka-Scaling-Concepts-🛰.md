@@ -50,7 +50,7 @@ When a Kafka broker starts up, it tries to register itself as the controller by 
 
 ### Controller Resiliency
 
-All brokers in a cluster subscribe to state changes in Zookeeper for the **/controller** node. When the controller goes down, its heartbeat to Zookeeper is lost. So Zookeeper remove the **/controller** nodes and notifies other brokers of the change. Immediately, all other brokers try to become the controller.
+All brokers in a cluster subscribe to state changes in Zookeeper for the **/controller** node. When the controller goes down, its heartbeat to Zookeeper is lost. So Zookeeper remove the **/controller** node and notifies other brokers of the change. Immediately, all other brokers try to become the controller.
 
 The first broker that successfully manages to write the **/controller** node becomes the new controller. It then reads all the clusters, brokers and topics information from Zookeeper and uses it to start managing the cluster. 
 
