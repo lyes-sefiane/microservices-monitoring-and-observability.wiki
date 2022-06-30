@@ -70,9 +70,7 @@ When a topic is created, the controller takes care of distributing partitions. I
 
 The replication factor cannot be larger than the total number of brokers available (**replication factor <= number of brokers**).                               
 
-Source [[1]](https://www.linkedin.com/learning/apache-kafka-essential-training-building-scalable-applications?autoplay=false)
-
-In the example below, leader replicas are shown **green** and the follower replicas are shown in **blue**.
+In the example below ( Source [[1]](https://www.linkedin.com/learning/apache-kafka-essential-training-building-scalable-applications?autoplay=false) ), leader replicas are shown **green** and the follower replicas are shown in **blue**.
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/kafka-replication.PNG" width="100%">
 </p>     
