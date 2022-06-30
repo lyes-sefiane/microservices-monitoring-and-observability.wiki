@@ -10,7 +10,7 @@ Table Of Contents
 
 Kafka is a horizontally scalable messaging system which can **process millions of messages per second** and **can handle terabytes of data**.
 
-* Topics and Partitions : Messages ca be spread across multiple topics and partitions (can be stored and processed in parallel).
+* Topics and Partitions : Messages can be spread across multiple topics and partitions (can be stored and processed in parallel).
 * Clusters of brokers : Kafka brokers can be wired together to create clusters. Brokers in a cluster share the workload of managing and serving messages.  
 * Multiple producers and Consumers : Kafka supports multiples producers and consumers to enable parallel publishing and consumption of data. 
 * Asynchronous publishing and batching : Reduce the latency as well as network traffic. 
