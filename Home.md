@@ -12,6 +12,7 @@ Table Of Contents
       * [Getting Started 🌞][getting-started-kafka]
       * [Using The Kafka Command Line ⌨️][command-line]
       * [Kafka Partitions and Groups 🧙🏽‍♂️][kafka-partitions-and-groups]
+      * [Kafka Scaling Concepts 🛰][Kafka-Scaling-Concepts]
     * [MongoDB : Build Faster. Build Smarter 🧾][learning-mongo-db]
       * [Getting Started 😈][getting-started]
       * [Documents and Collections 🗎][documents-and-collections]
@@ -73,3 +74,4 @@ Table Of Contents
 [prerequisites]: https://github.com/lyes-s/network-device-inventory/wiki/Prerequisites-%F0%9F%91%BD
 [command-line]: https://github.com/lyes-s/network-device-inventory/wiki/Using-The-Kafka-Command-Line-%E2%8C%A8%EF%B8%8F
 [kafka-partitions-and-groups]:https://github.com/lyes-s/network-device-inventory/wiki/Kafka-Partitions-and-Groups-%F0%9F%A7%99%F0%9F%8F%BD%E2%80%8D%E2%99%82%EF%B8%8F
+[Kafka-Scaling-Concepts]: https://github.com/lyes-s/network-device-inventory/wiki/Kafka-Scaling-Concepts-%F0%9F%9B%B0
