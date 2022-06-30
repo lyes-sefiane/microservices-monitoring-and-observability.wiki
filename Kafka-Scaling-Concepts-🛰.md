@@ -2,6 +2,7 @@ Table Of Contents
 
 * [Kafka Scaling and Resiliency](#Kafka-Scaling-and-Resiliency)
 * [Clusters and Controllers](#Clusters-and-Controllers)
+* [Replication](#Replication)
 
 # Kafka Scaling and Resiliency
 
@@ -55,3 +56,16 @@ The first broker that successfully manages to write the **/controller** node bec
 
 Clusters help Kafka provide scalability and resiliency.               
                 
+# Replication
+
+Replication is a feature in Kafka that provides resiliency against individual broker failures. It works by maintaining multiple copies of individual partition logs across different brokers. **The unit of replication is a single topic partition**. 
+
+All messages in a partition are replicated. When a partition is created, we can specify the number of replicas needed for that partition ( **replication-factor** ).
+
+A partition would always have one leader replica and zero or more follow replicas. **Leader replica is the primary copy where all reads and writes happen**. Follower replicas are the backups where the primary copy is replicated. 
+
+The leader replica is assigned to a leader broker. The leader broker manages all reads, writes for that partition. It also maintains the local log files. Brokers owning replica copies will subscribe to the leader broker to get new messages and update their copies.  
+
+When a topic is created, the controller takes care of distributing partitions. It first distribute the leader replicas among the brokers available. If the number of brokers is less than the number of partitions, a single broker may get multiple leader replicas for the same topic. Then it distributes the follower replica to brokers such that the replicas are not owned by brokers which are not the leader broker.
+
+The replication factor cannot be larger than the total number of brokers available (**replication factor <= number of brokers**).                               
