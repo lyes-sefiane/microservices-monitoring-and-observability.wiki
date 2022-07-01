@@ -3,6 +3,9 @@ Table Of Contents
 * [Kafka Scaling and Resiliency](#Kafka-Scaling-and-Resiliency)
 * [Clusters and Controllers](#Clusters-and-Controllers)
 * [Replication](#Replication)
+* [Partition Leaders](#Partition-Leaders)
+* [Mirroring](#mirroring)
+* [Security](#security)
 
 # Kafka Scaling and Resiliency
 
@@ -74,3 +77,61 @@ In the example below ( Source [[1]](https://www.linkedin.com/learning/apache-kaf
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/kafka-replication.PNG" width="100%">
 </p>     
+
+# Partition Leaders
+
+The broker instance that owns the leader replica of a partition is called the **partition leader**. The controller will assign partition leaders for partitions during **topic creation**.   
+
+A Kafka producer, when publishing a message will choose a partition for a message and will send it to the corresponding partition leader. Similarly, a Kafka consumer will work directly with the partition leader to consume messages in that partition.  
+
+The partition leader also stores partition data in it's log files.
+
+Brokers that own the follower replicas for a partition are called follower brokers. The same broker can be the partition leader for some partitions and the follower broker for other partitions. Follower brokers subscribe with the leaders for partition data. They keep receiving new messages and will use that to update local copies of their data.   
+
+Partition leadership is evenly distributed by the controller across the brokers in a cluster.    
+
+# Mirroring
+
+Mirroring is an option in Kafka that allows for message redundancy across data centers (enables geo-replication). While replication works to copy data within a Kafka cluster, mirroring **helps to copy data between Kafka clusters**.
+
+It provides resiliency when the entire primary cluster goes down or become unreachable. 
+
+It happens between a primary and a backup Kafka cluster and is done using the MirrorMaker tool.
+
+It will replicate all data and metadata in the primary cluster. This includes topics, topic partitions and actual message data. In addition, information about consumer groups and their offsets are also replicated. So when the primary Kafka cluster goes down, consumers can connect to the backup cluster and continue from where they left off.
+
+## Mirroring Architecture 
+
+While both clusters can technically be together ( image blow : Source [[1]](https://www.linkedin.com/learning/apache-kafka-essential-training-building-scalable-applications?autoplay=false) ) in the same physical location, even in the same virtual machine, the true benefit of mirroring materializes only when they are both in physically independent locations.   
+
+A MirrorMaker tool runs in the target data center. **It behaves as a consumer of data** for the primary cluster and a **producer of data to the secondary cluster**. Thus the Kafka clusters themselves don't know about mirroring. 
+
+The primary cluster treats the MirrorMaker as a regular consumer while the target cluster treats the MirrorMaker as a normal producer. 
+
+MirrorMaker would consume the messages from the source, then turn around and publish the messages to the target. It will also subscribe to the source Zookeeper to keep track of topic and consumer group changes and faithfully replicates them to the target Zookeeper.                  
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/kafka-mirroring.PNG" width="100%">
+</p>  
+
+# Security 
+
+Kafka provides : 
+
+* Client authentication using SSL/SASL. This apply to producers, consumers, other brokers and Zookeepers. 
+* Read-Write authentication control by individual topics and consumer groups. 
+* Data-inflight can be encrypted using SSL
+* For at Rest encryption, Kafka does not provide an out of the box solution. It is recommended to use encrypted disks for storage. 
+   * Other solution could be considered as described in [[2]](https://www.confluent.io/events/kafka-summit-europe-2021/encrypting-kafka-messages-at-rest-to-secure-applications/).
+
+
+## Security Limitations 
+
+* Expected to be used as messaging system within a trusted network where the producers and consumers are within the same trusted domain.
+* It's not recommended to publicly expose Kafka through the internet without an API layer.
+* Multitenancy is hard to implement in Kafka as SSL key management by individual tenants and users does not scale.    
+ 
+
+ 
+
+           
