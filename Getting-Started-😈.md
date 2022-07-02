@@ -10,7 +10,7 @@ Table Of Contents
 
 # MongoDB With Docker Environment Setup
 
-```
+```yml
 version: "3.9"
 services:
   mongo:
