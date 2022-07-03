@@ -1,6 +1,11 @@
 Table Of Contents
 
 * [Producer Internals](#Producer-Internals)
+* [Producer Publishing Options](#Producer-Publishing-Options)
+  * [Synchronous Mode](#Synchronous-Mode)
+  * [Asynchronous Mode with No-Check](#Asynchronous-Mode-with-No-Check)
+  * [Asynchronous Mode with Callback ](#Asynchronous-Mode-with-Callback)
+
 
 # Producer Internals
 
@@ -22,5 +27,33 @@ The producer maintains a local batch for each partition which is in a memory cac
 
 A separate producer thread is used to push each batch to the corresponding partition leader broker at periodic intervals (This interval is configurable).        
 
-Once the partition leader has received and processed the message the producer will receive an acknowledgement which it will pass to the host program.   
+Once the partition leader has received and processed the message the producer will receive an acknowledgement which it will pass to the host program. 
+
+# Producer Publishing Options
+
+## Synchronous Mode
+
+In this case the client code sends the message to the local producer, it then waits for the message to be actually sent to Kafka and the acknowledgement received. The host thread is blocked until the acknowledgement received. So if there any errors in sending the same thread can process the error before moving on to the next message. 
+
+The call returns a **RecordMetaData** object which contains information the partition of the message published to and the Kafka offset for the message in that partition. This method is simple, ensures guaranteed message delivery and has the ability to process errors in the same thread. The thread can either try republishing or skip the message. Given that it is synchronous, this method is slow as it waits for the network round trip to the Kafka broker which intern needs to write and replicate the data. 
+
+It does not explore the batch publishing capability of the producer as it publishes one message at a time. 
+
+
+## Asynchronous Mode with No-Check
+
+Also called **Fire and Forget Method**.
+
+The client sends the message to the local producer but does not wait for acknowledgement. The host thread is not blocked but it moves on to further processing. The local producer caches the message in batches and a separate thread publishes it to Kafka.
+
+This method has low latency and scaling from the client side as the client thread does not wait for acknowledgement. Failures are not tracked an retried, so there is the possibility of missed messages in case network failures.  
+
+## Asynchronous Mode with Callback       
+
+The client sends the message to the local producer and it also provides a callback function to process the results. The client moves on with further processing and does not blocked.
+
+The local producer caches and then uses a separate thread to publish to Kafka. When results are returned by Kafka, the callback function is called with the **RecordMetaData** object or with the **exceptions** encountered. 
+
+It is up to the client now to take action. This has low latency as the client code is not blocked but the error handling can get complex especially if message ordering is needed.     
+  
            
