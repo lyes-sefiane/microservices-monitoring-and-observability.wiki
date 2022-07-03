@@ -5,6 +5,9 @@ Table Of Contents
   * [Synchronous Mode](#Synchronous-Mode)
   * [Asynchronous Mode with No-Check](#Asynchronous-Mode-with-No-Check)
   * [Asynchronous Mode with Callback ](#Asynchronous-Mode-with-Callback)
+* [Acknowledgement in Kafka](#Acknowledgement-in-Kafka)
+* [Additional Producer Parameters](#Additional-Producer-Parameters)
+* [Java Producer Options Example](#Java-Producer-Options-Example)
 
 
 # Producer Internals
@@ -55,5 +58,170 @@ The client sends the message to the local producer and it also provides a callba
 The local producer caches and then uses a separate thread to publish to Kafka. When results are returned by Kafka, the callback function is called with the **RecordMetaData** object or with the **exceptions** encountered. 
 
 It is up to the client now to take action. This has low latency as the client code is not blocked but the error handling can get complex especially if message ordering is needed.     
-  
+
+# Acknowledgement in Kafka
+
+A producer client needs to know if the message has been received successfully and stored by the broker. It is also helpful to know if the message has been replicated. 
+
+The behavior of acknowledgements is controlled by the **acks parameter** set on the producers side during broker configuration. It determines the number of replicas of a partition that must successfully receive the message before the send operation is declared successful.     
+
+The more the replicas that are successfully updated, the better is the guarantee that messages have been received and is available even in case of broker failures. But more of the replicas also means more latency in completing the operation as the partition data needs to coordinate with more brokers to complete the operation.   
+
+There are 03 possible values for the acks parameter ( Source [[1]](https://www.linkedin.com/learning/apache-kafka-essential-training-building-scalable-applications?autoplay=false) ) : 
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images//kafka-acks-param.PNG" width="100%">
+</p> 
+
+# Additional Producer Parameters
+( Source [[1]](https://www.linkedin.com/learning/apache-kafka-essential-training-building-scalable-applications?autoplay=false) ) 
+
+Please refer to the official documentation available at https://kafka.apache.org/documentation/#producerconfigs for more information
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images//kafka-additional-param.PNG" width="100%">
+</p> 
+
+# Java Producer Options Example
+
+```java
+import org.apache.kafka.clients.producer.*;
+import org.apache.kafka.common.record.CompressionType;
+
+import java.util.Properties;
+import java.util.Random;
+
+public class KafkaProducerWithOptions {
+
+    public static void main(String[] args) {
+
+        //Setup Properties for Kafka Producer
+        Properties kafkaProps = new Properties();
+
+        //List of brokers to connect to
+        kafkaProps.put(ProducerConfig.BOOTSTRAP_SERVERS_CONFIG,
+                "localhost:9092,localhost:9093,localhost:9094");
+
+        //Serializer class used to convert Keys to Byte Arrays
+        kafkaProps.put(ProducerConfig.KEY_SERIALIZER_CLASS_CONFIG,
+                "org.apache.kafka.common.serialization.StringSerializer");
+
+        //Serializer class used to convert Messages to Byte Arrays
+        kafkaProps.put(ProducerConfig.VALUE_SERIALIZER_CLASS_CONFIG,
+                "org.apache.kafka.common.serialization.StringSerializer");
+
+        //Set ACKS to all so all replicas needs to acknolwedge
+        kafkaProps.put(ProducerConfig.ACKS_CONFIG, "all");
+
+        //Set compression type to GZIP
+        kafkaProps.put(ProducerConfig.COMPRESSION_TYPE_CONFIG,
+                CompressionType.GZIP.name);
+
+        //Create a Kafka producer from configuration
+        KafkaProducer optionsProducer = new KafkaProducer(kafkaProps);
+
+        //Use a Random number to generate message keys
+        Random randomKey = new Random();
+
+        /**************************************************************
+         Publish Asynchronously without any checks
+         **************************************************************/
+        //Create the record
+        ProducerRecord<String, String> asyncNoChecksRec =
+                new ProducerRecord<String, String>(
+                        "kafka.learning.orders",    //Topic name
+                        String.valueOf(randomKey.nextInt(1000)),
+                        "This is order published asynchronously with NO checks"
+                );
+
+        try {
+            //No checks used
+            optionsProducer.send(asyncNoChecksRec);
+
+            System.out.println("\nSent Asynchronously, with no Checks :" + asyncNoChecksRec);
+
+        } catch (Exception e) {
+            System.out.println("Exception Publishing Asynchronously without Checks :" + e.getMessage());
+        }
+
+        /**************************************************************
+         Publish Synchronously and check for results
+         **************************************************************/
+        //Create the record
+        ProducerRecord<String, String> syncRec =
+                new ProducerRecord<String, String>(
+                        "kafka.learning.orders",    //Topic name
+                        String.valueOf(randomKey.nextInt(1000)),
+                        "This is order published synchronously"
+                );
+
+        //Send synchronously, wait for confirmation
+        try {
+            RecordMetadata retData =
+                    (RecordMetadata) optionsProducer
+                            .send(syncRec)
+                            .get(); //Get makes it synchronous
+
+            System.out.println("\nSent Synchronously :" + syncRec
+                    + " Received Partition : " + retData.partition()
+                    + " and Offset : " + retData.offset());
+
+        } catch (Exception e) {
+            System.out.println("Exception Publishing Synchronously:" + e.getMessage());
+        }
+
+        /**************************************************************
+         Publish Asynchronously with a callback
+         **************************************************************/
+
+        String messageKey = String.valueOf(randomKey.nextInt(1000));
+        //Create Message
+        ProducerRecord<String, String> asyncRecCallBack =
+                new ProducerRecord<String, String>(
+                        "kafka.learning.orders",    //Topic name
+                        messageKey,
+                        "This is order published asynchronously with Callback"
+                );
+
+        //Send with Callback. Callback handler also has message key for context
+        optionsProducer.send(asyncRecCallBack, new KafkaCallBack(messageKey));
+
+        System.out.println("\nSent Asynchronously with Callback :" + asyncRecCallBack);
+
+        optionsProducer.close();
+    }
+}
+```
+```java
+import org.apache.kafka.clients.producer.Callback;
+import org.apache.kafka.clients.producer.RecordMetadata;
+
+public class KafkaCallBack implements Callback {
+
+    String messageKey;
+
+    //Set message key to identify message. Additional information
+    //can also be set here to provide context
+    public KafkaCallBack(String messageKey) {
+        super();
+        this.messageKey=messageKey;
+    }
+    @Override
+    public void onCompletion(RecordMetadata retData, Exception e) {
+
+        //Check if exception occured
+        if (e != null) {
+            System.out.println("Exception Publishing Asynchronously without Callback :"
+                    +"Message Key = " + messageKey + " : " + e.getMessage());
+        }
+        else {
+            System.out.println(" Callback received for Message Key " + messageKey
+                    + " returned Partition : " + retData.partition()
+                    + " and Offset : " + retData.offset());
+        }
+    }
+}
+```
+         
+
            
