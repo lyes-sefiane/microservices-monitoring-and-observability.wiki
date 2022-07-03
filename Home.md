@@ -14,6 +14,7 @@ Table Of Contents
       * [Kafka Partitions and Groups 🧙🏽‍♂️][kafka-partitions-and-groups]
       * [Kafka Scaling Concepts 🛰][Kafka-Scaling-Concepts]
       * [Building a Kafka Cluster ☄️][Building-Kafka-Cluster]
+      * [Building Scalable Producers 🥧][Building-Scalable-Producers]
     * [MongoDB : Build Faster. Build Smarter 🧾][learning-mongo-db]
       * [Getting Started 😈][getting-started]
       * [Documents and Collections 🗎][documents-and-collections]
@@ -77,3 +78,4 @@ Table Of Contents
 [kafka-partitions-and-groups]:https://github.com/lyes-s/network-device-inventory/wiki/Kafka-Partitions-and-Groups-%F0%9F%A7%99%F0%9F%8F%BD%E2%80%8D%E2%99%82%EF%B8%8F
 [Kafka-Scaling-Concepts]: https://github.com/lyes-s/network-device-inventory/wiki/Kafka-Scaling-Concepts-%F0%9F%9B%B0
 [Building-Kafka-Cluster]: https://github.com/lyes-s/network-device-inventory/wiki/Building-a-Kafka-Cluster-%E2%98%84%EF%B8%8F
+[Building-Scalable-Producers]: https://github.com/lyes-s/network-device-inventory/wiki/Building-Scalable-Producers-%F0%9F%A5%A7
