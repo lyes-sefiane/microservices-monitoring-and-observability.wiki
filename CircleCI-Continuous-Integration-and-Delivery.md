@@ -17,7 +17,7 @@
 
 * Please refer to the official documentation available at https://circleci.com/docs/2.0/about-circleci/ for more information
 
-![Image](https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/release-workflow-v6.PNG)
+![Image](https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/release-workflow-v7.PNG)
 
 # CircleCi Configuration in GitHub
 
