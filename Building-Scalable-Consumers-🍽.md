@@ -66,7 +66,7 @@ Determine if auto or manual commit is needed based on the use case.
                         
 ## Manual Commit 
 
-There a 02 option available : Synchronous and Asynchronous.  
+There are 02 options available : Synchronous and Asynchronous.  
 
 ### Synchronous Commit 
 
