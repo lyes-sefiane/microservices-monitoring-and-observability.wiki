@@ -10,7 +10,7 @@ Table Of Contents
 
 Kafka consumers are typically part of **consumer groups**, each consumer group has a **group coordinator** associated with it.
 
-## Group coordinator
+## Group Coordinator
 
 * The group coordinator is a Kafka broker in the same Kafka cluster. The controller designate a group coordinator when a new consumer group is used to access Kafka.
 * It keeps track of all the active consumers in the consumer group.
