@@ -7,6 +7,7 @@ Table Of Contents
 * [Building a Kafka Cluster ☄️][Building-Kafka-Cluster]
 * [Building Scalable Producers 🥧][Building-Scalable-Producers]
 * [Building Scalable Consumers 🍽][Building-Scalable-Consumers]
+* [Kafka Best Practices 🏆][Kafka-Best-Practices]
 
 
 [getting-started-kafka]: https://github.com/lyes-s/network-device-inventory/wiki/Getting-Started-%F0%9F%8C%9E
@@ -16,3 +17,4 @@ Table Of Contents
 [Building-Kafka-Cluster]: https://github.com/lyes-s/network-device-inventory/wiki/Building-a-Kafka-Cluster-%E2%98%84%EF%B8%8F
 [Building-Scalable-Producers]: https://github.com/lyes-s/network-device-inventory/wiki/Building-Scalable-Producers-%F0%9F%A5%A7
 [Building-Scalable-Consumers]: https://github.com/lyes-s/network-device-inventory/wiki/Building-Scalable-Consumers-%F0%9F%8D%BD
+[Kafka-Best-Practices]: https://github.com/lyes-s/network-device-inventory/wiki/Kafka-Best-Practices-%F0%9F%8F%86
