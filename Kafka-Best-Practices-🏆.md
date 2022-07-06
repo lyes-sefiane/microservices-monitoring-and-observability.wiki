@@ -1,6 +1,7 @@
 Table Of Contents
 
 * [Managing Partitions Count](#Managing-Partitions-Count)
+* [Managing Messages](#Managing-Messages)
 
 # Managing Partitions Count 
 
@@ -22,6 +23,19 @@ Some brokers and consumers may be overworked handling big partitions while other
   - Partition lag   
 
  
+# Managing Messages
+
+## Recommendations 
+
+- Keep message sizes small.
+- Message formats ( [Kafka, Avro Serialization, and the Schema Registry](https://dzone.com/articles/kafka-avro-serialization-and-the-schema-registry) )
+  - Choose binary standard format like **Avro**.
+  - Use a schema repository to share message schema between producers and consumers.  
+- Message Keys
+  - Choose keys that have more unique values = Better partitioning.   
+  - Even distribution of values = Better partitioning.
+  - **Use keys only if message ordering is needed** (without keys Kafka will use a round Robin method to evenly distribute messages to partitions).
+
 
               
 
