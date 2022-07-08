@@ -2,7 +2,7 @@ Table Of Contents
 
 * [The SOLID Design Principles 👨‍🎓][solid]
 * [The Twelve Factor App Methodology 🔥][12-factor]
-* [Spring Application Events 🎆][Spring-Application-Events]
+* [Spring : Application Events 🎆][Spring-Application-Events]
 * [Apache Kafka : Building Scalable Applications ❄️][apache-fafka-building-scalable-applications]
     * [Getting Started 🌞][getting-started-kafka]
     * [Using The Kafka Command Line ⌨️][command-line]
@@ -31,4 +31,4 @@ Table Of Contents
 [command-line]: https://github.com/lyes-s/network-device-inventory/wiki/Using-The-Kafka-Command-Line-%E2%8C%A8%EF%B8%8F
 [kafka-partitions-and-groups]:https://github.com/lyes-s/network-device-inventory/wiki/Kafka-Partitions-and-Groups-%F0%9F%A7%99%F0%9F%8F%BD%E2%80%8D%E2%99%82%EF%B8%8F
 [Kafka-Scaling-Concepts]: https://github.com/lyes-s/network-device-inventory/wiki/Kafka-Scaling-Concepts-%F0%9F%9B%B0
-[Spring-Application-Events]: https://github.com/lyes-s/network-device-inventory/wiki/Spring-Application-Events-%F0%9F%8E%86
+[Spring-Application-Events]: https://github.com/lyes-s/network-device-inventory/wiki/Spring-:-Application-Events-%F0%9F%8E%86
