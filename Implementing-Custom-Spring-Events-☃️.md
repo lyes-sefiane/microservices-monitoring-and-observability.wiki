@@ -121,7 +121,7 @@ Annotated methods may have a **non-void** return type (unlike ApplicationListene
     </figcaption>
 </figure>
 
-It is also possible to defined the order in which listeners for the same event are to be invoked (add @Order(i) where i is an integer, on the method signature along with @EventListener annotation).   
+It is also possible to define the order in which listeners for the same event are to be invoked (add @Order(i) where i is an integer, on the method signature along with @EventListener annotation).   
 
 <figure>
     <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/spring-new-listeners-order.PNG" width="100%">
