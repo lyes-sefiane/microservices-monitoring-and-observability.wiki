@@ -7,6 +7,7 @@ Table Of Contents
     * [Spring : Application Events 🎆][Spring-Application-Events]
        * [Exploring the Power of Spring Events 🦸🏼‍♂️][Exploring-the-Power-of-Spring-Events]
        * [Implementing Custom Spring Events ☃️][Implementing-Custom-Spring-Events]
+       * [Async and Filtering Events 🚦][Async-and-Filtering-Events]
     * [Apache Kafka : Building Scalable Applications ❄️][apache-fafka-building-scalable-applications]
        * [Getting Started 🌞][getting-started-kafka]
        * [Using The Kafka Command Line ⌨️][command-line]
@@ -85,3 +86,4 @@ Table Of Contents
 [Spring-Application-Events]: https://github.com/lyes-s/network-device-inventory/wiki/Spring-:-Application-Events-%F0%9F%8E%86
 [Exploring-the-Power-of-Spring-Events]: https://github.com/lyes-s/network-device-inventory/wiki/Exploring-the-Power-of-Spring-Events-%F0%9F%A6%B8%F0%9F%8F%BC%E2%80%8D%E2%99%82%EF%B8%8F
 [Implementing-Custom-Spring-Events]: https://github.com/lyes-s/network-device-inventory/wiki/Implementing-Custom-Spring-Events-%E2%98%83%EF%B8%8F
+[Async-and-Filtering-Events]: https://github.com/lyes-s/network-device-inventory/wiki/Async-and-Filtering-Events-%F0%9F%9A%A6
