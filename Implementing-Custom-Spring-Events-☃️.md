@@ -68,7 +68,7 @@ public class CustomerRegisteredEvent {
 
 ## Publisher
 
-In CustomerSerice class, in order to publish an event, we need to inject 'ApplicationEventPublisher' bean and call 'publishEvent' method and provide 'CustomerRegisteredEvent' as argument.  
+In CustomerSerice class, to publish an event, we need to inject 'ApplicationEventPublisher' bean and call 'publishEvent' method and provide 'CustomerRegisteredEvent' as argument.  
 
 
 ```java
