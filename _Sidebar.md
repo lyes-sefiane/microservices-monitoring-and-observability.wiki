@@ -6,6 +6,7 @@ Table Of Contents
     * [The Twelve Factor App Methodology 🔥][12-factor]
     * [Spring : Application Events 🎆][Spring-Application-Events]
       * [Exploring the Power of Spring Events][Exploring-the-Power-of-Spring-Events]
+      * [Implementing Custom Spring Events][Implementing-Custom-Spring-Events]
     * [Apache Kafka : Building Scalable Applications ❄️][apache-fafka-building-scalable-applications]
        * [Getting Started 🌞][getting-started-kafka]
        * [Using The Kafka Command Line ⌨️][command-line]
@@ -83,3 +84,4 @@ Table Of Contents
 [Kafka-Best-Practices]: https://github.com/lyes-s/network-device-inventory/wiki/Kafka-Best-Practices-%F0%9F%8F%86
 [Spring-Application-Events]: https://github.com/lyes-s/network-device-inventory/wiki/Spring-:-Application-Events-%F0%9F%8E%86
 [Exploring-the-Power-of-Spring-Events]: https://github.com/lyes-s/network-device-inventory/wiki/Exploring-the-Power-of-Spring-Events
+[Implementing-Custom-Spring-Events]: https://github.com/lyes-s/network-device-inventory/wiki/Implementing-Custom-Spring-Events
