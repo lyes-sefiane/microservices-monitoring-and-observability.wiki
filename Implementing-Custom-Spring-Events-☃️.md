@@ -1,10 +1,13 @@
 Table Of Contents
 
-* [Implementing Custom Spring Events](#Implementing-Custom-Spring-Events)
+* [Customer Registration Use Case](#Customer-Registration-Use-Case)
+* [Imperative Style](#imperative-style)
+* [Event System](#event-system)
+  * [Event](#event)
+  * [Publisher](#publisher)
+  * [Listener](#listener)
 
-# Implementing Custom Spring Events
-
-## Customer Registration Use Case
+# Customer Registration Use Case
 
 Imagine a customer has initiated registration, such a use case would persist a customer in the database and trigger an email service, may be invoke external CRM registration system and many other things.    
 
@@ -15,7 +18,9 @@ Imagine a customer has initiated registration, such a use case would persist a c
     </figcaption>
 </figure>
 
-In a typical imperative style, the CustomerService class would call CustomerRepository to store a customer in the database and trigger an EmailService as shown in the following code.  
+# Imperative Style
+
+In a typical **imperative style**, the CustomerService class would call CustomerRepository to store a customer in the database and trigger an EmailService as shown in the following code.  
 
 ```java
 import lombok.RequiredArgsConstructor;
@@ -45,9 +50,11 @@ Q1 : Why should the customer registration process know about email registration 
 
 * This could create a **cyclic dependencies** and **Single Responsibility Principle** violation. Testing becomes much more harder as we might need to mock different dependencies.   
 
-Q2 : What would this look like in an Event System ?    
+# Event System
 
-1. Let's create an Event : CustomerRegisteredEvent (we can extends an 'ApplicationEvent' base class, however since Spring 4.2 this is no longer required).
+## Event 
+
+Let's create an Event : CustomerRegisteredEvent (we can extends an 'ApplicationEvent' base class, however since Spring 4.2 this is no longer required).
 
 ```java
 import lombok.Data;
@@ -59,7 +66,9 @@ public class CustomerRegisteredEvent {
 }
 ```
 
-2. In CustomerSerice class, in order to publish an event, we need to inject 'ApplicationEventPublisher' bean and call 'publishEvent' method and provide 'CustomerRegisteredEvent' as argument.  
+## Publisher
+
+In CustomerSerice class, in order to publish an event, we need to inject 'ApplicationEventPublisher' bean and call 'publishEvent' method and provide 'CustomerRegisteredEvent' as argument.  
 
 
 ```java
@@ -86,7 +95,9 @@ public class CustomerService {
 }
 ```
 
-3. Let's implement an event listener
+## Listener
+
+Let's implement an event listener
 
 * ApplicationListener Interface Usage Limitations
   - Only used for objects extending 'ApplicationEvent' 
