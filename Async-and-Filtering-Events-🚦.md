@@ -37,7 +37,6 @@ An external call is really slow and it doesn't make sense to block the whole use
 </figure> 
 
 ```java
-import com.linkedin.events.customer.CustomerRegisteredEvent;
 import lombok.RequiredArgsConstructor;
 import org.springframework.context.event.EventListener;
 import org.springframework.scheduling.annotation.Async;
