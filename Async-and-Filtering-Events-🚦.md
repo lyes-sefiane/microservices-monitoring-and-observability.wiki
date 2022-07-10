@@ -2,6 +2,7 @@ Table Of Contents
 
 * [Implementing Asynchronous Events](#Implementing-Asynchronous-Events)
 * [External Analytics System Use Case](#External-Analytics-System-Use-Case)
+* [Filtering Events](#Filtering-Events)
 
 # Implementing Asynchronous Events
 
@@ -56,3 +57,57 @@ public class AnalyticsCustomerRegisteredListener {
     }
 }
 ```
+
+# Filtering Events
+
+Let say we want an event listener to be triggered only if some condition is satisfiable. The intuitive solution is to add an if statement to check a certain condition.  
+
+```java
+public class MyListener {
+
+    @EventListener
+    public void onEvent(Object o) {
+        if(condition) {..}
+    }
+}
+
+```   
+
+However, overusing conditionals statement results in code that is **more complex** and **difficult to maintain**.
+
+We can avoid this by fine-tuning those conditions with **@EventListener** and **Spring Expression Language** (SpEL). 
+
+@EventListener provides a conditional attribute that accepts SpEL expression. The event will be handled if the expression evaluates : 
+
+* The 'Boolean' : true
+* One of Strings : "true", "on", "yes", "1"
+* The default expression is empty String : "" (meaning the event is always handled)
+
+Examples 
+
+* #event : reference to an event
+* #event.customer.type eq 'b2c'
+
+In the following use case, the purpose is to run a promotion for all **new customers** who have **signed up** for the **newsletter**.
+
+```java
+import lombok.RequiredArgsConstructor;
+import org.springframework.context.event.EventListener;
+import org.springframework.stereotype.Component;
+
+@Component
+@RequiredArgsConstructor
+public class PromotionListeners {
+
+    private final PromotionService promotionService;
+
+    @EventListener(condition = "#event.customer.newsletter")
+    public void onRegistrationEvent (CustomerRegisteredEvent event) {
+        promotionService.applyPromotion(event.getCustomer());
+    }
+}
+```
+
+ 
+
+
