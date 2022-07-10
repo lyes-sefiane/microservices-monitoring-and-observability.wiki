@@ -133,7 +133,6 @@ It is also possible to define the order in which listeners for the same event ar
 * Let's create EmailListener class
 
 ```java
-import com.linkedin.events.customer.CustomerRegisteredEvent;
 import lombok.RequiredArgsConstructor;
 import org.springframework.context.event.EventListener;
 import org.springframework.stereotype.Component;
