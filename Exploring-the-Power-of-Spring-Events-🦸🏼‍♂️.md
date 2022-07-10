@@ -76,9 +76,9 @@ public class MyListener implements ApplicationListener<CustomEvent> {
 }
 ```
 
-Spring does all the heavy lifting for us and registered all listeners, so there is no need for manual registration. 
+Spring does all the heavy lifting for us and register all listeners, so there is no need for manual registration. 
 
-Spring events are by default synchronous, meaning the publisher thread blocks until all listeners have finish processing the event. 
+Spring events are by default synchronous, meaning that the publisher thread blocks until all listeners have finish processing the event. 
 
 <figure>
     <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/spring-synchronous.PNG" width="100%">
@@ -87,7 +87,7 @@ Spring events are by default synchronous, meaning the publisher thread blocks un
     </figcaption>
 </figure>  
 
-However, Spring also supports Asynchronous mode, meaning that the event is published in a new thread and release execution of publisher independently from the listener.     
+However, Spring also supports **Asynchronous** mode, meaning that the event is published in a new thread and release execution of the publisher independently from the listener.     
 
 <figure>
     <img src="https://raw.githubusercontent.com/wiki/lyes-s/network-device-inventory/images/spring-asynchronous.PNG" width="100%">
