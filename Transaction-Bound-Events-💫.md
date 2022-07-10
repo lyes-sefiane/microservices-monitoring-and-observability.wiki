@@ -7,7 +7,7 @@ Table Of Contents
 
 Spring allows us to bind an '**EventListener**' to a phase of the current transaction. 
 
-In Spring, whenever we want our class or methods to be executed in a transaction we use '**@Transactional**' annotation, it is used to combine multiple  writes in a database as a single atomic operation. When a call to a method annotated with **@Transactional**, all (completion) or none (rollback) of the writes in the database are executed.
+In Spring, whenever we want our class or methods to be executed in a transaction we use '**@Transactional**' annotation, it is used to combine multiple  writes in a database as a single atomic operation. When a call to a method annotated with **@Transactional**, all or none of the writes in the database are executed.
 
 What does this looks like using events ?  
 
