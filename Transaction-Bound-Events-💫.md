@@ -113,7 +113,7 @@ public class EmailListeners {
 ```
 ### Important 
 
-1. **@TransactionalEventListener** work within **@Transactional** boundary (class or method level)
+1. **@TransactionalEventListener** works within **@Transactional** boundary (class or method level)
 2. If not 1 above, then : the event is discarded unless the [fallbackExecution()](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/transaction/event/TransactionalEventListener.html#fallbackExecution--) flag is explicitly set. If a transaction is running, the event is handled according to its TransactionPhase. **@TransactionalEventListener(fallbackExecution = true)**
 
    
