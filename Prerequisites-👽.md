@@ -1,7 +1,8 @@
 Table Of Contents
 
-* [The SOLID Design Principles 👨‍🎓][solid]
 * [The Twelve Factor App Methodology 🔥][12-factor]
+* [The SOLID Design Principles 👨‍🎓][solid]
+* [Microservices : Design Patterns ⚖️][Microservices-Design-Patterns]
 * [Spring : Application Events 🎆][Spring-Application-Events]
 * [Apache Kafka : Building Scalable Applications ❄️][apache-fafka-building-scalable-applications]
     * [Getting Started 🌞][getting-started-kafka]
@@ -32,3 +33,4 @@ Table Of Contents
 [kafka-partitions-and-groups]:https://github.com/lyes-s/network-device-inventory/wiki/Kafka-Partitions-and-Groups-%F0%9F%A7%99%F0%9F%8F%BD%E2%80%8D%E2%99%82%EF%B8%8F
 [Kafka-Scaling-Concepts]: https://github.com/lyes-s/network-device-inventory/wiki/Kafka-Scaling-Concepts-%F0%9F%9B%B0
 [Spring-Application-Events]: https://github.com/lyes-s/network-device-inventory/wiki/Spring-:-Application-Events-%F0%9F%8E%86
+[Microservices-Design-Patterns]: https://github.com/lyes-s/network-device-inventory/wiki/Microservices-:-Design-Patterns-%E2%9A%96%EF%B8%8F
