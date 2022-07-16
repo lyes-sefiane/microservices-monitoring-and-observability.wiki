@@ -255,7 +255,7 @@ Topic: kafka.learning.tweets    PartitionCount: 1       ReplicationFactor: 1    
 ```python
 I have no name!@9cabe77834ff:/opt/bitnami/kafka/bin$         
 >       ./kafka-console-producer.sh \
-              # We are this command from inside the docker
+              # We run this command from inside the docker
               # So we are using an internal host and port.
 >             --bootstrap-server localhost:29092 \
 >             --topic kafka.learning.tweets
