@@ -36,7 +36,7 @@ The size limits exists in Kafka and it is configurable (default 1 MB).
 
 ### Message Example 
 
-Message 1 : Json format
+**Message 1** : Json format
 
 ```json
 key=1001
@@ -46,7 +46,7 @@ value={
 }
 ```
 
-Message 2 : CSV format
+**Message 2** : CSV format
 
 * Kafka assigns a random key when it's not provided by the producer 
 
@@ -54,12 +54,13 @@ Message 2 : CSV format
 value="2022-06-26", "182.188.192.1", "200 OK"
 ```
 
-Message 3 : Image format
+**Message 3** : Image format
+
 ```json
 key="Customer101"
 Value=1001101001010100101010100001111010100010101101010010000
 ```
-Note
+**Note**
 
 * All these messages are internally stored by Kafka as byte arrays. Hence the content can take any form as long as the producers and consumers agree on the format.
 
