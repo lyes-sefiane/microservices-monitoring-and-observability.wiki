@@ -68,9 +68,9 @@ Value=1001101001010100101010100001111010100010101101010010000
 
 Topics in Kafka hold and manage messages. It can be considered as a queue for similar messages (in practice). 
 
-Kafka support multiple topics per Kafka instance. 
+Kafka supports multiple topics per Kafka instance. 
 
-Each topic support multiple Producers and Consumers to publish data to the topic concurrently.  
+Each topic supports multiple Producers and Consumers to publish data to the topic concurrently.  
 
 Each topic has multiple partitions that physically split data across multiple files.
 
