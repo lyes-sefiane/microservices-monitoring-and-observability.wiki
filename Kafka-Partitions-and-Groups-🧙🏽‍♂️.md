@@ -9,7 +9,7 @@ Table Of Contents
 
 # Partitions
 
-Each topic in Kafka can contain multiple partitions. A topic can have **1-n** partitions. The number of partitions are set up during topic creation. The maximum number of partitions per cluster and per topic varies by the specific version of Kafka. 
+Each topic in Kafka can contain multiple partitions. A topic can have **1-n** partitions. The number of the partitions are set up during the topic creation. The maximum number of partitions per cluster and per topic varies by the specific version of Kafka. 
 
 Partitions allow Kafka to scale by parallelizing ingestion, storage and consumption of messages. It provides horizontal scalability. However, creating too many partitions may result in increase memory usage and file handles.
 
