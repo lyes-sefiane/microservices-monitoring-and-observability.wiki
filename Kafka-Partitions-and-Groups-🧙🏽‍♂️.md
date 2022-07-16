@@ -11,7 +11,7 @@ Table Of Contents
 
 Each topic in Kafka can contain multiple partitions. A topic can have **1-n** partitions. The number of the partitions are set up during the topic creation. The maximum number of partitions per cluster and per topic varies by the specific version of Kafka. 
 
-Partitions allow Kafka to scale by parallelizing ingestion, storage and consumption of messages. It provides horizontal scalability. However, creating too many partitions may result in increase memory usage and file handles.
+Partitions allow Kafka to **scale** by **parallelizing ingestion, storage and consumption of messages**. It provides horizontal scalability. However, creating too many partitions may result in increase memory usage and file handles.
 
 Each partition has separate physical log files which will rollover as they reach reconfigured sizes. A given massage in Kafka is stored in only 1 partition. Each partition is assigned a broker process, known as its leader broker. In order to write to a specific partition, the message needs to be sent to its corresponding leader. The leader takes care of updating its log file as well as replicating that partition to other copies. The leader will also send data to the subscribers of the partition.
 
