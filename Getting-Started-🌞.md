@@ -117,7 +117,7 @@ $KAFKA_ROOT/config/server.properties:log.dirs
 
 ### Producers
 
-A producer is any client that published data to Kafka. To build one, the developers needs to use a Kafka client library (libraries are available for multiple languages) within the code and publish data.
+A producer is any client that **published** data to Kafka. To build one, the developers needs to use a Kafka client library (libraries are available for multiple languages) within the code and publish data.
 
 There are multiple concurrent producers for each topic (could be in different physical processes or threads in the same process). 
 
