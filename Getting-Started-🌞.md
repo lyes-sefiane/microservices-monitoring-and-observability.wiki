@@ -26,13 +26,13 @@ The size limits exists in Kafka and it is configurable (default 1 MB).
 
 ### Messages Content 
 
-- Key : defined by the producer of the message
+- **Key** : defined by the producer of the message
   - Not mandatory and also don't need to be unique
   - Used for partitioning
-- Value : Content of the message. It's a byte array and the semantics of the value is user defined
-- Timestamp : Every message is automatically timestamped by Kafka. Kafka supports two types of automatic time-stamping. 
-  - Event time : when the message producer creates a timestamp.
-  - Ingestion time : where the Kafka broker timestamp it. (configurable) 
+- **Value** : Content of the message. It's a byte array and the semantics of the value is user defined
+- **Timestamp** : Every message is automatically timestamped by Kafka. Kafka supports two types of automatic time-stamping. 
+  - **Event time** : when the message producer creates a timestamp.
+  - **Ingestion time** : where the Kafka broker timestamp it. (configurable) 
 
 ### Message Example 
 
