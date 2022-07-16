@@ -107,7 +107,7 @@ There are multiple log files created in Kafka. Each broker will have its own log
 
 Data in Kafka is only kept for a configured interval of time (7 days by default). A separate thread in Kafka keeps pruning files that are over the configured interval of time. Log files are an important consideration for managing a Kafka instance since they influence the amount of physical space that needs to be provisioned. Lack of space would lead to the broker rejecting data from producers and a breakdown of data processing pipelines.  
 
-All configuration fir Kafka is in the server.properties file under the config folder of the Kafka installation root folder. 
+All configuration for Kafka is in the **server.properties** file under the config folder of the Kafka installation root folder. 
 
 ```
 $KAFKA_ROOT/config/server.properties:log.dirs
