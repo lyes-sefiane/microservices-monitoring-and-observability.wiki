@@ -63,7 +63,7 @@ public void placeOrder(Order order) {
 
 ### Listener
 
-There are different flavors of implementing listeners to an event. It can be implemented with **annotations** or by implementing **ApplicationListener**.  
+There are different flavors of implementing listeners to an event. It can be implemented with **annotations** or by implementing **ApplicationListener** interface.  
 
 ```java
 public class MyListener implements ApplicationListener<CustomEvent> {
