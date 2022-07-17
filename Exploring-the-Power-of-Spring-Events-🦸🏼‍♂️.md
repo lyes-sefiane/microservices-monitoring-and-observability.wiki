@@ -40,7 +40,7 @@ Core components of Spring Events are : Event, Publisher and Listener.
 
 ### Event
 
-An Application Event is a simple POJO class that holds data and is exchanges between publisher and listener.
+An Application Event is a simple POJO class that holds data and exchanges between publisher and listener.
 
 ```java
 public class CustomEvent {
