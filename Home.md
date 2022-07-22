@@ -9,6 +9,7 @@ Table Of Contents
     * [The Twelve Factor App Methodology 🔥][12-factor]
     * [The SOLID Design Principles 👨‍🎓][solid]
     * [Microservices : Design Patterns ⚖️][Microservices-Design-Patterns]
+      * [Decomposition Patterns 👐🏼][Decomposition Patterns]
     * [Spring : Application Events 🎆][Spring-Application-Events]
       * [Exploring the Power of Spring Events 🦸🏼‍♂️][Exploring-the-Power-of-Spring-Events]
       * [Implementing Custom Spring Events ☃️][Implementing-Custom-Spring-Events]
@@ -95,3 +96,4 @@ Table Of Contents
 [Async-and-Filtering-Events]: https://github.com/lyes-s/network-device-inventory/wiki/Async-and-Filtering-Events-%F0%9F%9A%A6
 [Transaction-Bound-Events]: https://github.com/lyes-s/network-device-inventory/wiki/Transaction-Bound-Events-%F0%9F%92%AB
 [Microservices-Design-Patterns]: https://github.com/lyes-s/network-device-inventory/wiki/Microservices-:-Design-Patterns-%E2%9A%96%EF%B8%8F
+[Decomposition Patterns]: https://github.com/lyes-s/network-device-inventory/wiki/Decomposition-Patterns-%F0%9F%91%90%F0%9F%8F%BC
