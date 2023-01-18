@@ -5,14 +5,8 @@
 
 Table Of Contents
 
-  * [Prerequisites 👽][prerequisites]
-    * [Spring : Application Events 🎆][Spring-Application-Events]
-      * [Exploring the Power of Spring Events 🦸🏼‍♂️][Exploring-the-Power-of-Spring-Events]
-      * [Implementing Custom Spring Events ☃️][Implementing-Custom-Spring-Events]
-      * [Async and Filtering Events 🚦][Async-and-Filtering-Events]
-      * [Transaction Bound Events 💫][Transaction-Bound-Events]
+  * [Technology Stack 📚][technology-stack]
   * [Network Device Inventory Service 🧾][network-device-inventory-rest-api]
-    * [Technology Stack 📚][technology-stack]
     * [Database Modeling and Design ⛓][database-modeling-and-design]
     * [Architecture & Design 🏗️][architecture-and-design]
     * [JUnit 5 & Mockito Test Suite 🍸][application-test-suite-with-junit-5-&-mockito]
