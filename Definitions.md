@@ -41,3 +41,9 @@ In order for an API to be considered RESTful, it has to conform to the following
 _"Hardware devices that are used to connect computers, printers, fax machines and other electronic devices to a network are called network devices. These devices transfer data in a fast, secure and correct way over same or different networks. Network devices may be inter-network or intra-network. Some devices are installed on the device, like NIC card or RJ45 connector, whereas some are part of the network, like router, switch, etc"_ [[3]](https://www.tutorialspoint.com/communication_technologies/communication_technologies_network_devices.htm)
 
 # What is a Graph ?
+
+"_A graph (sometimes called an undirected graph to distinguish it from a [directed graph](https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)#Directed_graph), or a simple graph to distinguish it from a multigraph is a [pair](https://en.wikipedia.org/wiki/Ordered_pair)_
+
+_G = (V, E), where V is a set whose elements are called vertices (singular: vertex), and E is a set of paired vertices, whose elements are called edges (sometimes links or lines)._
+
+_The vertices x and y of an edge {x, y} are called the endpoints of the edge. The edge is said to join x and y and to be incident on x and y. A vertex may belong to no edge, in which case it is not joined to any other vertex._" [[4]](https://en.wikipedia.org/wiki/Graph_(discrete_mathematics))
