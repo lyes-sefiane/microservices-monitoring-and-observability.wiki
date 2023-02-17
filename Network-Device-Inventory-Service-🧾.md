@@ -7,8 +7,6 @@ Table Of Contents
   * [JUnit 5 & Mockito Test Suite 🍸][application-test-suite-with-junit-5-&-mockito]
   * [OpenAPI/Swagger Documentation 🗃️][documentation-with-openApi-swagger]
   * [CRUD Operations with Postman 🚀][crud-operations-with-postman]
-  * [Inventory Profile Deployment 🐳][docker-deployment]
-  * [Flyway DB Schema Migration 🕊][flyway-db-schema-migration]
 
 # Objective
 
